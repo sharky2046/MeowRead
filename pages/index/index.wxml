@@ -1,0 +1,30 @@
+<view class="container">
+  <!-- Header -->
+  <view class="header">
+    <view class="book-cover">
+      <image src="/images/cover.jpg" mode="aspectFill" class="cover-image"></image>
+    </view>
+    <view class="book-info">
+      <text class="info-title">第二十二条军规</text>
+      <text class="info-subtitle">英文原著 · 精读版</text>
+      <text class="info-desc">35章节 · 386词汇 · Kindle划线全收录</text>
+    </view>
+  </view>
+
+  <!-- Chapter List -->
+  <view class="section-title">
+    <text>章节列表</text>
+  </view>
+
+  <view class="chapter-list">
+    <block wx:for="{{chapters}}" wx:key="id">
+      <view class="chapter-item" bindtap="goToReader" data-id="{{item.id}}">
+        <view class="chapter-content">
+          <text class="chapter-title">{{item.title}}</text>
+          <text class="chapter-meta">{{item.wordCount}} 词汇</text>
+        </view>
+        <view class="chapter-arrow">›</view>
+      </view>
+    </block>
+  </view>
+</view>

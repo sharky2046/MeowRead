@@ -1,0 +1,386 @@
+{
+  "chapterId": 25,
+  "chapterTitle": "25. The Chaplain",
+  "vocabulary": [
+    {
+      "word": "fervor",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Intense and passionate feeling.",
+      "chinese": "热情、热烈。强烈而激昂的感情。",
+      "context": "” Dunbar demanded with sneering fervor.",
+      "location": "第1段"
+    },
+    {
+      "word": "raucous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Making or constituting a disturbingly harsh noise.",
+      "chinese": "吵闹的、刺耳的。发出刺耳噪音的。",
+      "context": "” Dunbar shouted at him emphatically in a voice rising clearly above the raucous commotion.",
+      "location": "第1段"
+    },
+    {
+      "word": "contrite",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Feeling remorseful or penitent; regretful.",
+      "chinese": "悔恨的、深感歉疚的。对所犯错误感到后悔。",
+      "context": "” Yossarian took her in his arms and hugged her with gentle, contrite affection.",
+      "location": "第1段"
+    },
+    {
+      "word": "ominous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Giving the worrying impression that something bad is going to happen.",
+      "chinese": "不祥的、预兆不好的。令人担心将有坏事发生。",
+      "context": "” Yossarian heard himself echo, quivering with a deep and ominous excitement that he could not control, and shoved his way after Dunbar toward the bed of the soldier in white.",
+      "location": "第1段"
+    },
+    {
+      "word": "raid",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A surprise attack by a small armed force.",
+      "chinese": "突袭、空袭。小规模武装力量的突然攻击。",
+      "context": "...-gun emplacements Milo had installed in the hills after his raid on the squadron and staffed with his own men. Yossarian bla...",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "Corporal Kolodny shot himself through the leg in the intelligence tent while playing with a loaded gun and had his gums and toes painted purple in the speeding ambulance as he lay on his back with the blood spurting from his wound.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "Common sense told him that telling lies and defecting from duty were sins.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "Corporal Kolodny shot himself through the leg in the intelligence tent while playing with a loaded gun and had his gums and toes painted purple in the speeding ambulance as he lay on his back with the blood spurting from his wound.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "...tely in the nose on Thanksgiving Day, after everyone in the squadron had given humble thanks to Milo for providing the fantastic...",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Corporal Kolodny shot himself through the leg in the intelligence tent while playing with a loaded gun and had his gums and toes painted purple in the speeding ambulance as he lay on his back with the blood spurting from his wound.",
+      "location": "第1段"
+    },
+    {
+      "word": "C.I.D. man",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "One C.I.D. man was looking for a gun to shoot one of the other C.",
+      "location": "第1段"
+    },
+    {
+      "word": "insatiably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...n which the officers and enlisted men had gorged themselves insatiably all afternoon and for dispensing like inexhaustible largess...",
+      "location": "第1段"
+    },
+    {
+      "word": "dispensing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...men had gorged themselves insatiably all afternoon and for dispensing like inexhaustible largess the unopened bottles of cheap wh...",
+      "location": "第1段"
+    },
+    {
+      "word": "inexhaustible",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "...themselves insatiably all afternoon and for dispensing like inexhaustible largess the unopened bottles of cheap whiskey he handed out...",
+      "location": "第1段"
+    },
+    {
+      "word": "unopened",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...afternoon and for dispensing like inexhaustible largess the unopened bottles of cheap whiskey he handed out unsparingly to every...",
+      "location": "第1段"
+    },
+    {
+      "word": "unsparingly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...largess the unopened bottles of cheap whiskey he handed out unsparingly to every man who asked. Even before dark, young soldiers wi...",
+      "location": "第1段"
+    },
+    {
+      "word": "antiaircraft-gun",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "It was a raw, violent, guzzling saturnalia that spilled obstreperously through the woods to the officers’ club and spread up into the hills toward the hospital and the antiaircraft-gun emplacements.",
+      "location": "第1段"
+    },
+    {
+      "word": "recurring",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "There was the recurring sound of retching and moaning, of laughter, greetings, threats and swearing, and of bottles shattering against rock.",
+      "location": "第1段"
+    },
+    {
+      "word": "retching",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "There was the recurring sound of retching and moaning, of laughter, greetings, threats and swearing, and of bottles shattering against rock.",
+      "location": "第1段"
+    },
+    {
+      "word": "realized",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Then he woke up a little and realized someone was shooting at him with a machine gun.",
+      "location": "第1段"
+    },
+    {
+      "word": "understood",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "...the short, sharp bursts of machine gun fire, and Yossarian understood that some men had gone as a prank to one of the sandbagged...",
+      "location": "第1段"
+    },
+    {
+      "word": "installed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...to one of the sandbagged machine-gun emplacements Milo had installed in the hills after his raid on the squadron and staffed wit...",
+      "location": "第1段"
+    },
+    {
+      "word": "reduced",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Yossarian blazed with hatred and wrath when he saw he was the victim of an irresponsible joke that had destroyed his sleep and reduced him to a whimpering hulk.",
+      "location": "第1段"
+    },
+    {
+      "word": "revenge",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "In moccasins and coveralls, Yossarian charged out of his tent for revenge with his .",
+      "location": "第1段"
+    },
+    {
+      "word": "restrain",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "He heard Nately running after him to restrain him, calling his name.",
+      "location": "第1段"
+    },
+    {
+      "word": "resentment",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action or result.",
+      "chinese": "表示行为或结果的名词。",
+      "context": "Yossarian felt resentment boil like acid inside him; they were endangering his life, the bastards!",
+      "location": "第1段"
+    },
+    {
+      "word": "reached",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...d to hold him back. Yossarian twisted free, turning. Nately reached for him again, and Yossarian drove his fist squarely into N...",
+      "location": "第1段"
+    },
+    {
+      "word": "receded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Their footsteps receded, leaving the circle of sandbags empty and silent in the crisp and windless moonlight.",
+      "location": "第1段"
+    },
+    {
+      "word": "recognized",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Someone fired back at him once, and he recognized the shot.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappointment",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The feeling of sadness when expectations are not met.",
+      "chinese": "失望、沮丧。",
+      "context": "” The two men left their hiding places and walked forward to meet in the clearing with weary disappointment, their guns down.",
+      "location": "第1段"
+    },
+    {
+      "word": "disgusted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Dunbar was disgusted by their sentimentality, and all three were relieved when Hungry Joe came barging in unexpectedly with his intricate black camera and trumped-up symptoms of appendicitis to be near enough to Yossarian to take pictures of him feeling up Nurse Duckett.",
+      "location": "第1段"
+    },
+    {
+      "word": "relieved",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Dunbar was disgusted by their sentimentality, and all three were relieved when Hungry Joe came barging in unexpectedly with his intricate black camera and trumped-up symptoms of appendicitis to be near enough to Yossarian to take pictures of him feeling up Nurse Duckett.",
+      "location": "第1段"
+    },
+    {
+      "word": "intricate",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Dunbar was disgusted by their sentimentality, and all three were relieved when Hungry Joe came barging in unexpectedly with his intricate black camera and trumped-up symptoms of appendicitis to be near enough to Yossarian to take pictures of him feeling up Nurse Duckett.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappointed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Like Yossarian, he was soon disappointed.",
+      "location": "第1段"
+    },
+    {
+      "word": "inconsolable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "Hungry Joe was irate and inconsolable until—of all people—the chaplain was led in wearing a maroon corduroy bathrobe, shining like a skinny lighthouse with a radiant grin of self-satisfaction too tremendous to be concealed.",
+      "location": "第1段"
+    },
+    {
+      "word": "intuition",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "The chaplain had mastered, in a moment of divine intuition, the handy technique of protective rationalization, and he was exhilarated by his discovery.",
+      "location": "第1段"
+    },
+    {
+      "word": "discovery",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "The chaplain had mastered, in a moment of divine intuition, the handy technique of protective rationalization, and he was exhilarated by his discovery.",
+      "location": "第1段"
+    },
+    {
+      "word": "involuntary",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "A strange, quavering, involuntary noise came bubbling from Yossarian’s throat.",
+      "location": "第1段"
+    },
+    {
+      "word": "injured",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Mobs of sick and injured men began ranting incoherently and running and jumping in the aisle as though the building were on fire.",
+      "location": "第1段"
+    },
+    {
+      "word": "incoherently",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Mobs of sick and injured men began ranting incoherently and running and jumping in the aisle as though the building were on fire.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Nately，理想主义的年轻军官；Hungry Joe，被噩梦缠身的飞行员",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "牧师的信仰危机",
+      "category": "故事背景",
+      "content": "随军牧师在战争中逐渐丧失对上帝和体制的信心。他既无法安慰死者家属，也无法阻止不公正，反映了宗教在荒诞现实面前的无力。",
+      "relevance": "牧师的精神困境是全书哲学核心的载体。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

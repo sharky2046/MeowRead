@@ -1,0 +1,56 @@
+<view class="bg-page">
+  <!-- Header -->
+  <view class="bg-header">
+    <view class="header-left" bindtap="navigateBack">
+      <text class="back-icon">‹</text>
+    </view>
+    <view class="header-title">
+      <text>{{chapterTitle}}</text>
+    </view>
+    <view class="header-right"></view>
+  </view>
+
+  <!-- Content -->
+  <scroll-view class="content-scroll" scroll-y wx:if="{{background}}">
+    <view class="bg-content">
+      <!-- Title Section -->
+      <view class="title-section">
+        <text class="bg-category">{{background.category}}</text>
+        <text class="bg-title">{{background.title}}</text>
+      </view>
+      
+      <!-- Main Content -->
+      <view class="content-block">
+        <view class="block-header">
+          <text class="block-icon">📜</text>
+          <text class="block-title">背景内容</text>
+        </view>
+        <text class="content-text">{{background.content}}</text>
+      </view>
+      
+      <!-- Relevance -->
+      <view class="content-block">
+        <view class="block-header">
+          <text class="block-icon">🔗</text>
+          <text class="block-title">与本章的关系</text>
+        </view>
+        <text class="content-text relevance">{{background.relevance}}</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- Navigation Bar -->
+  <view class="nav-bar" wx:if="{{background}}">
+    <view class="nav-btn {{hasPrev ? '' : 'disabled'}}" bindtap="prevBg">
+      <text class="nav-icon">‹</text>
+      <text class="nav-text">上一篇</text>
+    </view>
+    <view class="nav-indicator">
+      <text class="nav-count">{{index + 1}} / {{backgroundCount}}</text>
+    </view>
+    <view class="nav-btn {{hasNext ? '' : 'disabled'}}" bindtap="nextBg">
+      <text class="nav-text">下一篇</text>
+      <text class="nav-icon">›</text>
+    </view>
+  </view>
+</view>

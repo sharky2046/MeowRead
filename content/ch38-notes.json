@@ -1,0 +1,386 @@
+{
+  "chapterId": 38,
+  "chapterTitle": "38. Kid Sister",
+  "vocabulary": [
+    {
+      "word": "strident",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Loud and harsh; grating.",
+      "chinese": "刺耳的、尖锐的。声音大且令人不适的。",
+      "context": "...Watt was too busy responding at the controls to Yossarian’s strident instructions as Yossarian slipped the plane in on the bomb...",
+      "location": "第1段"
+    },
+    {
+      "word": "pass",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Yossarian had mulled his newfound knowledge about Appleby over in private for a day or two and then decided, as a good deed, to pass the word along to Appleby himself.",
+      "location": "第1段"
+    },
+    {
+      "word": "gunner",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A crew member who operates a gun on an aircraft.",
+      "chinese": "枪手、炮手。操作飞机上武器的人员。",
+      "context": "...levated flight deck and the feet of the faceless top turret gunner mounted high above. Yossarian longed to be where Aarfy coul...",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "...ith his stumpy arms resting comfortably on the backs of the pilot’s and co-pilot’s seats, pipe in hand, making affable small...",
+      "location": "第1段"
+    },
+    {
+      "word": "formation",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An arrangement of aircraft in flight.",
+      "chinese": "编队。飞行中飞机的排列方式。",
+      "context": "...d the other, in a zooming, rising roar, banking slowly into formation over mottled treetops, and circling the field at even speed...",
+      "location": "第1段"
+    },
+    {
+      "word": "airfield",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An area set aside for the takeoff and landing of aircraft.",
+      "chinese": "机场。供飞机起降的场地。",
+      "context": "...re not briefed at all, but were carried directly out on the airfield to the separate planes in which they were scheduled to fly...",
+      "location": "第1段"
+    },
+    {
+      "word": "altitude",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "The height in relation to sea level or ground level.",
+      "chinese": "海拔、高度。相对于海平面或地面的高度。",
+      "context": "The planes gained altitude steadily and were above nine thousand feet by the time they crossed into enemy territory.",
+      "location": "第1段"
+    },
+    {
+      "word": "medal",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A metal disc given as an award.",
+      "chinese": "勋章、奖章。作为奖赏颁发的金属圆牌。",
+      "context": "She was built like a dream and wore a chain around her neck with a medal of Saint Anthony hanging down inside the most beautiful bosom I never saw.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "He could barely read or write and had been assigned to Captain Black as assistant intelligence officer.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "Anyone who wants to get out of combat duty isn’t really crazy.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "...escape hatch. Instead there was the crawlway, and since the mess on the mission over Avignon he had learned to detest every...",
+      "location": "第1段"
+    },
+    {
+      "word": "navigator",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who directs the route of an aircraft.",
+      "chinese": "领航员。指挥飞机航线的人。",
+      "context": "A chubby, moon-faced navigator with little reptilian eyes and a pipe like Aarfy’s had trouble, too, and Yossarian used to chase him back from the nose as they turned toward the target, now minutes away.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "‘It must be a terrible temptation for Saint Anthony,’ I joked—just to put her at ease, you know.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "...top of the escape hatch inside a sheltering igloo of extra flak suits that he would have been happy to carry along with him...",
+      "location": "第1段"
+    },
+    {
+      "word": "briefing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A meeting for giving information or instructions.",
+      "chinese": "简报、任务布置。提供信息或指示的会议。",
+      "context": "...with Havermeyer riding down the long, straight road to the briefing room, where Major Danby, the fidgeting group operations off...",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "“Appleby, you’ve got flies in your eyes,” he whispered helpfully as they passed by each other in the doorway of the parachute tent on the day of the weekly milk run to Parma.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "It was a horrible joke, but Doc Daneeka didn’t laugh until Yossarian came to him one mission later and pleaded again, without any real expectation of success, to be grounded.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "Chief White Halfoat Doc Daneeka lived in a splotched gray tent with Chief White Halfoat, whom he feared and despised.",
+      "location": "第1段"
+    },
+    {
+      "word": "bombardier",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A member of a bomber crew who aims and releases the bombs.",
+      "chinese": "投弹手。轰炸机机组中瞄准投放炸弹的成员。",
+      "context": "One of the surprising things always was the sense of calm and utter silence, broken only by the test rounds fired from the machine guns, by an occasional toneless, terse remark over the intercom, and, at last, by the sobering pronouncement of the bombardier in each plane that they were at the I.",
+      "location": "第1段"
+    },
+    {
+      "word": "Catch-22",
+      "phonetic": "",
+      "level": "文化典故",
+      "english": "A paradoxical situation from which one cannot escape due to contradictory rules.",
+      "chinese": "第22条军规。一种因矛盾规则而无法摆脱的悖论困境。",
+      "context": "“Catch-22.",
+      "location": "第1段"
+    },
+    {
+      "word": "milk run",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A routine and uneventful military mission.",
+      "chinese": "轻松任务、例行飞行。安全无事的军事任务。",
+      "context": "“Appleby, you’ve got flies in your eyes,” he whispered helpfully as they passed by each other in the doorway of the parachute tent on the day of the weekly milk run to Parma.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“Appleby, you’ve got flies in your eyes,” he whispered helpfully as they passed by each other in the doorway of the parachute tent on the day of the weekly milk run to Parma.",
+      "location": "第1段"
+    },
+    {
+      "word": "relatives",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "For the rest, he obtained money from greedy relatives in exchange for shares of the profits.",
+      "location": "第1段"
+    },
+    {
+      "word": "precious",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "Bills piled up rapidly, and he was soon faced with the loss of his most precious medical instruments: his adding machine was repossessed, and then his typewriter.",
+      "location": "第1段"
+    },
+    {
+      "word": "instruments",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Bills piled up rapidly, and he was soon faced with the loss of his most precious medical instruments: his adding machine was repossessed, and then his typewriter.",
+      "location": "第1段"
+    },
+    {
+      "word": "repossessed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Bills piled up rapidly, and he was soon faced with the loss of his most precious medical instruments: his adding machine was repossessed, and then his typewriter.",
+      "location": "第1段"
+    },
+    {
+      "word": "overnight",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "“Most of the other doctors were soon in the service, and things picked up overnight.",
+      "location": "第1段"
+    },
+    {
+      "word": "discovered",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "I had examined myself pretty thoroughly and discovered that I was unfit for military service.",
+      "location": "第1段"
+    },
+    {
+      "word": "incurable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "But no, it wasn’t, and they sent this guy around just to make sure I really did have one leg amputated at the hip and was helplessly bedridden with incurable rheumatoid arthritis.",
+      "location": "第1段"
+    },
+    {
+      "word": "distrust",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Yossarian, we live in an age of distrust and deteriorating spiritual values.",
+      "location": "第1段"
+    },
+    {
+      "word": "intercourse",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "When I had them both together again I gave them a demonstration of intercourse with the rubber models I’ve got in my office.",
+      "location": "第1段"
+    },
+    {
+      "word": "reproductive",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective indicating a tendency or quality.",
+      "chinese": "表示某种倾向或品质的形容词。",
+      "context": "I’ve got these rubber models in my office with all the reproductive organs of both sexes that I keep locked up in separate cabinets to avoid a scandal.",
+      "location": "第1段"
+    },
+    {
+      "word": "injustices",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Doc Daneeka rose without a word and moved his chair outside the tent, his back bowed by the compact kit of injustices that was his perpetual burden.",
+      "location": "第1段"
+    },
+    {
+      "word": "reproachfully",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "“I don’t know what’s the matter with that guy,” he observed reproachfully.",
+      "location": "第1段"
+    },
+    {
+      "word": "undisguised",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Chief White Halfoat shook his head with undisguised admiration.",
+      "location": "第1段"
+    },
+    {
+      "word": "reasons",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "” Chief White Halfoat was a handsome, swarthy Indian from Oklahoma with a heavy, hard-boned face and tousled black hair, a half-blooded Creek from Enid who, for occult reasons of his own, had made up his mind to die of pneumonia.",
+      "location": "第1段"
+    },
+    {
+      "word": "disillusioned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He was a glowering, vengeful, disillusioned Indian who hated foreigners with names like Cathcart, Korn, Black and Havermeyer and wished they’d all go back to where their lousy ancestors had come from.",
+      "location": "第1段"
+    },
+    {
+      "word": "revenge",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "” Chief White Halfoat was out to revenge himself upon the white man.",
+      "location": "第1段"
+    },
+    {
+      "word": "receive",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective indicating a tendency or quality.",
+      "chinese": "表示某种倾向或品质的形容词。",
+      "context": "We were a walking business boom, and we began to receive invitations from some of the best hotels just for the amount of business we would drag into town with us.",
+      "location": "第1段"
+    },
+    {
+      "word": "inviting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Some of those invitations were mighty generous, but we couldn’t accept any because we were Indians and all the best hotels that were inviting us wouldn’t accept Indians as guests.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；Snowden，飞行途中阵亡的机组成员；Orr，Yossarian的室友，看似愚笨实则精明；Aarfy，Yossarian的领航员，冷漠无情",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

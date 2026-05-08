@@ -1,0 +1,386 @@
+{
+  "chapterId": 22,
+  "chapterTitle": "22. Milo the Mayor",
+  "vocabulary": [
+    {
+      "word": "arbitrary",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Based on random choice or personal whim.",
+      "chinese": "武断的、任意的。基于随机选择或个人喜好。",
+      "context": "..., leaped clownishly up to touch it at the exact moment some arbitrary gust of wind or minor miscalculation of McWatt’s senses dro...",
+      "location": "第1段"
+    },
+    {
+      "word": "desultory",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Lacking a plan, purpose, or enthusiasm.",
+      "chinese": "散漫的、漫无目的的。缺乏计划或热情。",
+      "context": "She knew she did not bore him, and she buffed or painted her fingernails studiously while he dozed or brooded and the desultory warm afternoon breeze vibrated delicately on the surface of the beach.",
+      "location": "第1段"
+    },
+    {
+      "word": "vapid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Offering nothing stimulating or challenging; dull.",
+      "chinese": "乏味的、无趣的。缺乏刺激性或吸引力的。",
+      "context": "...ined from death by the meager skill and intelligence of two vapid strangers, a beardless kid named Huple and a nervous nut li...",
+      "location": "第1段"
+    },
+    {
+      "word": "credulous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Inclined to believe too readily; gullible.",
+      "chinese": "轻信的、易受骗的。容易相信他人的。",
+      "context": "...climbed down from the plane and joshed hospitably with the credulous new pilot and bombardier during the jeep ride back to the s...",
+      "location": "第1段"
+    },
+    {
+      "word": "deference",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Humble submission and respect.",
+      "chinese": "敬意、顺从。谦卑的尊敬和服从。",
+      "context": "The other men wore swimming trunks in deference to Nurse Duckett, and in deference also to Nurse Cramer, who accompanied Nurse Duckett and Yossarian to the beach every time and sat haughtily by herself ten yards away.",
+      "location": "第1段"
+    },
+    {
+      "word": "log",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A regular record of a flight progress.",
+      "chinese": "飞行日志。记录飞行进度的正式文件。",
+      "context": "Yossarian had once stood on a jetty at dawn and watched a tufted round log that was drifting toward him on the tide turn unexpectedly into the bloated face of a drowned man; it was the first dead person he had ever seen.",
+      "location": "第1段"
+    },
+    {
+      "word": "propeller",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A mechanical device for propelling an aircraft.",
+      "chinese": "螺旋桨。推动飞机的机械装置。",
+      "context": "...enses dropped the speeding plane down just low enough for a propeller to slice him half away. Even people who were not there reme...",
+      "location": "第1段"
+    },
+    {
+      "word": "salute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...n’s throat as McWatt turned again, dipped his wings once in salute, decided oh, well, what the hell, and flew into a mountain....",
+      "location": "第1段"
+    },
+    {
+      "word": "court-martial",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military court for trying members of the armed forces.",
+      "chinese": "军事法庭。审判武装部队成员的军事法院。",
+      "context": "Dunbar Yossarian no longer gave a damn where his bombs fell, although he did not go as far as Dunbar, who dropped his bombs hundreds of yards past the village and would face a court-martial if it could ever be shown he had done it deliberately.",
+      "location": "第1段"
+    },
+    {
+      "word": "altitude",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "The height in relation to sea level or ground level.",
+      "chinese": "海拔、高度。相对于海平面或地面的高度。",
+      "context": "...of mountains in the middle and then, instead of maintaining altitude, jolted both engines open all the way, lurched up on one si...",
+      "location": "第1段"
+    },
+    {
+      "word": "range",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...Cathcart had obtained after Orr was lost. The practice bomb range was on the other side of Pianosa, and, flying back, McWatt...",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "...two of metal, sustained from death by the meager skill and intelligence of two vapid strangers, a beardless kid named Huple and a n...",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“Boy,” he said coldly, “you sure must be in pretty bad shape.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "A white parachute popped open suddenly in a surprising puff.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "As a lead bombardier again, Yossarian had McWatt for a pilot, and that was one consolation, although he was still so utterly undefended.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "Without a word even to Yossarian, Dunbar had washed his hands of the mission.",
+      "location": "第1段"
+    },
+    {
+      "word": "wing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...ration in the sky when he hungered to be demoted again to a wing plane with a loaded machine gun in the compartment instead...",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "...s new pilot and bombardier during the jeep ride back to the squadron, although he did not address a word to Yossarian until all...",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "...the demons tyrannizing him: at the smoky black puffs of the flak itself; at the German antiaircraft gunners below whom he co...",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "To the chaplain, who lived by himself in a spacious tent whose pointy top sealed him in gloomy solitude each night like the cap of a tomb, it seemed incredible that Yossarian really preferred living alone and wanted no roommates.",
+      "location": "第1段"
+    },
+    {
+      "word": "bombardier",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A member of a bomber crew who aims and releases the bombs.",
+      "chinese": "投弹手。轰炸机机组中瞄准投放炸弹的成员。",
+      "context": "As a lead bombardier again, Yossarian had McWatt for a pilot, and that was one consolation, although he was still so utterly undefended.",
+      "location": "第1段"
+    },
+    {
+      "word": "bomb bay",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...ssarian crawled slowly out of the nose and up on top of the bomb bay and wriggled back into the rear section of the plane—passin...",
+      "location": "第1段"
+    },
+    {
+      "word": "informed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "A brash assistant brought the chaplain a stolen Zippo cigarette lighter as a gift and informed him condescendingly that Wintergreen was too deeply involved with wartime activities to concern himself with matters so trivial as the number of missions men had to fly.",
+      "location": "第1段"
+    },
+    {
+      "word": "involved",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "A brash assistant brought the chaplain a stolen Zippo cigarette lighter as a gift and informed him condescendingly that Wintergreen was too deeply involved with wartime activities to concern himself with matters so trivial as the number of missions men had to fly.",
+      "location": "第1段"
+    },
+    {
+      "word": "incredible",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "To the chaplain, who lived by himself in a spacious tent whose pointy top sealed him in gloomy solitude each night like the cap of a tomb, it seemed incredible that Yossarian really preferred living alone and wanted no roommates.",
+      "location": "第1段"
+    },
+    {
+      "word": "undefended",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "As a lead bombardier again, Yossarian had McWatt for a pilot, and that was one consolation, although he was still so utterly undefended.",
+      "location": "第1段"
+    },
+    {
+      "word": "ineptitude",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...he could ever see was Aarfy, with whose fustian, moon-faced ineptitude he had finally lost all patience, and there were minutes of...",
+      "location": "第1段"
+    },
+    {
+      "word": "precision",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "...with a loaded machine gun in the compartment instead of the precision bombsight that he really had no need for, a powerful, heavy...",
+      "location": "第1段"
+    },
+    {
+      "word": "antiaircraft",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...at the smoky black puffs of the flak itself; at the German antiaircraft gunners below whom he could not even see and could not poss...",
+      "location": "第1段"
+    },
+    {
+      "word": "realized",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...Huple on the hideous first mission to Avignon the moment he realized the fantastic pickle he was in, the moment he found himself...",
+      "location": "第1段"
+    },
+    {
+      "word": "preposterous",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "...leby. Dobbs and Huple? Huple and Dobbs? Who were they? What preposterous madness to float in thin air two miles high on an inch or t...",
+      "location": "第1段"
+    },
+    {
+      "word": "outside",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...yawning, raw, melon-shaped hole as big as a football in the outside of his thigh, the unsevered, blood-soaked muscle fibers ins...",
+      "location": "第1段"
+    },
+    {
+      "word": "unsevered",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...hole as big as a football in the outside of his thigh, the unsevered, blood-soaked muscle fibers inside pulsating weirdly like b...",
+      "location": "第1段"
+    },
+    {
+      "word": "instant",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...foot long and made Yossarian moan in shock and sympathy the instant he spied it and nearly made him vomit. And the small, sligh...",
+      "location": "第1段"
+    },
+    {
+      "word": "replacement",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action or result.",
+      "chinese": "表示行为或结果的名词。",
+      "context": "...training flight to break in the new bombardier in the whole replacement crew Colonel Cathcart had obtained after Orr was lost. The...",
+      "location": "第1段"
+    },
+    {
+      "word": "revenge",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "...t hear. Yossarian, blazing with rage and almost sobbing for revenge, hurled himself down into the crawlway and fought his way t...",
+      "location": "第1段"
+    },
+    {
+      "word": "inertia",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...his way through against the dragging weight of gravity and inertia until he arrived at the main section and pulled himself up...",
+      "location": "第1段"
+    },
+    {
+      "word": "unmistakably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "McWatt turned stiff: “Go up,” Yossarian ordered unmistakably through his teeth in a low, menacing voice.",
+      "location": "第1段"
+    },
+    {
+      "word": "inertly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Yossarian’s hands weakened on McWatt’s neck and slid down off his shoulders to dangle inertly.",
+      "location": "第1段"
+    },
+    {
+      "word": "remorse",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Yossarian stepped down from the flight deck and seated himself on the floor, hanging his head with guilt and remorse.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；Snowden，飞行途中阵亡的机组成员；Orr，Yossarian的室友，看似愚笨实则精明；Nately，理想主义的年轻军官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "Milo的辛迪加帝国",
+      "category": "故事背景",
+      "content": "Milo建立了M&M辛迪加企业，利用战争进行全球贸易，甚至轰炸己方机场来履行合同。这是对资本主义战争经济的极致讽刺。",
+      "relevance": "Milo的故事线揭示了战争如何成为牟利工具。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

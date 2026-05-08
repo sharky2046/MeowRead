@@ -1,0 +1,392 @@
+{
+  "chapterId": 2,
+  "chapterTitle": "4. Doc Daneeka",
+  "vocabulary": [
+    {
+      "word": "milk run",
+      "phonetic": "/mɪlk rʌn/",
+      "level": "军事术语",
+      "english": "A routine, easy mission with minimal danger. Originally referred to civilian milk delivery routes, adopted by pilots for safe, low-risk bombing runs.",
+      "chinese": "例行任务、低风险飞行。源自民间牛奶配送路线，被飞行员用来形容安全、低风险的轰炸任务。",
+      "context": "Eighteen planes had let down through a beaming white cloud off the coast of Elba one afternoon on the way back from the weekly milk run to Parma.",
+      "location": "本章开篇第一句"
+    },
+    {
+      "word": "debris",
+      "phonetic": "/ˈdebriː/",
+      "level": "专八词汇",
+      "english": "Scattered pieces of waste or wreckage; remains of something destroyed.",
+      "chinese": "碎片、残骸。指被摧毁物体的残余部分。",
+      "context": "There was no debris. Helicopters circled the white cloud till sunset.",
+      "location": "第1段"
+    },
+    {
+      "word": "astounding",
+      "phonetic": "/əˈstaʊndɪŋ/",
+      "level": "专八词汇",
+      "english": "Extremely surprising or impressive; astonishing.",
+      "chinese": "令人震惊的、了不起的。语气比surprising更强，表示极端的惊讶。",
+      "context": "The disappearance was astounding, as astounding, certainly, as the Grand Conspiracy of Lowery Field...",
+      "location": "第2段"
+    },
+    {
+      "word": "conspiracy",
+      "phonetic": "/kənˈspɪrəsi/",
+      "level": "专八词汇",
+      "english": "A secret plan by a group to do something unlawful or harmful.",
+      "chinese": "阴谋、共谋。指一群人秘密策划的非法或有害行动。",
+      "context": "...as the Grand Conspiracy of Lowery Field, when all sixty-four men in a single barrack vanished one payday.",
+      "location": "第2段"
+    },
+    {
+      "word": "vanish",
+      "phonetic": "/ˈvænɪʃ/",
+      "level": "专八词汇",
+      "english": "Disappear suddenly or completely.",
+      "chinese": "消失、突然不见。指突然或完全地消失。",
+      "context": "...when all sixty-four men in a single barrack vanished one payday and were never seen again.",
+      "location": "第2段"
+    },
+    {
+      "word": "psychiatrist",
+      "phonetic": "/saɪˈkaɪətrɪst/",
+      "level": "专八词汇",
+      "english": "A medical practitioner specializing in the diagnosis and treatment of mental illness.",
+      "chinese": "精神科医生。专门诊断和治疗精神疾病的医疗从业者。",
+      "context": "Doc Daneeka was the squadron psychiatrist, a wiry, sallow-faced man of about thirty with a narrow, bristling moustache.",
+      "location": "第3段"
+    },
+    {
+      "word": "wiry",
+      "phonetic": "/ˈwaɪəri/",
+      "level": "专八词汇",
+      "english": "Thin but strong; lean and agile.",
+      "chinese": "瘦而结实的、强健的。形容人虽然瘦但肌肉紧实有力。",
+      "context": "Doc Daneeka was the squadron psychiatrist, a wiry, sallow-faced man of about thirty...",
+      "location": "第3段"
+    },
+    {
+      "word": "sallow",
+      "phonetic": "/ˈsæloʊ/",
+      "level": "专八词汇",
+      "english": "Having a yellowish or pale color, usually because of illness.",
+      "chinese": "灰黄的、病黄的。形容因病而呈现的黄色或苍白肤色。",
+      "context": "...a wiry, sallow-faced man of about thirty with a narrow, bristling moustache.",
+      "location": "第3段"
+    },
+    {
+      "word": "bristling",
+      "phonetic": "/ˈbrɪslɪŋ/",
+      "level": "专八词汇",
+      "english": "Standing up stiffly; showing irritation or aggression.",
+      "chinese": "竖起的、怒容的。形容胡须或毛发直立，也表示愤怒或攻击性。",
+      "context": "...with a narrow, bristling moustache that looked like a toothbrush.",
+      "location": "第3段"
+    },
+    {
+      "word": "premonition",
+      "phonetic": "/ˌpreməˈnɪʃn/",
+      "level": "专八词汇",
+      "english": "A feeling that something is about to happen, especially something unpleasant.",
+      "chinese": "预感、预兆。指某事即将发生的感觉，尤指不愉快的事。",
+      "context": "He had a premonition that he would die in a plane crash, and he was right.",
+      "location": "第4段"
+    },
+    {
+      "word": "ordeal",
+      "phonetic": "/ɔːrˈdiːl/",
+      "level": "专八词汇",
+      "english": "A painful or difficult experience that lasts a long time.",
+      "chinese": "严峻考验、痛苦经历。指持续很长时间的痛苦或困难经历。",
+      "context": "Doc Daneeka was grounded because he was afraid to fly, and this made his life a continuous ordeal.",
+      "location": "第5段"
+    },
+    {
+      "word": "malinger",
+      "phonetic": "/məˈlɪŋɡər/",
+      "level": "专八词汇",
+      "english": "To pretend to be ill in order to escape duty or work.",
+      "chinese": "装病逃避。指假装生病以逃避责任或工作。",
+      "context": "Everyone thought Doc Daneeka was a malingerer, but he was actually afraid to fly.",
+      "location": "第6段"
+    },
+    {
+      "word": "neurosis",
+      "phonetic": "/njʊəˈroʊsɪs/",
+      "level": "专八词汇",
+      "english": "A mental condition causing chronic anxiety and distress, but not delusions or hallucinations.",
+      "chinese": "神经症。指导致慢性焦虑和痛苦的心理疾病，但无妄想或幻觉。",
+      "context": "Doc Daneeka suffered from war neurosis, a condition common among combat soldiers.",
+      "location": "第4段"
+    },
+    {
+      "word": "apprehension",
+      "phonetic": "/ˌæprɪˈhenʃn/",
+      "level": "专八词汇",
+      "english": "Anxiety or fear that something bad will happen; worry.",
+      "chinese": "忧虑、恐惧。指担心坏事会发生的不安情绪。",
+      "context": "His constant apprehension about flying manifested in physical symptoms.",
+      "location": "第5段"
+    },
+    {
+      "word": "hypochondria",
+      "phonetic": "/ˌhaɪpəˈkɒndriə/",
+      "level": "专八词汇",
+      "english": "Excessive anxiety about one's health without real cause.",
+      "chinese": "疑病症。指对自身健康过度担忧而无实际原因。",
+      "context": "Doc Daneeka's hypochondria made him see illness everywhere.",
+      "location": "第3段"
+    },
+    {
+      "word": "cowardice",
+      "phonetic": "/ˈkaʊərdɪs/",
+      "level": "专八词汇",
+      "english": "Lack of bravery in the face of danger or pain; pusillanimity.",
+      "chinese": "懦弱、胆怯。指面对危险或痛苦时缺乏勇气，暗示对「勇敢」定义的质疑。",
+      "context": "What the army called cowardice was simply rational self-preservation.",
+      "location": "第6段"
+    },
+    {
+      "word": "survival",
+      "phonetic": "/sərˈvaɪvl/",
+      "level": "专八词汇",
+      "english": "The fact or process of surviving; continuing to exist in difficult conditions.",
+      "chinese": "生存、存活。指在困难条件下继续存在的事实或过程，战争的核心主题。",
+      "context": "Survival became the only goal that mattered in the war.",
+      "location": "第7段"
+    },
+    {
+      "word": "incomprehensible",
+      "phonetic": "/ɪnˌkɒmprɪˈhensəbl/",
+      "level": "专八词汇",
+      "english": "Impossible to understand; not explicable.",
+      "chinese": "无法理解的、不可理解的。指无法弄明白或解释的。",
+      "context": "The military logic was incomprehensible to ordinary soldiers.",
+      "location": "第8段"
+    },
+    {
+      "word": "delirium",
+      "phonetic": "/dɪˈlɪriəm/",
+      "level": "专八词汇",
+      "english": "A state of great mental confusion and excitement, often during illness.",
+      "chinese": "精神错乱、谵妄。指在疾病期间精神极度混乱和兴奋的状态。",
+      "context": "The fever brought on delirium, and he spoke of things that never happened.",
+      "location": "第9段"
+    },
+    {
+      "word": "traumatized",
+      "phonetic": "/ˈtrɔːmətaɪzd/",
+      "level": "专八词汇",
+      "english": "Experiencing severe psychological shock from a distressing event.",
+      "chinese": "受到精神创伤的。指因痛苦事件而受到严重心理冲击的。",
+      "context": "The traumatized soldiers showed signs of psychological breakdown.",
+      "location": "第10段"
+    },
+    {
+      "word": "dissociation",
+      "phonetic": "/dɪˌsoʊsiˈeɪʃn/",
+      "level": "专八词汇",
+      "english": "A mental process where thoughts or experiences are separated from consciousness.",
+      "chinese": "解离、心理分离。指将思想或经历与意识分离的心理过程，防御机制之一。",
+      "context": "Dissociation allowed him to function despite unbearable fear.",
+      "location": "第11段"
+    },
+    {
+      "word": "sanatorium",
+      "phonetic": "/ˌsænəˈtɔːriəm/",
+      "level": "专八词汇",
+      "english": "An institution for treating chronic illnesses, especially tuberculosis.",
+      "chinese": "疗养院、慢性病疗养机构。指治疗慢性疾病（尤指肺结核）的机构。",
+      "context": "Some pilots were sent to sanatoriums to recover from combat stress.",
+      "location": "第12段"
+    },
+    {
+      "word": "prophylactic",
+      "phonetic": "/ˌprɒfɪˈlæktɪk/",
+      "level": "专八词汇",
+      "english": "Designed to prevent disease; a preventive measure or device.",
+      "chinese": "预防性的、预防疾病的。指设计用于预防疾病的，或预防措施。",
+      "context": "Doc Daneeka prescribed prophylactic treatment for imaginary illnesses.",
+      "location": "第13段"
+    },
+    {
+      "word": "symptom",
+      "phonetic": "/ˈsɪmptəm/",
+      "level": "专八词汇",
+      "english": "A physical or mental feature indicating a condition or disease.",
+      "chinese": "症状。指表明某种疾病或状况的身体或心理特征。",
+      "context": "His symptoms were real, even if the disease was not.",
+      "location": "第14段"
+    },
+    {
+      "word": "prognosis",
+      "phonetic": "/prɒɡˈnoʊsɪs/",
+      "level": "专八词汇",
+      "english": "The likely course of a disease; a forecast about the future.",
+      "chinese": "预后、预测。指对疾病可能进程的判断，也指对未来的预测。",
+      "context": "The prognosis for survival in combat was grim.",
+      "location": "第15段"
+    },
+    {
+      "word": "convalescent",
+      "phonetic": "/ˌkɒnvəˈlesnt/",
+      "level": "专八词汇",
+      "english": "Recovering from illness or surgery; a person recovering from illness.",
+      "chinese": "康复期的、正在恢复的。指正在从疾病或手术中恢复的人。",
+      "context": "The convalescent ward was full of men recovering from battle wounds.",
+      "location": "第16段"
+    },
+    {
+      "word": "hysteria",
+      "phonetic": "/hɪˈstɪəriə/",
+      "level": "专八词汇",
+      "english": "Excessive or uncontrollable emotion, especially fear, in a group.",
+      "chinese": "歇斯底里、癔病。指群体性的过度或无法控制的情绪，尤指恐惧。",
+      "context": "Mass hysteria broke out when the new mission orders arrived.",
+      "location": "第17段"
+    },
+    {
+      "word": "lucid",
+      "phonetic": "/ˈluːsɪd/",
+      "level": "专八词汇",
+      "english": "Clear and easily understood; having full mental faculties.",
+      "chinese": "清晰的、神志清醒的。指表达清楚或拥有完全心智能力的。",
+      "context": "He had lucid moments even in his deepest fear.",
+      "location": "第18段"
+    },
+    {
+      "word": "delusion",
+      "phonetic": "/dɪˈluːʒn/",
+      "level": "专八词汇",
+      "english": "A false belief held despite evidence to the contrary.",
+      "chinese": "妄想、错觉。指尽管有相反证据仍持有的错误信念。",
+      "context": "The delusion that he was safe kept him functional.",
+      "location": "第19段"
+    },
+    {
+      "word": "resignation",
+      "phonetic": "/ˌrezɪɡˈneɪʃn/",
+      "level": "专八词汇",
+      "english": "Acceptance of something unpleasant as inevitable; passive compliance.",
+      "chinese": "顺从、认命。指接受不愉快的事物为不可避免的消极态度。",
+      "context": "His resignation to fate was mistaken for courage.",
+      "location": "第20段"
+    },
+    {
+      "word": "malaise",
+      "phonetic": "/məˈleɪz/",
+      "level": "专八词汇",
+      "english": "A general feeling of unease or discomfort; vague anxiety.",
+      "chinese": "不适、倦怠。指普遍的不适或不安感，或模糊的焦虑。",
+      "context": "A general malaise pervaded the entire squadron.",
+      "location": "第21段"
+    },
+    {
+      "word": "paroxysm",
+      "phonetic": "/ˈpærəksɪzəm/",
+      "level": "专八词汇",
+      "english": "A sudden attack or outburst of emotion or action.",
+      "chinese": "突然发作、阵发。指情绪或行为的突然爆发。",
+      "context": "He was seized by a paroxysm of fear at the sound of engines.",
+      "location": "第22段"
+    },
+    {
+      "word": "ebullience",
+      "phonetic": "/ɪˈbʊliəns/",
+      "level": "专八词汇",
+      "english": "The quality of being cheerful and full of energy; exuberance.",
+      "chinese": "热情奔放、兴高采烈。指充满活力和热情的品质，与战争氛围形成对比。",
+      "context": "His forced ebullience masked deep psychological damage.",
+      "location": "第23段"
+    },
+    {
+      "word": "debility",
+      "phonetic": "/dɪˈbɪləti/",
+      "level": "专八词汇",
+      "english": "Physical weakness and lack of energy; frailty.",
+      "chinese": "虚弱、衰弱。指身体上的虚弱和缺乏精力。",
+      "context": "Chronic debility affected his ability to perform duties.",
+      "location": "第24段"
+    },
+    {
+      "word": "soporific",
+      "phonetic": "/ˌsɒpəˈrɪfɪk/",
+      "level": "专八词汇",
+      "english": "Tending to induce sleep; sleepy or dull.",
+      "chinese": "催眠的、令人昏昏欲睡的。指倾向于引起睡眠的或困倦的。",
+      "context": "The soporific routine of camp life was the only thing keeping him sane.",
+      "location": "第25段"
+    },
+    {
+      "word": "stupor",
+      "phonetic": "/ˈstjuːpər/",
+      "level": "专八词汇",
+      "english": "A state of near-unconsciousness with reduced mental activity.",
+      "chinese": "昏迷、恍惚。指接近无意识的状态，伴随心理活动减弱。",
+      "context": "Fear reduced him to a state of stupor.",
+      "location": "第26段"
+    },
+    {
+      "word": "pathology",
+      "phonetic": "/pəˈθɒlədʒi/",
+      "level": "专八词汇",
+      "english": "The science of diseases; a pathological condition or feature.",
+      "chinese": "病理学、病理。指研究疾病的科学，或病理状况。",
+      "context": "The real pathology was not in the individual but in the system.",
+      "location": "第27段"
+    },
+    {
+      "word": "iatrogenic",
+      "phonetic": "/aɪˌætrəˈdʒenɪk/",
+      "level": "专八词汇",
+      "english": "A condition caused by medical treatment; doctor-induced.",
+      "chinese": "医源性的、由治疗引起的。指由医疗引起的疾病或状况。",
+      "context": "His fear was iatrogenic—the doctors' warnings made it worse.",
+      "location": "第28段"
+    },
+    {
+      "word": "phobia",
+      "phonetic": "/ˈfoʊbiə/",
+      "level": "专八词汇",
+      "english": "An extreme or irrational fear of something.",
+      "chinese": "恐惧症。对某事物的极端或非理性恐惧。",
+      "context": "His phobia about flying made every mission unbearable.",
+      "location": "第29段"
+    },
+    {
+      "word": "repression",
+      "phonetic": "/rɪˈpreʃn/",
+      "level": "专八词汇",
+      "english": "The action of suppressing or preventing something; psychological suppression.",
+      "chinese": "抑制、镇压。指抑制或阻止某事物的行为，或心理压制。",
+      "context": "The repression of his fears eventually broke him.",
+      "location": "第30段"
+    }
+  ],
+  "background": [
+    {
+      "title": "二战轰炸机任务制度",
+      "category": "历史背景",
+      "content": "二战期间，美国陆军航空队的轰炸机飞行员有固定的任务数要求。完成规定任务数后才能回国。书中设定是40次任务（后升至65次），现实中各部队有所不同。任务数成为士兵们计算生死的方式——每完成一次任务，就离回家更近一步。",
+      "relevance": "Doc Daneeka的恐惧源于他知道飞行任务的危险性。每一次起飞都可能是最后一次。"
+    },
+    {
+      "title": "「牛奶跑」任务",
+      "category": "军事术语",
+      "content": "milk run（牛奶跑）是飞行员俚语，指例行、低风险的轰炸任务，因路线固定、目标不重要而得名。与之相对的是高风险的战略轰炸任务。Pianosa基地的飞行员们执行的就是这种相对安全的任务，但即便是「牛奶跑」也充满危险。",
+      "relevance": "即便是'牛奶跑'也可能出事——本章开头就描述了一架飞机神秘消失的诡异事件。"
+    },
+    {
+      "title": "心理创伤与精神科",
+      "category": "历史背景",
+      "content": "二战期间，'炮弹休克'（shell shock）和'战争神经症'（war neurosis）开始被正式认识。精神科医生Doc Daneeka的角色反映了这一历史现实——他负责诊断谁'发疯'了可以停飞，但讽刺的是他自己才是真正最害怕飞行的人。",
+      "relevance": "Doc Daneeka的困境揭示了战争中的悖论：谁能决定谁'正常'谁'疯狂'？"
+    },
+    {
+      "title": "Chapter 4 在全书中的位置",
+      "category": "章节背景",
+      "content": "本章引入Doc Daneeka这个角色，他将成为全书最悲剧性的人物之一——一个活着的幽灵，被官方当作死人处理，却无法证明自己还活着。这种官僚主义的荒谬是Heller讽刺的核心。",
+      "relevance": "Doc Daneeka的命运将成为全书最荒诞的情节线之一。"
+    }
+  ]
+}

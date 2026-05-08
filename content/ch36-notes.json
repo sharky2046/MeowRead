@@ -1,0 +1,386 @@
+{
+  "chapterId": 36,
+  "chapterTitle": "36. The Cellar",
+  "vocabulary": [
+    {
+      "word": "prolix",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Using or containing too many words; tediously lengthy.",
+      "chinese": "冗长的、啰嗦的。文字或言语过于啰嗦。",
+      "context": "He found them too prolix.",
+      "location": "第1段"
+    },
+    {
+      "word": "morale",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "The confidence and enthusiasm of a person or group.",
+      "chinese": "士气。个人或团体的信心和热情。",
+      "context": "What’s going to happen to their morale?",
+      "location": "第1段"
+    },
+    {
+      "word": "navigator",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who directs the route of an aircraft.",
+      "chinese": "领航员。指挥飞机航线的人。",
+      "context": "” Captain Aardvaark, Yossarian’s plump, pipe-smoking navigator, would say from the confusion of maps he had created at Yossarian’s side in the nose of the ship.",
+      "location": "第1段"
+    },
+    {
+      "word": "trench",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A long, narrow ditch used in warfare for protection.",
+      "chinese": "战壕。战争中用于防护的长窄壕沟。",
+      "context": "Hungry Joe was babbling incoherently when they fished him out from the dank bottom of the slit trench, babbling of snakes, rats and spiders.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "...who insisted on only forty missions as a completed tour of duty. “Why don’t you just smile and make the best of it?” he adv...",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "” they would demand in a rage after the mission.",
+      "location": "第1段"
+    },
+    {
+      "word": "wing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Furthermore, it was none of General Peckem’s goddam business how the tents in General Dreedle’s wing were pitched.",
+      "location": "第1段"
+    },
+    {
+      "word": "formation",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An arrangement of aircraft in flight.",
+      "chinese": "编队。飞行中飞机的排列方式。",
+      "context": "Havermeyer was a lead bombardier who never took evasive action going in to the target and thereby increased the danger of all the men who flew in the same formation with him.",
+      "location": "第1段"
+    },
+    {
+      "word": "ditch",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Make a forced landing on water; also a trench.",
+      "chinese": "水上迫降；壕沟。",
+      "context": "The administration area in which Hungry Joe had pitched his tent by mistake lay in the center of the squadron between the ditch, with its rusted railroad tracks, and the tilted black bituminous road.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "...violently as he wove his way through the filthy barrages of flak that the six planes were soon flung out all over the sky li...",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "It was still more frustrating to try to appeal directly to Major Major, the long and bony squadron commander, who looked a little bit like Henry Fonda in distress and went jumping out the window of his office each time Yossarian bullied his way past Sergeant Towser to speak to him about it.",
+      "location": "第1段"
+    },
+    {
+      "word": "bombardier",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A member of a bomber crew who aims and releases the bombs.",
+      "chinese": "投弹手。轰炸机机组中瞄准投放炸弹的成员。",
+      "context": "Havermeyer was a lead bombardier who never took evasive action going in to the target and thereby increased the danger of all the men who flew in the same formation with him.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "Havermeyer Actually, no one was around when Yossarian returned from the hospital but Orr and the dead man in Yossarian’s tent.",
+      "location": "第1段"
+    },
+    {
+      "word": "bomb bay",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“Bomb bay clear,” Sergeant Knight in the back would announce.",
+      "location": "第1段"
+    },
+    {
+      "word": " orderly room",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Having him lying around all day annoyed Yossarian so much that he had gone to the orderly room several times to complain to Sergeant Towser, who refused to admit that the dead man even existed, which, of course, he no longer did.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron commander",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "It was still more frustrating to try to appeal directly to Major Major, the long and bony squadron commander, who looked a little bit like Henry Fonda in distress and went jumping out the window of his office each time Yossarian bullied his way past Sergeant Towser to speak to him about it.",
+      "location": "第1段"
+    },
+    {
+      "word": "air force",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Wintergreen, mail clerk at Twenty-seventh Air Force Headquarters.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Havermeyer Actually, no one was around when Yossarian returned from the hospital but Orr and the dead man in Yossarian’s tent.",
+      "location": "第1段"
+    },
+    {
+      "word": "distress",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "It was still more frustrating to try to appeal directly to Major Major, the long and bony squadron commander, who looked a little bit like Henry Fonda in distress and went jumping out the window of his office each time Yossarian bullied his way past Sergeant Towser to speak to him about it.",
+      "location": "第1段"
+    },
+    {
+      "word": "disturbed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He even disturbed Orr, who was not easy to live with, either, and who, on the day Yossarian came back, was tinkering with the faucet that fed gasoline into the stove he had started building while Yossarian was in the hospital.",
+      "location": "第1段"
+    },
+    {
+      "word": "replied",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “When I was a kid,” Orr replied, “I used to walk around all day with crab apples in my cheeks.",
+      "location": "第1段"
+    },
+    {
+      "word": "removing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "” Yossarian put aside the musette bag from which he had begun removing his toilet articles and braced himself suspiciously.",
+      "location": "第1段"
+    },
+    {
+      "word": "interminably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...y pieces out carefully, counting and then studying each one interminably as though he had never seen anything remotely similar befor...",
+      "location": "第1段"
+    },
+    {
+      "word": "remotely",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...each one interminably as though he had never seen anything remotely similar before, and then reassembling the whole apparatus,...",
+      "location": "第1段"
+    },
+    {
+      "word": "reassembling",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...e had never seen anything remotely similar before, and then reassembling the whole apparatus, over and over and over and over again,...",
+      "location": "第1段"
+    },
+    {
+      "word": "indication",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "...ith no loss of patience or interest, no sign of fatigue, no indication of ever concluding. Yossarian watched him tinkering and fel...",
+      "location": "第1段"
+    },
+    {
+      "word": "disaffiliated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Why,” swore Yossarian at him approvingly, “you evil-eyed, mechanically-aptituded, disaffiliated son of a bitch, did you walk around with anything in your cheeks?",
+      "location": "第1段"
+    },
+    {
+      "word": "repeated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "“I wanted apple cheeks,” Orr repeated.",
+      "location": "第1段"
+    },
+    {
+      "word": "reputation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "“I did it to protect my good reputation in case anyone ever caught me walking around with crab apples in my cheeks.",
+      "location": "第1段"
+    },
+    {
+      "word": "outside",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "It would do no more good to ask than it had done to ask him why that whore had kept beating him over the head with her shoe that morning in Rome in the cramped vestibule outside the open door of Nately’s whore’s kid sister’s room.",
+      "location": "第1段"
+    },
+    {
+      "word": "incandescent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...r’s room. She was a tall, strapping girl with long hair and incandescent blue veins converging populously beneath her cocoa-colored...",
+      "location": "第1段"
+    },
+    {
+      "word": "reprovingly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...ked except the aproned and sweatered old woman, who clucked reprovingly, and the lecherous, dissipated old man, who cackled aloud h...",
+      "location": "第1段"
+    },
+    {
+      "word": "dissipated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...ered old woman, who clucked reprovingly, and the lecherous, dissipated old man, who cackled aloud hilariously through the whole ep...",
+      "location": "第1段"
+    },
+    {
+      "word": "infuriating",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...e she landed with the heel of her shoe, Orr giggled louder, infuriating her still further so that she flew up still higher into the...",
+      "location": "第1段"
+    },
+    {
+      "word": "remember",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "“Do you remember,” Orr said, “that time in Rome when that girl who can’t stand you kept hitting me over the head with the heel of her shoe?",
+      "location": "第1段"
+    },
+    {
+      "word": "mistake",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "The administration area in which Hungry Joe had pitched his tent by mistake lay in the center of the squadron between the ditch, with its rusted railroad tracks, and the tilted black bituminous road.",
+      "location": "第1段"
+    },
+    {
+      "word": "missing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...hey wanted to go, buxom, young, homely, grinning girls with missing teeth whom they could drive off the road and lie down in th...",
+      "location": "第1段"
+    },
+    {
+      "word": "precise",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A verb meaning to cause to become.",
+      "chinese": "使成为…的动词。",
+      "context": "He was a spry, suave and very precise general who knew the circumference of the equator and always wrote “enhanced” when he meant “increased”.",
+      "location": "第1段"
+    },
+    {
+      "word": "incensed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He was a prick, and no one knew this better than General Dreedle, who was incensed by General Peckem’s recent directive requiring all tents in the Mediterranean theater of operations to be pitched along parallel lines with entrances facing back proudly toward the Washington Monument.",
+      "location": "第1段"
+    },
+    {
+      "word": "requiring",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "He was a prick, and no one knew this better than General Dreedle, who was incensed by General Peckem’s recent directive requiring all tents in the Mediterranean theater of operations to be pitched along parallel lines with entrances facing back proudly toward the Washington Monument.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Orr，Yossarian的室友，看似愚笨实则精明；Nately，理想主义的年轻军官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

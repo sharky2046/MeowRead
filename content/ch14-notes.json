@@ -1,0 +1,386 @@
+{
+  "chapterId": 14,
+  "chapterTitle": "14. Kid Sampson",
+  "vocabulary": [
+    {
+      "word": "fervor",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Intense and passionate feeling.",
+      "chinese": "热情、热烈。强烈而激昂的感情。",
+      "context": "” he demanded excitedly in a fervor of proud and blissful anticipation.",
+      "location": "第1段"
+    },
+    {
+      "word": "docile",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Ready to accept control or instruction; submissive.",
+      "chinese": "温顺的、听话的。容易接受控制或指导的。",
+      "context": "She was succulent, sweet, docile and dumb, and she drove everyone crazy but General Dreedle.",
+      "location": "第1段"
+    },
+    {
+      "word": "arbitrary",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Based on random choice or personal whim.",
+      "chinese": "武断的、任意的。基于随机选择或个人喜好。",
+      "context": "His moods were arbitrary and unpredictable.",
+      "location": "第1段"
+    },
+    {
+      "word": "resolution",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "A firm decision to do or not to do something.",
+      "chinese": "决心、决议。做某事的坚定决定。",
+      "context": "” General Dreedle’s great, red domineering face was gnarled with perplexity and oaken with awesome resolution.",
+      "location": "第1段"
+    },
+    {
+      "word": "ominous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Giving the worrying impression that something bad is going to happen.",
+      "chinese": "不祥的、预兆不好的。令人担心将有坏事发生。",
+      "context": "Major --- de Coverley was an ominous, incomprehensible presence who kept him constantly on edge and of whom even Colonel Korn tended to be wary.",
+      "location": "第1段"
+    },
+    {
+      "word": "temerity",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "No one even knew Major --- de Coverley’s first name, because no one had ever had the temerity to ask him.",
+      "location": "第1段"
+    },
+    {
+      "word": "didactic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "...eks as he listened to Major Danby describe in a monotonous, didactic male drone the heavy concentrations of flak awaiting them a...",
+      "location": "第1段"
+    },
+    {
+      "word": "nemesis",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "Intuition warned him that he was drawing close to some immense and inscrutable cosmic climax, and his broad, meaty, towering frame tingled from head to toe at the thought that Yossarian, whoever he would eventually turn out to be, was destined to serve as his nemesis.",
+      "location": "第1段"
+    },
+    {
+      "word": "ponderous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Slow and clumsy because of great weight.",
+      "chinese": "笨重的、沉闷的。因沉重而行动缓慢。",
+      "context": "He had a nurse and a son-in law, and he was prone to long, ponderous silences when he had not been drinking too much.",
+      "location": "第1段"
+    },
+    {
+      "word": "intransigent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Unwilling to change one's views; stubborn.",
+      "chinese": "不妥协的、不让步的。",
+      "context": "” General Dreedle could be as intransigent with anyone else when displeased as he was with Colonel Moodus.",
+      "location": "第1段"
+    },
+    {
+      "word": "pass",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "The first time I make a pass at her or any other girl he’ll bust me right down to private and put me on K.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "...then he wished that Major --- de Coverley were back in his squadron where he belonged so that he could be watched. In a little...",
+      "location": "第1段"
+    },
+    {
+      "word": "roster",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "” Colonel Moodus checked his roster.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "He licked his parched, thirsting lips with a sticky tongue and moaned in misery again, loudly enough this time to attract the startled, searching glances of the men sitting around him on the rows of crude wooden benches in their chocolate-colored coveralls and stitched white parachute harnesses.",
+      "location": "第1段"
+    },
+    {
+      "word": "range",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...vals: Ferrara Bologna (bomb line moved on map during) Skeet range Naked man information (after Avignon) Then he added: Food p...",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "...al Dreedle, because General Peckem had the discernment, the intelligence and the Ivy League background to appreciate and enjoy him a...",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "As Colonel Korn often remarked, the war was crawling with group commanders who were merely doing their duty, and it required just some sort of dramatic gesture like making his group fly more combat missions than any other bomber group to spotlight his unique qualities of leadership.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "...monotonous, didactic male drone the heavy concentrations of flak awaiting them at Avignon, and he moaned in deep despair sud...",
+      "location": "第1段"
+    },
+    {
+      "word": "bombardier",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A member of a bomber crew who aims and releases the bombs.",
+      "chinese": "投弹手。轰炸机机组中瞄准投放炸弹的成员。",
+      "context": "...real feather in his cap by getting a medal approved for the bombardier who had gotten him the real black eye in the first place by...",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "...for him. So had the tampering with the bomb line before the mission to Bologna and the seven-day delay in destroying the bridge...",
+      "location": "第1段"
+    },
+    {
+      "word": "wing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "General Dreedle, the wing commander, was a blunt, chunky, barrel-chested man in his early fifties.",
+      "location": "第1段"
+    },
+    {
+      "word": "formation",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An arrangement of aircraft in flight.",
+      "chinese": "编队。飞行中飞机的排列方式。",
+      "context": "As soon as the latch of the door had clicked shut, the whole humiliating recollection of the naked man in formation came cascading down upon him in a mortifying, choking flood of stinging details.",
+      "location": "第1段"
+    },
+    {
+      "word": "medal",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A metal disc given as an award.",
+      "chinese": "勋章、奖章。作为奖赏颁发的金属圆牌。",
+      "context": "...ugh he had won another real feather in his cap by getting a medal approved for the bombardier who had gotten him the real bla...",
+      "location": "第1段"
+    },
+    {
+      "word": "briefing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A meeting for giving information or instructions.",
+      "chinese": "简报、任务布置。提供信息或指示的会议。",
+      "context": "...ng (during Bologna) and Moaning (epidemic of during Avignon briefing) Then he added: Chaplain (hanging around officers’ club eve...",
+      "location": "第1段"
+    },
+    {
+      "word": "air force",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Someone at Twenty-seventh Air Force Headquarters had it in for him and sent back every report he wrote with a blistering rebuke, and Colonel Korn had bribed a clever mail clerk there named Wintergreen to try to find out who it was.",
+      "location": "第1段"
+    },
+    {
+      "word": "wing commander",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "General Dreedle, the wing commander, was a blunt, chunky, barrel-chested man in his early fifties.",
+      "location": "第1段"
+    },
+    {
+      "word": "recollection",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "As soon as the latch of the door had clicked shut, the whole humiliating recollection of the naked man in formation came cascading down upon him in a mortifying, choking flood of stinging details.",
+      "location": "第1段"
+    },
+    {
+      "word": "unlikely",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "There was a sinister and unlikely coincidence exposed that was too diabolical in implication to be anything less than the most hideous of omens.",
+      "location": "第1段"
+    },
+    {
+      "word": "intolerable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "He climbed to his feet with an air of intolerable woe and began moving about his office.",
+      "location": "第1段"
+    },
+    {
+      "word": "recalled",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...p, although losing a plane there the second time around, he recalled in dejection, had been another black eye, even though he ha...",
+      "location": "第1段"
+    },
+    {
+      "word": "intuition",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "Intuition warned him that he was drawing close to some immense and inscrutable cosmic climax, and his broad, meaty, towering frame tingled from head to toe at the thought that Yossarian, whoever he would eventually turn out to be, was destined to serve as his nemesis.",
+      "location": "第1段"
+    },
+    {
+      "word": "inscrutable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "Intuition warned him that he was drawing close to some immense and inscrutable cosmic climax, and his broad, meaty, towering frame tingled from head to toe at the thought that Yossarian, whoever he would eventually turn out to be, was destined to serve as his nemesis.",
+      "location": "第1段"
+    },
+    {
+      "word": "reminder",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "He wrote his reminder to himself in a heavy and decisive hand, amplifying it sharply with a series of coded punctuation marks and underlining the whole message twice, so that it read: Yossarian!",
+      "location": "第1段"
+    },
+    {
+      "word": "underlining",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "He wrote his reminder to himself in a heavy and decisive hand, amplifying it sharply with a series of coded punctuation marks and underlining the whole message twice, so that it read: Yossarian!",
+      "location": "第1段"
+    },
+    {
+      "word": "insidious",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "It was like seditious and insidious too, and like socialist, suspicious, fascist and Communist.",
+      "location": "第1段"
+    },
+    {
+      "word": "distasteful",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning full of.",
+      "chinese": "充满…的形容词。",
+      "context": "It was an odious, alien, distasteful name, that just did not inspire confidence.",
+      "location": "第1段"
+    },
+    {
+      "word": "inspire",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "It was an odious, alien, distasteful name, that just did not inspire confidence.",
+      "location": "第1段"
+    },
+    {
+      "word": "unconsciously",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Almost unconsciously, he picked up a plum tomato from the top of one of the bushels and took a voracious bite.",
+      "location": "第1段"
+    },
+    {
+      "word": "premium",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "...or sale to Milo, who paid Colonel Cathcart and Colonel Korn premium prices for them. Colonel Cathcart often wondered if what th...",
+      "location": "第1段"
+    },
+    {
+      "word": "disagree",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Colonel Korn was the lawyer, and if Colonel Korn assured him that fraud, extortion, currency manipulation, embezzlement, income tax evasion and black-market speculations were legal, Colonel Cathcart was in no position to disagree with him.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；随军牧师，精神困境的象征人物；Nately，理想主义的年轻军官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

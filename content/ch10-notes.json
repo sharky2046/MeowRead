@@ -1,0 +1,386 @@
+{
+  "chapterId": 10,
+  "chapterTitle": "12. Bologna",
+  "vocabulary": [
+    {
+      "word": "virtuous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having high moral standards; righteous.",
+      "chinese": "有道德的、正直的。具有高尚道德标准的。",
+      "context": "Her virtuous, pale-blue, saucerlike eyes flooded with leviathan tears on unexpected occasions and made Yossarian mad.",
+      "location": "第1段"
+    },
+    {
+      "word": "solicitous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Showing interest or concern; anxious.",
+      "chinese": "关切的、挂念的。表现出关心和焦虑的。",
+      "context": "The more solicitous of the two was Nurse Cramer, a shapely, pretty, sexless girl with a wholesome unattractive face.",
+      "location": "第1段"
+    },
+    {
+      "word": "officious",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Assertive of authority in an annoyingly domineering way.",
+      "chinese": "好管闲事的、专横的。过分热心于行使权力的。",
+      "context": "The help tended to be officious, the rules, if heeded, restrictive, and the management meddlesome.",
+      "location": "第1段"
+    },
+    {
+      "word": "log",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A regular record of a flight progress.",
+      "chinese": "飞行日志。记录飞行进度的正式文件。",
+      "context": "” “I promise that maybe I’ll think about doing something to help if you finish your fifty-five missions and if you get McWatt to put my name on his flight log again so that I can draw my flight pay without going up in a plane.",
+      "location": "第1段"
+    },
+    {
+      "word": "artillery",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Large-caliber guns used in warfare on land.",
+      "chinese": "炮兵、大炮。陆战中使用的大口径火炮。",
+      "context": "” the artillery captain with whom Yossarian had stopped playing chess inquired.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "You fellas must all be crazy or something.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "“I don’t know what I’ll do if he does begin moaning,” the dashing young fighter pilot with the golden mustache had grieved forlornly.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "Major Major told me you’re the only one in the squadron who can ground me.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "If I take you off combat duty, Group has to approve my action, and Group isn’t going to.",
+      "location": "第1段"
+    },
+    {
+      "word": "ditch",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Make a forced landing on water; also a trench.",
+      "chinese": "水上迫降；壕沟。",
+      "context": "” “When I tackled him in the ditch.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "The Soldier in White Yossarian ran right into the hospital, determined to remain there forever rather than fly one mission more than the thirty-two missions he had.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "They did not blow up in mid-air like Kraft or the dead man in Yossarian’s tent, or freeze to death in the blazing summertime the way Snowden had frozen to death after spilling his secret to Yossarian in the back of the plane.",
+      "location": "第1段"
+    },
+    {
+      "word": "Catch-22",
+      "phonetic": "",
+      "level": "文化典故",
+      "english": "A paradoxical situation from which one cannot escape due to contradictory rules.",
+      "chinese": "第22条军规。一种因矛盾规则而无法摆脱的悖论困境。",
+      "context": "” “Catch-22?",
+      "location": "第1段"
+    },
+    {
+      "word": "C.I.D. man",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "There was Nurse Cramer and Nurse Duckett, who he was almost certain wanted him dead, and there was the Texan and the C.I.D. man, about whom he had no doubt.",
+      "location": "第1段"
+    },
+    {
+      "word": "influenza",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "His system was sturdy enough to survive a case of someone else’s malaria or influenza with scarcely any discomfort at all.",
+      "location": "第1段"
+    },
+    {
+      "word": "discomfort",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "His system was sturdy enough to survive a case of someone else’s malaria or influenza with scarcely any discomfort at all.",
+      "location": "第1段"
+    },
+    {
+      "word": "distress",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "He could come through other people’s tonsillectomies without suffering any postoperative distress, and even endure their hernias and hemorrhoids with only mild nausea and revulsion.",
+      "location": "第1段"
+    },
+    {
+      "word": "revulsion",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "He could come through other people’s tonsillectomies without suffering any postoperative distress, and even endure their hernias and hemorrhoids with only mild nausea and revulsion.",
+      "location": "第1段"
+    },
+    {
+      "word": "unnecessarily",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Few people died unnecessarily.",
+      "location": "第1段"
+    },
+    {
+      "word": "disgustingly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "on the sidewalk and die disgustingly there in public like an alpaca sack full of hairy strawberry ice cream, bleeding, pink toes awry.",
+      "location": "第1段"
+    },
+    {
+      "word": "preferred",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "All things considered, Yossarian often preferred the hospital, even though it had its faults.",
+      "location": "第1段"
+    },
+    {
+      "word": "restrictive",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective indicating a tendency or quality.",
+      "chinese": "表示某种倾向或品质的形容词。",
+      "context": "The help tended to be officious, the rules, if heeded, restrictive, and the management meddlesome.",
+      "location": "第1段"
+    },
+    {
+      "word": "present",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "Since sick people were apt to be present, he could not always depend on a lively young crowd in the same ward with him, and the entertainment was not always good.",
+      "location": "第1段"
+    },
+    {
+      "word": "reported",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...e soldier in white; if she had not read the thermometer and reported what she had found, the soldier in white might still be lyi...",
+      "location": "第1段"
+    },
+    {
+      "word": "unrolled",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The soldier in white was like an unrolled bandage with a hole in it or like a broken block of stone in a harbor with a crooked zinc pipe jutting out.",
+      "location": "第1段"
+    },
+    {
+      "word": "undertones",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "They gathered soberly in the farthest recess of the ward and gossiped about him in malicious, offended undertones, rebelling against his presence as a ghastly imposition and resenting him malevolently for the nauseating truth of which he was bright reminder.",
+      "location": "第1段"
+    },
+    {
+      "word": "rebelling",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "They gathered soberly in the farthest recess of the ward and gossiped about him in malicious, offended undertones, rebelling against his presence as a ghastly imposition and resenting him malevolently for the nauseating truth of which he was bright reminder.",
+      "location": "第1段"
+    },
+    {
+      "word": "presence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "They gathered soberly in the farthest recess of the ward and gossiped about him in malicious, offended undertones, rebelling against his presence as a ghastly imposition and resenting him malevolently for the nauseating truth of which he was bright reminder.",
+      "location": "第1段"
+    },
+    {
+      "word": "resenting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "They gathered soberly in the farthest recess of the ward and gossiped about him in malicious, offended undertones, rebelling against his presence as a ghastly imposition and resenting him malevolently for the nauseating truth of which he was bright reminder.",
+      "location": "第1段"
+    },
+    {
+      "word": "reminder",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "They gathered soberly in the farthest recess of the ward and gossiped about him in malicious, offended undertones, rebelling against his presence as a ghastly imposition and resenting him malevolently for the nauseating truth of which he was bright reminder.",
+      "location": "第1段"
+    },
+    {
+      "word": "unvarying",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "The only one who ever came close enough to look was the affable Texan, who came close enough several times a day to chat with him about more votes for the decent folk, opening each conversation with the same unvarying greeting: “What do you say, fella?",
+      "location": "第1段"
+    },
+    {
+      "word": "regulation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "” The rest of the men avoided them both in their regulation maroon corduroy bathrobes and unraveling flannel pajamas, wondering gloomily who the soldier in white was, why he was there and what he was really like inside.",
+      "location": "第1段"
+    },
+    {
+      "word": "unraveling",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "” The rest of the men avoided them both in their regulation maroon corduroy bathrobes and unraveling flannel pajamas, wondering gloomily who the soldier in white was, why he was there and what he was really like inside.",
+      "location": "第1段"
+    },
+    {
+      "word": "regular",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "“Deep down inside he’s really a regular guy.",
+      "location": "第1段"
+    },
+    {
+      "word": "insecure",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "He’s feeling a little shy and insecure now because he doesn’t know anybody here and can’t talk.",
+      "location": "第1段"
+    },
+    {
+      "word": "introduce",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Why don’t you all just step right up to him and introduce yourselves?",
+      "location": "第1段"
+    },
+    {
+      "word": "uneasily",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” the Texan asked uneasily.",
+      "location": "第1段"
+    },
+    {
+      "word": "unceasingly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Both young nurses polished the glass jars unceasingly.",
+      "location": "第1段"
+    },
+    {
+      "word": "unattractive",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective indicating a tendency or quality.",
+      "chinese": "表示某种倾向或品质的形容词。",
+      "context": "The more solicitous of the two was Nurse Cramer, a shapely, pretty, sexless girl with a wholesome unattractive face.",
+      "location": "第1段"
+    },
+    {
+      "word": "unexpected",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Her virtuous, pale-blue, saucerlike eyes flooded with leviathan tears on unexpected occasions and made Yossarian mad.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；Snowden，飞行途中阵亡的机组成员；Doc Daneeka，被体制困住的军医；Hungry Joe，被噩梦缠身的飞行员",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

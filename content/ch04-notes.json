@@ -1,0 +1,386 @@
+{
+  "chapterId": 4,
+  "chapterTitle": "6. Hungry Joe",
+  "vocabulary": [
+    {
+      "word": "sardonic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Grimly mocking or cynical.",
+      "chinese": "嘲讽的、讥笑的。带有讽刺和冷酷意味的嘲笑。",
+      "context": "Stubbs laughed with sardonic amusement at the prospect.",
+      "location": "第1段"
+    },
+    {
+      "word": "ominous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Giving the worrying impression that something bad is going to happen.",
+      "chinese": "不祥的、预兆不好的。令人担心将有坏事发生。",
+      "context": "...ng neutrality, roosting like a melancholy buzzard below the ominous, hand-lettered sign tacked up on the closed door of the med...",
+      "location": "第1段"
+    },
+    {
+      "word": "stockade",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A defensive wall of posts or stakes; a military prison.",
+      "chinese": "围栏、拘留营。用木桩围成的防御墙或军事监狱。",
+      "context": "The next time I go over the hill, it will mean the stockade.",
+      "location": "第1段"
+    },
+    {
+      "word": "airfield",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An area set aside for the takeoff and landing of aircraft.",
+      "chinese": "机场。供飞机起降的场地。",
+      "context": "...lane he had accumulated in his M &amp; M syndicate, and the airfield, bomb dump and repair hangars as well, and all the survivor...",
+      "location": "第1段"
+    },
+    {
+      "word": "medal",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A metal disc given as an award.",
+      "chinese": "勋章、奖章。作为奖赏颁发的金属圆牌。",
+      "context": "My duty is to keep digging these holes, and I’ve been doing such a good job of it that I’ve just been recommended for the Good Conduct Medal.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "Chief White Halfoat was transferred out of Colorado at the first rumor of oil and came to rest finally in Pianosa as a replacement for Lieutenant Coombs, who had gone out on a mission as a guest one day just to see what combat was like and had died over Ferrara in the plane with Kraft.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "Appleby had been taking four times as many Atabrine tablets as the amount prescribed because he wanted to be four times as good a pilot as everyone else.",
+      "location": "第1段"
+    },
+    {
+      "word": "AWOL",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Until Clevinger was snatched from existence so adroitly, Yossarian had assumed that the men had simply decided unanimously to go AWOL the same day.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "“It’s a matter of duty,” he observed, “and we each have our own to perform.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "...Pianosa seven months later after the night Milo bombed the squadron with every plane he had accumulated in his M &amp; M syndic...",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "The moment he stepped outside, he thought he saw a tall, dark officer who looked a little like Henry Fonda come jumping out of the window of the orderly-room tent and go scooting out of sight around the corner.",
+      "location": "第1段"
+    },
+    {
+      "word": "Catch-22",
+      "phonetic": "",
+      "level": "文化典故",
+      "english": "A paradoxical situation from which one cannot escape due to contradictory rules.",
+      "chinese": "第22条军规。一种因矛盾规则而无法摆脱的悖论困境。",
+      "context": "Catch-22.",
+      "location": "第1段"
+    },
+    {
+      "word": "milk run",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A routine and uneventful military mission.",
+      "chinese": "轻松任务、例行飞行。安全无事的军事任务。",
+      "context": "Eighteen planes had let down through a beaming white cloud off the coast of Elba one afternoon on the way back from the weekly milk run to Parma; seventeen came out.",
+      "location": "第1段"
+    },
+    {
+      "word": " orderly room",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...nosa ten days later with Appleby striding dutifully into the orderly room the moment he arrived to report Yossarian for refusing to t...",
+      "location": "第1段"
+    },
+    {
+      "word": "sick call",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "There was nowhere to turn for help, not even to the medical tent, which had been ordered closed by Colonel Korn so that no one could report for sick call, as the men had done on the one clear day with a mysterious epidemic of diarrhea that had forced still another postponement.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappearance",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "The disappearance was astounding, as astounding, certainly, as the Grand Conspiracy of Lowery Field, when all sixty-four men in a single barrack vanished one payday and were never heard of again.",
+      "location": "第1段"
+    },
+    {
+      "word": "unanimously",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Until Clevinger was snatched from existence so adroitly, Yossarian had assumed that the men had simply decided unanimously to go AWOL the same day.",
+      "location": "第1段"
+    },
+    {
+      "word": "responsibility",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "In fact, he had been so encouraged by what appeared to be a mass desertion from sacred responsibility that he had gone running outside in elation to carry the exciting news to ex-P.",
+      "location": "第1段"
+    },
+    {
+      "word": "resting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Wintergreen sneered obnoxiously, resting his filthy GI shoe on his spade and lounging back in a surly slouch against the wall of one of the deep, square holes it was his military specialty to dig.",
+      "location": "第1段"
+    },
+    {
+      "word": "uncomplaining",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Wintergreen accepted his role of digging and filling up holes with all the uncomplaining dedication of a true patriot.",
+      "location": "第1段"
+    },
+    {
+      "word": "understand",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "” He had wisdom enough to understand that digging holes in Colorado was not such a bad assignment in wartime.",
+      "location": "第1段"
+    },
+    {
+      "word": "overworked",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Since the holes were in no great demand, he could dig them and fill them up at a leisurely pace, and he was seldom overworked.",
+      "location": "第1段"
+    },
+    {
+      "word": "regretted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He regretted this loss of rank keenly.",
+      "location": "第1段"
+    },
+    {
+      "word": "reminisced",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": ",” he reminisced yearningly.",
+      "location": "第1段"
+    },
+    {
+      "word": "resignation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "” His face darkened with resignation.",
+      "location": "第1段"
+    },
+    {
+      "word": "recommended",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "My duty is to keep digging these holes, and I’ve been doing such a good job of it that I’ve just been recommended for the Good Conduct Medal.",
+      "location": "第1段"
+    },
+    {
+      "word": "unconscious",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "Wintergreen struck open a water pipe while digging in one of his holes and almost drowned to death before he was fished out nearly unconscious.",
+      "location": "第1段"
+    },
+    {
+      "word": "innocently",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...second bomb run, and guilty because Kraft had got mixed up innocently also in the Splendid Atabrine Insurrection that had begun i...",
+      "location": "第1段"
+    },
+    {
+      "word": "insurrection",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "...t had got mixed up innocently also in the Splendid Atabrine Insurrection that had begun in Puerto Rico on the first leg of their fli...",
+      "location": "第1段"
+    },
+    {
+      "word": "refusing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...orderly room the moment he arrived to report Yossarian for refusing to take his Atabrine tablets. The sergeant there invited hi...",
+      "location": "第1段"
+    },
+    {
+      "word": "invited",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The sergeant there invited him to be seated.",
+      "location": "第1段"
+    },
+    {
+      "word": "prepared",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "I’ve still got a lot to get done today so that I can be fully prepared bright and early tomorrow morning to go into combat the minute they want me to.",
+      "location": "第1段"
+    },
+    {
+      "word": "replied",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Just until he goes out to lunch,” Sergeant Towser replied.",
+      "location": "第1段"
+    },
+    {
+      "word": "uncertainly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” “I see,” Appleby decided uncertainly.",
+      "location": "第1段"
+    },
+    {
+      "word": "overdose",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "He wondered if he were suffering from malaria, or, worse, from an overdose of Atabrine tablets.",
+      "location": "第1段"
+    },
+    {
+      "word": "prescribed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Appleby had been taking four times as many Atabrine tablets as the amount prescribed because he wanted to be four times as good a pilot as everyone else.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Appleby’s confidence returned.",
+      "location": "第1段"
+    },
+    {
+      "word": "intently",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” Appleby stared at Sergeant Towser intently and attempted a firm tone.",
+      "location": "第1段"
+    },
+    {
+      "word": "subjected",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Men like Hungry Joe glowered at him with blameful hatred, and Appleby subjected him to vindictive discourtesy now that he had established himself as a hot pilot and a ping-pong player who never lost a point.",
+      "location": "第1段"
+    },
+    {
+      "word": "discourtesy",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Men like Hungry Joe glowered at him with blameful hatred, and Appleby subjected him to vindictive discourtesy now that he had established himself as a hot pilot and a ping-pong player who never lost a point.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Doc Daneeka，被体制困住的军医；Hungry Joe，被噩梦缠身的飞行员",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

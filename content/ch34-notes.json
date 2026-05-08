@@ -1,0 +1,386 @@
+{
+  "chapterId": 34,
+  "chapterTitle": "34. Thanksgiving",
+  "vocabulary": [
+    {
+      "word": "pungent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having a sharply strong smell or taste.",
+      "chinese": "辛辣的、刺激的。气味或味道浓烈刺鼻。",
+      "context": "Yossarian had responded ravenously to the pungent aroma of spicy lamb while he was still in the cab of the ambulance bouncing down along the knotted road that lay like a broken suspender between the hospital and the squadron.",
+      "location": "第1段"
+    },
+    {
+      "word": "airfield",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An area set aside for the takeoff and landing of aircraft.",
+      "chinese": "机场。供飞机起降的场地。",
+      "context": "Immediately alongside was the abandoned railroad ditch that carried the pipe that carried the aviation gasoline down to the fuel trucks at the airfield.",
+      "location": "第1段"
+    },
+    {
+      "word": "ditch",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Make a forced landing on water; also a trench.",
+      "chinese": "水上迫降；壕沟。",
+      "context": "Immediately alongside was the abandoned railroad ditch that carried the pipe that carried the aviation gasoline down to the fuel trucks at the airfield.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "But then he burped and remembered that they were trying to kill him, and he sprinted out of the mess hall wildly and ran looking for Doc Daneeka to have himself taken off combat duty and sent home.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "Orr, who was a grinning pygmy with pilot’s wings and thick, wavy brown hair parted in the middle, furnished all the knowledge, while Yossarian, who was taller, stronger, broader and faster, did most of the work.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "The mess hall ran smoothly in Milo’s absence.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "The tent he lived in stood right smack up against the wall of the shallow, dull-colored forest separating his own squadron from Dunbar’s.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "...nnier. There was nothing funny about living like a bum in a tent in Pianosa between fat mountains behind him and a placid bl...",
+      "location": "第1段"
+    },
+    {
+      "word": "mess hall",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "The mess hall ran smoothly in Milo’s absence.",
+      "location": "第1段"
+    },
+    {
+      "word": "remained",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...he only end in sight was Yossarian’s own, and he might have remained in the hospital until doomsday had it not been for that pat...",
+      "location": "第1段"
+    },
+    {
+      "word": "infundibuliform",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...doomsday had it not been for that patriotic Texan with his infundibuliform jowls and his lumpy, rumpleheaded, indestructible smile cra...",
+      "location": "第1段"
+    },
+    {
+      "word": "indestructible",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "...with his infundibuliform jowls and his lumpy, rumpleheaded, indestructible smile cracked forever across the front of his face like the...",
+      "location": "第1段"
+    },
+    {
+      "word": "indignation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "Clevinger had stared at him with apoplectic rage and indignation and, clawing the table with both hands, had shouted, “You’re crazy!",
+      "location": "第1段"
+    },
+    {
+      "word": "replied",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Dunbar had replied wearily above the noises of the officers’ club.",
+      "location": "第1段"
+    },
+    {
+      "word": "installed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Each time Yossarian returned from one of his holidays in the hospital or rest leaves in Rome, he was surprised by some new comfort Orr had installed in his absence—running water, wood-burning fireplace, cement floor.",
+      "location": "第1段"
+    },
+    {
+      "word": "reflected",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "It was truly a splendid structure, and Yossarian throbbed with a mighty sense of accomplishment each time he gazed at it and reflected that none of the work that had gone into it was his.",
+      "location": "第1段"
+    },
+    {
+      "word": "antisocial",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "“He has antisocial aggressions.",
+      "location": "第1段"
+    },
+    {
+      "word": "ingredient",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "He was miracle ingredient Z-247.",
+      "location": "第1段"
+    },
+    {
+      "word": "interrupted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Clevinger interrupted, shrieking.",
+      "location": "第1段"
+    },
+    {
+      "word": "inquired",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” inquired Yossarian innocently.",
+      "location": "第1段"
+    },
+    {
+      "word": "innocently",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” inquired Yossarian innocently.",
+      "location": "第1段"
+    },
+    {
+      "word": "unreasonable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "” Gasping furiously for air, Clevinger enumerated Yossarian’s symptoms: an unreasonable belief that everybody around him was crazy, a homicidal impulse to machine-gun strangers, retrospective falsification, an unfounded suspicion that people hated him and were conspiring to kill him.",
+      "location": "第1段"
+    },
+    {
+      "word": "retrospective",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective indicating a tendency or quality.",
+      "chinese": "表示某种倾向或品质的形容词。",
+      "context": "” Gasping furiously for air, Clevinger enumerated Yossarian’s symptoms: an unreasonable belief that everybody around him was crazy, a homicidal impulse to machine-gun strangers, retrospective falsification, an unfounded suspicion that people hated him and were conspiring to kill him.",
+      "location": "第1段"
+    },
+    {
+      "word": "unfounded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Gasping furiously for air, Clevinger enumerated Yossarian’s symptoms: an unreasonable belief that everybody around him was crazy, a homicidal impulse to machine-gun strangers, retrospective falsification, an unfounded suspicion that people hated him and were conspiring to kill him.",
+      "location": "第1段"
+    },
+    {
+      "word": "responded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Yossarian had responded ravenously to the pungent aroma of spicy lamb while he was still in the cab of the ambulance bouncing down along the knotted road that lay like a broken suspender between the hospital and the squadron.",
+      "location": "第1段"
+    },
+    {
+      "word": "residue",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Yossarian gorged himself in the mess hall until he thought he would explode and then sagged back in a contented stupor, his mouth filmy with a succulent residue.",
+      "location": "第1段"
+    },
+    {
+      "word": "remembered",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "But then he burped and remembered that they were trying to kill him, and he sprinted out of the mess hall wildly and ran looking for Doc Daneeka to have himself taken off combat duty and sent home.",
+      "location": "第1段"
+    },
+    {
+      "word": "unmoved",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Doc Daneeka was unmoved.",
+      "location": "第1段"
+    },
+    {
+      "word": "repeated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "“Fifty missions,” he repeated, still shaking his head.",
+      "location": "第1段"
+    },
+    {
+      "word": "outside",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "But Yossarian couldn’t be happy, even though the Texan didn’t want him to be, because outside the hospital there was still nothing funny going on.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Each time Yossarian returned from one of his holidays in the hospital or rest leaves in Rome, he was surprised by some new comfort Orr had installed in his absence—running water, wood-burning fireplace, cement floor.",
+      "location": "第1段"
+    },
+    {
+      "word": "patriotic",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...ned in the hospital until doomsday had it not been for that patriotic Texan with his infundibuliform jowls and his lumpy, rumpleh...",
+      "location": "第1段"
+    },
+    {
+      "word": "rumpleheaded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...triotic Texan with his infundibuliform jowls and his lumpy, rumpleheaded, indestructible smile cracked forever across the front of h...",
+      "location": "第1段"
+    },
+    {
+      "word": "ten-gallon",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...rever across the front of his face like the brim of a black ten-gallon hat. The Texan wanted everybody in the ward to be happy but...",
+      "location": "第1段"
+    },
+    {
+      "word": "apoplectic",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "Clevinger had stared at him with apoplectic rage and indignation and, clawing the table with both hands, had shouted, “You’re crazy!",
+      "location": "第1段"
+    },
+    {
+      "word": "persisted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "“I’m not joking,” Clevinger persisted.",
+      "location": "第1段"
+    },
+    {
+      "word": "quivering",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "” Clevinger was already on the way, half out of his chair with emotion, his eyes moist and his lips quivering and pale.",
+      "location": "第1段"
+    },
+    {
+      "word": "quarreled",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "As always occurred when he quarreled over principles in which he believed passionately, he would end up gasping furiously for air and blinking back bitter tears of conviction.",
+      "location": "第1段"
+    },
+    {
+      "word": "conviction",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "As always occurred when he quarreled over principles in which he believed passionately, he would end up gasping furiously for air and blinking back bitter tears of conviction.",
+      "location": "第1段"
+    },
+    {
+      "word": "sputtered",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Clevinger sputtered, and turned speechless with frustration.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Orr，Yossarian的室友，看似愚笨实则精明；Nately，理想主义的年轻军官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

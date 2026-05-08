@@ -1,0 +1,386 @@
+{
+  "chapterId": 11,
+  "chapterTitle": "11. Captain Black",
+  "vocabulary": [
+    {
+      "word": "idyll",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An extremely happy, peaceful, or picturesque scene.",
+      "chinese": "田园诗、牧歌。极为幸福宁静的场景。",
+      "context": "...y quarantine in the hospital the year before; but even that idyll had ended on a tragic note; he was still in good health whe...",
+      "location": "第1段"
+    },
+    {
+      "word": "contrite",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Feeling remorseful or penitent; regretful.",
+      "chinese": "悔恨的、深感歉疚的。对所犯错误感到后悔。",
+      "context": "” he asked her bewilderedly in a tone of contrite amusement.",
+      "location": "第1段"
+    },
+    {
+      "word": "solicitous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Showing interest or concern; anxious.",
+      "chinese": "关切的、挂念的。表现出关心和焦虑的。",
+      "context": "The leader of this team of doctors was a dignified, solicitous gentleman who held one finger up directly in front of Yossarian and demanded, “How many fingers do you see?",
+      "location": "第1段"
+    },
+    {
+      "word": "insolent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Showing a rude and arrogant lack of respect.",
+      "chinese": "无礼的、傲慢的。粗鲁地不尊重他人。",
+      "context": "His round white cap was cocked at an insolent tilt, his hands were clenched, and he glared at everything in the room with a scowl of injured truculence.",
+      "location": "第1段"
+    },
+    {
+      "word": "esoteric",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Intended for or likely to be understood by only a small number of people.",
+      "chinese": "深奥的、只有内行才懂的。",
+      "context": "The man and woman stepped into the room stify side by side as though right out of a familiar, though esoteric, anniversary daguerreotype on a wall.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "When you consider the opportunity and power He had to really do a job, and then look at the stupid, ugly little mess He made of it instead, His sheer incompetence is almost staggering.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "“My husband has a whole squadron full of aviation cadets who would be only too happy to shack up with their commanding officer’s wife just for the added fillip it would give them.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "There must be an ice bag around here somewhere.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "“Beat it,” said the doctor on duty there, who was doing a crossword puzzle.",
+      "location": "第1段"
+    },
+    {
+      "word": "discovered",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The Soldier Who Saw Everything Twice Yossarian owed his good health to exercise, fresh air, teamwork and good sportsmanship; it was to get away from them all that he had first discovered the hospital.",
+      "location": "第1段"
+    },
+    {
+      "word": "reported",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "When the physical-education officer at Lowery Field ordered everyone to fall out for calisthenics one afternoon, Yossarian, the private, reported instead at the dispensary with what he said was a pain in his right side.",
+      "location": "第1段"
+    },
+    {
+      "word": "dispensary",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "When the physical-education officer at Lowery Field ordered everyone to fall out for calisthenics one afternoon, Yossarian, the private, reported instead at the dispensary with what he said was a pain in his right side.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappeared",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "They came and went and simply disappeared.",
+      "location": "第1段"
+    },
+    {
+      "word": "informed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "“There’s nothing wrong with my appendix,” Yossarian informed them.",
+      "location": "第1段"
+    },
+    {
+      "word": "unendurable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "And let someone know if the pain becomes unendurable.",
+      "location": "第1段"
+    },
+    {
+      "word": "rescued",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He was rescued in the nick of time by a patient across the aisle who began to see everything twice.",
+      "location": "第1段"
+    },
+    {
+      "word": "inquired",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” inquired a major with a suave chuckle.",
+      "location": "第1段"
+    },
+    {
+      "word": "retorted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Because I’m a meningitis man, that’s why, and not an acute-nephritis man,” retorted the colonel.",
+      "location": "第1段"
+    },
+    {
+      "word": "intellectual",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...year, when he spent the holiday in a hotel room instead in intellectual conversation with Lieutenant Scheisskopf’s wife, who had Do...",
+      "location": "第1段"
+    },
+    {
+      "word": "insisted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Be thankful you’ve got me,” she insisted.",
+      "location": "第1段"
+    },
+    {
+      "word": "uncouth",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "That’s the kind of God you people talk about—a country bumpkin, a clumsy, bungling, brainless, conceited, uncouth hayseed.",
+      "location": "第1段"
+    },
+    {
+      "word": "reverence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Good God, how much reverence can you have for a Supreme Being who finds it necessary to include such phenomena as phlegm and tooth decay in His divine system of creation?",
+      "location": "第1段"
+    },
+    {
+      "word": "include",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Good God, how much reverence can you have for a Supreme Being who finds it necessary to include such phenomena as phlegm and tooth decay in His divine system of creation?",
+      "location": "第1段"
+    },
+    {
+      "word": "incompetence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "When you consider the opportunity and power He had to really do a job, and then look at the stupid, ugly little mess He made of it instead, His sheer incompetence is almost staggering.",
+      "location": "第1段"
+    },
+    {
+      "word": "disbelief",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "” Lieutenant Scheisskopf’s wife had turned ashen in disbelief and was ogling him with alarm.",
+      "location": "第1段"
+    },
+    {
+      "word": "reprovingly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "“You’d better not talk that way about Him, honey,” she warned him reprovingly in a low and hostile voice.",
+      "location": "第1段"
+    },
+    {
+      "word": "resentfully",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” Yossarian snorted resentfully.",
+      "location": "第1段"
+    },
+    {
+      "word": "ineffectually",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” Lieutenant Scheisskopf’s wife screamed suddenly, and began beating him ineffectually about the head with both fists.",
+      "location": "第1段"
+    },
+    {
+      "word": "religious",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "“Let’s have a little more religious freedom between us,” he proposed obligingly.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...nksgiving he could ever remember spending, and his thoughts returned wishfully to his halcyon fourteen-day quarantine in the hos...",
+      "location": "第1段"
+    },
+    {
+      "word": "uncomfortably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "The specialists came running up from all directions and ringed him in a circle of scrutiny so confining that he could feel the humid breath from their various noses blowing uncomfortably upon the different sectors of his body.",
+      "location": "第1段"
+    },
+    {
+      "word": "pretended",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” One of the doctors pretended to shove the wall back.",
+      "location": "第1段"
+    },
+    {
+      "word": "presence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "He knew he was in the presence of a master.",
+      "location": "第1段"
+    },
+    {
+      "word": "unshaven",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "” “And just in time, too,” announced the doctor with whom Yossarian next found himself alone, a tall, torpedo-shaped congenial man with an unshaven growth of brown beard and a pack of cigarettes in his shirt pocket that he chain-smoked insouciantly as he leaned against the wall.",
+      "location": "第1段"
+    },
+    {
+      "word": "insouciantly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” “And just in time, too,” announced the doctor with whom Yossarian next found himself alone, a tall, torpedo-shaped congenial man with an unshaven growth of brown beard and a pack of cigarettes in his shirt pocket that he chain-smoked insouciantly as he leaned against the wall.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappoint",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "These people have come a long way, and I’d rather not disappoint them.",
+      "location": "第1段"
+    },
+    {
+      "word": "reasons",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "That’s one of the reasons they came.",
+      "location": "第1段"
+    },
+    {
+      "word": "reflected",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “It all sounds a bit crazy,” Yossarian reflected.",
+      "location": "第1段"
+    },
+    {
+      "word": "installed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "A team of medical orderlies installed tan shades on each of the two windows and lowered them to douse the room in depressing shadows.",
+      "location": "第1段"
+    },
+    {
+      "word": "uncertainly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "The visitors entered uncertainly as though they felt they were intruding, tiptoeing in with stares of meek apology, first the grieving mother and father, then the brother, a glowering heavy-set sailor with a deep chest.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Doc Daneeka，被体制困住的军医",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "chapterId": 37,
+  "chapterTitle": "37. General Scheisskopf",
+  "vocabulary": [
+    {
+      "word": "belligerent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Hostile and aggressive.",
+      "chinese": "好战的、敌对的。表现出攻击性和敌意的。",
+      "context": "He had a grizzled, broad-browed head with iron-gray tufts over his eyes and a blunt and belligerent jaw.",
+      "location": "第1段"
+    },
+    {
+      "word": "ponderous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Slow and clumsy because of great weight.",
+      "chinese": "笨重的、沉闷的。因沉重而行动缓慢。",
+      "context": "He brooded in ponderous speculation over the cryptic message he had just received.",
+      "location": "第1段"
+    },
+    {
+      "word": "prolix",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Using or containing too many words; tediously lengthy.",
+      "chinese": "冗长的、啰嗦的。文字或言语过于啰嗦。",
+      "context": "He’s the one who tipped me off that our prose was too prolix.",
+      "location": "第1段"
+    },
+    {
+      "word": "log",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A regular record of a flight progress.",
+      "chinese": "飞行日志。记录飞行进度的正式文件。",
+      "context": "Yossarian would persuade McWatt to enter Doc Daneeka’s name on his flight log for training missions or trips to Rome.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "But why must I be one of them?",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "” “You’re inches away from death every time you go on a mission.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "Yossarian knew it was a good one because Yossarian was a collector of good questions and had used them to disrupt the educational sessions Clevinger had once conducted two nights a week in Captain Black’s intelligence tent with the corporal in eyeglasses who everybody knew was probably a subversive.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "” General Dreedle had thrown open Colonel Cathcart’s private skeet-shooting range to every officer and enlisted man in the group on combat duty.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "...his health continually and went almost daily to the medical tent to have his temperature taken by one of the two enlisted me...",
+      "location": "第1段"
+    },
+    {
+      "word": "range",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Behind the building was the modern skeet-shooting range that had been constructed by Colonel Cathcart for the exclusive recreation of the officers at Group and at which every officer and enlisted man on combat status now, thanks to General Dreedle, had to spend a minimum of eight hours a month.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Yossarian knew it was a good one because Yossarian was a collector of good questions and had used them to disrupt the educational sessions Clevinger had once conducted two nights a week in Captain Black’s intelligence tent with the corporal in eyeglasses who everybody knew was probably a subversive.",
+      "location": "第1段"
+    },
+    {
+      "word": " orderly room",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...or him from the strip of celluloid stolen from Major Major’s orderly room window months before when Major --- de Coverley had returne...",
+      "location": "第1段"
+    },
+    {
+      "word": "air force",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Wintergreen said in his mail-sorting cubicle at Twenty-seventh Air Force Headquarters, and slammed down the telephone without identifying himself.",
+      "location": "第1段"
+    },
+    {
+      "word": "sick call",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "All men reporting on sick call with temperatures above 102 were rushed to the hospital.",
+      "location": "第1段"
+    },
+    {
+      "word": "inquired",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Doc Daneeka inquired of Yossarian without looking up.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...ly room window months before when Major --- de Coverley had returned from Rome with an injured cornea after renting two apartmen...",
+      "location": "第1段"
+    },
+    {
+      "word": "injured",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...e when Major --- de Coverley had returned from Rome with an injured cornea after renting two apartments there for the officers...",
+      "location": "第1段"
+    },
+    {
+      "word": "renting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...overley had returned from Rome with an injured cornea after renting two apartments there for the officers and enlisted men to u...",
+      "location": "第1段"
+    },
+    {
+      "word": "replaced",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He was beginning to lose confidence in Gus and Wes and was thinking of having them both transferred back to the motor pool and replaced by someone who could find something wrong.",
+      "location": "第1段"
+    },
+    {
+      "word": "diseases",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "The Pacific Ocean was a body of water surrounded on all sides by elephantiasis and other dread diseases to which, if he ever displeased Colonel Cathcart by grounding Yossarian, he might suddenly find himself transferred.",
+      "location": "第1段"
+    },
+    {
+      "word": "displeased",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The Pacific Ocean was a body of water surrounded on all sides by elephantiasis and other dread diseases to which, if he ever displeased Colonel Cathcart by grounding Yossarian, he might suddenly find himself transferred.",
+      "location": "第1段"
+    },
+    {
+      "word": "subconscious",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "Doc Daneeka had been told that people who enjoyed climbing into an airplane were really giving vent to a subconscious desire to climb back into the womb.",
+      "location": "第1段"
+    },
+    {
+      "word": "missions",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "Yossarian would persuade McWatt to enter Doc Daneeka’s name on his flight log for training missions or trips to Rome.",
+      "location": "第1段"
+    },
+    {
+      "word": "outside",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...fearful and minute about Doc Daneeka as he sat despondently outside his tent in the sunlight as often as he could, dressed in k...",
+      "location": "第1段"
+    },
+    {
+      "word": "antiseptic",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...a short-sleeved summer shirt that was bleached almost to an antiseptic gray by the daily laundering to which he had it subjected....",
+      "location": "第1段"
+    },
+    {
+      "word": "subjected",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...antiseptic gray by the daily laundering to which he had it subjected. He was like a man who had grown frozen with horror once an...",
+      "location": "第1段"
+    },
+    {
+      "word": "unthawed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He was like a man who had grown frozen with horror once and had never come completely unthawed.",
+      "location": "第1段"
+    },
+    {
+      "word": "disrupt",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Yossarian knew it was a good one because Yossarian was a collector of good questions and had used them to disrupt the educational sessions Clevinger had once conducted two nights a week in Captain Black’s intelligence tent with the corporal in eyeglasses who everybody knew was probably a subversive.",
+      "location": "第1段"
+    },
+    {
+      "word": "disapproved",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Captain Black knew he was a subversive because he wore eyeglasses and used words like panacea and utopia, and because he disapproved of Adolf Hitler, who had done such a great job of combating un-American activities in Germany.",
+      "location": "第1段"
+    },
+    {
+      "word": "un-american",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Captain Black knew he was a subversive because he wore eyeglasses and used words like panacea and utopia, and because he disapproved of Adolf Hitler, who had done such a great job of combating un-American activities in Germany.",
+      "location": "第1段"
+    },
+    {
+      "word": "interested",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "A handful of other men were also interested, and the questions were many and good when Clevinger and the subversive corporal finished and made the mistake of asking if there were any.",
+      "location": "第1段"
+    },
+    {
+      "word": "mistake",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "A handful of other men were also interested, and the questions were many and good when Clevinger and the subversive corporal finished and made the mistake of asking if there were any.",
+      "location": "第1段"
+    },
+    {
+      "word": "understand",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "” “I’m afraid I don’t understand.",
+      "location": "第1段"
+    },
+    {
+      "word": "intervened",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Neither do I,” answered Yossarian, who was ready to pursue him through all the words in the world to wring the knowledge from him if he could, but Clevinger intervened, pale, thin, and laboring for breath, a humid coating of tears already glistening in his undernourished eyes.",
+      "location": "第1段"
+    },
+    {
+      "word": "undernourished",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Neither do I,” answered Yossarian, who was ready to pursue him through all the words in the world to wring the knowledge from him if he could, but Clevinger intervened, pale, thin, and laboring for breath, a humid coating of tears already glistening in his undernourished eyes.",
+      "location": "第1段"
+    },
+    {
+      "word": "discontinued",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Soon the only people attending were those who never asked questions, and the sessions were discontinued altogether, since Clevinger, the corporal and Colonel Korn agreed that it was neither possible nor necessary to educate people who never questioned anything.",
+      "location": "第1段"
+    },
+    {
+      "word": "antiquated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The Group Headquarters building was an enormous, windy, antiquated structure built of powdery red stone and banging plumbing.",
+      "location": "第1段"
+    },
+    {
+      "word": "recreation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "Behind the building was the modern skeet-shooting range that had been constructed by Colonel Cathcart for the exclusive recreation of the officers at Group and at which every officer and enlisted man on combat status now, thanks to General Dreedle, had to spend a minimum of eight hours a month.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappointments",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "These were two disappointments to which he had resigned himself: he would never be a skeet shooter, and he would never make money.",
+      "location": "第1段"
+    },
+    {
+      "word": "resigned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "These were two disappointments to which he had resigned himself: he would never be a skeet shooter, and he would never make money.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；Snowden，飞行途中阵亡的机组成员；Orr，Yossarian的室友，看似愚笨实则精明；Doc Daneeka，被体制困住的军医",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "chapterId": 15,
+  "chapterTitle": "15. Piltchard & Wren",
+  "vocabulary": [
+    {
+      "word": "unseemly",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Not proper or appropriate; unbecoming.",
+      "chinese": "不适当的、不得体的。不符合礼仪的。",
+      "context": "...grim look of haste and puckered his lips reprovingly at the unseemly spectacle of so much vice and frivolity. Milo insisted on l...",
+      "location": "第1段"
+    },
+    {
+      "word": "torpid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Sluggish or apathetic; dormant.",
+      "chinese": "迟钝的、无活力的。缺乏活力或行动力的状态。",
+      "context": "Nately was unnerved by her torpid indifference to him, by the same sleepy and inert poise that he remembered so vivdly, so sweetly, and so miserably from the first time she had seen him and ignored him at the packed penny-ante blackjack game in the living room of the enlisted men’s apartment.",
+      "location": "第1段"
+    },
+    {
+      "word": "derision",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Contemptuous ridicule or mockery.",
+      "chinese": "嘲笑、蔑视。带有轻蔑的嘲弄。",
+      "context": "...o were howling with laughter and pointing to Yossarian with derision when Milo strode up with a grim look of haste and puckered...",
+      "location": "第1段"
+    },
+    {
+      "word": "premonition",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "A strong feeling that something is about to happen.",
+      "chinese": "预感、前兆。强烈感觉某事即将发生。",
+      "context": "...racks with another frantic shriek by the dreadful, freezing premonition that this whole lovely, lurid, rich and colorful pagan para...",
+      "location": "第1段"
+    },
+    {
+      "word": "benevolent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Well-meaning and kindly; generous.",
+      "chinese": "仁慈的、善意的。心肠好的、慷慨的。",
+      "context": "Milo bore the tumultuous celebrations with benevolent grace.",
+      "location": "第1段"
+    },
+    {
+      "word": "phlegmatic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having an unemotional and stolidly calm disposition.",
+      "chinese": "冷静的、淡漠的。不易表露情感的性格。",
+      "context": "...us vengeance that would capture the attention of the bored, phlegmatic girl he had fallen so intensely in love with and win her ad...",
+      "location": "第1段"
+    },
+    {
+      "word": "corpulent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having a large bulky body; fat.",
+      "chinese": "肥胖的、粗壮的。体形庞大肥硕的。",
+      "context": "Boy, we used to have fun in that fraternity house,” he recalled peacefully, his corpulent cheeks aglow with the jovial, rubicund warmth of nostalgic recollection.",
+      "location": "第1段"
+    },
+    {
+      "word": "placate",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Make less angry or hostile.",
+      "chinese": "安抚、平息怒气。使不那么愤怒或敌对。",
+      "context": "” “All right, all right,” Dobbs sought to placate him.",
+      "location": "第1段"
+    },
+    {
+      "word": "sordid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "This sordid, vulturous, diabolical old man reminded Nately of his father because the two were nothing at all alike.",
+      "location": "第1段"
+    },
+    {
+      "word": "cordial",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "” Milo’s office was a barbershop, and his deputy mayor was a pudgy barber from whose obsequious lips cordial greetings foamed as effusively as the lather he began whipping up in Milo’s shaving cup.",
+      "location": "第1段"
+    },
+    {
+      "word": "apathy",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "Her lax mouth hung open in a perfect O, and God alone knew at what her glazed and smoky eyes were staring in such brute apathy.",
+      "location": "第1段"
+    },
+    {
+      "word": "repudiate",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "...and Nately plunged back into debate with him, determined to repudiate his vile logic and insinuations with an ambitious vengeance...",
+      "location": "第1段"
+    },
+    {
+      "word": "sardonic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Grimly mocking or cynical.",
+      "chinese": "嘲讽的、讥笑的。带有讽刺和冷酷意味的嘲笑。",
+      "context": "...bade Nately and his companions welcome with a mirthful and sardonic formality. Then the old woman trudged out to get a girl for...",
+      "location": "第1段"
+    },
+    {
+      "word": "resplendent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "...guided them through a doorway into their own wonderful and resplendent tenement apartment, which burgeoned miraculously with an in...",
+      "location": "第1段"
+    },
+    {
+      "word": "caustic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Sarcastic in a scathing and bitter way.",
+      "chinese": "刻薄的、讽刺的。以尖酸刻薄的方式嘲讽。",
+      "context": "...uched ugly old man who irritated Nately constantly with his caustic laughter and the clucking, proper old woman in the ash-gray...",
+      "location": "第1段"
+    },
+    {
+      "word": "licentious",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "Nately’s father was a sober, philosophical and responsible man; this old man was fickle and licentious.",
+      "location": "第1段"
+    },
+    {
+      "word": "ebullient",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Cheerful and full of energy.",
+      "chinese": "热情洋溢的、兴高采烈的。充满活力和热情的。",
+      "context": "He was as ebullient and ruddy as mulled claret, and Nately liked him a great deal, although he did not like mulled claret.",
+      "location": "第1段"
+    },
+    {
+      "word": "indolent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "Four more girls passed through the room in an indolent group, engrossed in conversation; three were barefoot and one wobbled perilously on a pair of unbuckled silver dancing shoes that did not seem to be her own.",
+      "location": "第1段"
+    },
+    {
+      "word": "gullible",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Easily persuaded to believe something; credulous.",
+      "chinese": "易受骗的、轻信的。容易被说服相信某事。",
+      "context": "That won’t be very much longer then, considering that you’re so gullible and brave and that I am already such an old, old man.",
+      "location": "第1段"
+    },
+    {
+      "word": "fervor",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Intense and passionate feeling.",
+      "chinese": "热情、热烈。强烈而激昂的感情。",
+      "context": "” Dobbs shouted louder, his face red with revolutionary fervor.",
+      "location": "第1段"
+    },
+    {
+      "word": "log",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A regular record of a flight progress.",
+      "chinese": "飞行日志。记录飞行进度的正式文件。",
+      "context": "When I see him coming, I’ll shove a big log out into the road to make him stop his jeep.",
+      "location": "第1段"
+    },
+    {
+      "word": "gunner",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A crew member who operates a gun on an aircraft.",
+      "chinese": "枪手、炮手。操作飞机上武器的人员。",
+      "context": "” “The radio-gunner,” Dobbs begged.",
+      "location": "第1段"
+    },
+    {
+      "word": "quartermaster",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An officer responsible for providing quarters, rations, and clothing.",
+      "chinese": "军需官。负责提供营房、口粮和服装的军官。",
+      "context": "...up two from an influential fraternity brother of his in the Quartermaster Corps when the bananas ripened and began streaming into Ita...",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "he kept shrieking with no abatement of terror as the flak thumped and mushroomed all about him.",
+      "location": "第1段"
+    },
+    {
+      "word": "sentry",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...the thick carpet in his office, but shortly after he left a sentry in battle dress appeared and drove them from the building a...",
+      "location": "第1段"
+    },
+    {
+      "word": "enlist",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": ".... When war broke out, Nately’s family decided that he would enlist in the armed forces, since he was too young to be placed in...",
+      "location": "第1段"
+    },
+    {
+      "word": "supply",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "” “I radioed ahead and made arrangements with a four-year-old pimp to supply you and Orr with two eight-year-old virgins who are half Spanish.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "None of his superiors would listen, and it was the day the number of missions was raised to sixty that Dobbs stole into Yossarian’s tent while Orr was out looking for gaskets and disclosed the plot he had formulated to murder Colonel Cathcart.",
+      "location": "第1段"
+    },
+    {
+      "word": "airfield",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An area set aside for the takeoff and landing of aircraft.",
+      "chinese": "机场。供飞机起降的场地。",
+      "context": "” The bomb bay, the rear and tail sections of the plane and most of the top turret gunner’s section were all filled with bushels of chick-peas when they arrived at the airfield to take off for Malta.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“There must have been close to a hundred men in the group who had finished their fifty-five missions when he raised the number to sixty.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "His mission was silly, Yossarian felt, since it was common knowledge that Milo bought his eggs in Malta for seven cents apiece and sold them to the mess halls in his syndicate for five cents apiece.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "...wden lost his guts, and Snowden lost his guts because their pilot that day was Huple, who was only fifteen years old, and the...",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "I’ll bury the gun, come back down through the woods to the squadron and go about my business just like everybody else.",
+      "location": "第1段"
+    },
+    {
+      "word": "bombardier",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A member of a bomber crew who aims and releases the bombs.",
+      "chinese": "投弹手。轰炸机机组中瞄准投放炸弹的成员。",
+      "context": "” “The bombardier, the bombardier,” Dobbs cried.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "Yossarian lost his nerve on the mission to Avignon because Snowden lost his guts, and Snowden lost...",
+      "location": "第1段"
+    },
+    {
+      "word": "rest leave",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...nd shivering warped buck teeth and who was sent along for a rest leave with Milo and Yossarian on the trip to Cairo for eggs when...",
+      "location": "第1段"
+    },
+    {
+      "word": "bomb bay",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...rian crept out through the crawlway and climbed up over the bomb bay and down into the rear section of the plane where Snowden l...",
+      "location": "第1段"
+    },
+    {
+      "word": "indescribably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...ing the plane over into that heart-stopping, ear-splitting, indescribably petrifying fatal dive that tore Yossarian’s earphones free...",
+      "location": "第1段"
+    },
+    {
+      "word": "antiaircraft",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...down inside the crazy, craggy, patchwork canyon of crashing antiaircraft fire from which they had climbed away and from which they w...",
+      "location": "第1段"
+    },
+    {
+      "word": "receptacle",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "...and forth in front of his eyes and jammed it back into its receptacle with fingers that rattled. Oh, God! he kept shrieking with...",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Snowden，飞行途中阵亡的机组成员；Orr，Yossarian的室友，看似愚笨实则精明",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

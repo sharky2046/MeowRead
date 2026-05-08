@@ -1,0 +1,386 @@
+{
+  "chapterId": 6,
+  "chapterTitle": "8. Lieutenant Scheisskopf",
+  "vocabulary": [
+    {
+      "word": "amiable",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having or displaying a friendly and pleasant manner.",
+      "chinese": "和蔼可亲的、友好的。态度友善令人愉快的。",
+      "context": "With amiable regret, he declined the offer of a combat post under General Dreedle.",
+      "location": "第1段"
+    },
+    {
+      "word": "prodigious",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Remarkably or impressively great in extent, size, or degree.",
+      "chinese": "巨大的、惊人的。在程度或规模上令人惊叹的。",
+      "context": "Yossarian reached out instinctively for balance and then launched himself forward in a prodigious dive that crushed the three combatants to the ground beneath him.",
+      "location": "第1段"
+    },
+    {
+      "word": "laconic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Using very few words; terse.",
+      "chinese": "简洁的、言简意赅的。用极少的词语表达。",
+      "context": "Wintergreen answered with a laconic snort.",
+      "location": "第1段"
+    },
+    {
+      "word": "ebullient",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Cheerful and full of energy.",
+      "chinese": "热情洋溢的、兴高采烈的。充满活力和热情的。",
+      "context": "” Chief White Halfoat settled back in the staff car with an ebullient, prideful chuckle.",
+      "location": "第1段"
+    },
+    {
+      "word": "quartermaster",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An officer responsible for providing quarters, rations, and clothing.",
+      "chinese": "军需官。负责提供营房、口粮和服装的军官。",
+      "context": "“They were stolen right from quartermaster.",
+      "location": "第1段"
+    },
+    {
+      "word": "infantry",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“You are talking about the relationship of the Air Corps to the infantry, and I am talking about the relationship of me to Colonel Cathcart.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "...nd signaling the start of the grim procession back into the parachute tent that degenerated into a frantic stampede finally befor...",
+      "location": "第1段"
+    },
+    {
+      "word": "trench",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A long, narrow ditch used in warfare for protection.",
+      "chinese": "战壕。战争中用于防护的长窄壕沟。",
+      "context": "Did you see him the other night when he tried to kill Havermeyer and fell into Yossarian’s slit trench?",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "In fact, he’s pretty sore at everybody for getting diarrhea last weekend and giving his mess hall a bad name.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "You and I must be the only rational ones left.",
+      "location": "第1段"
+    },
+    {
+      "word": "pass",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "No more of that ‘Pass the salt, Walt.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "...c of Bologna, slipping silently off the truck for two extra flak suits as soon as he learned the target and signaling the st...",
+      "location": "第1段"
+    },
+    {
+      "word": "formation",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An arrangement of aircraft in flight.",
+      "chinese": "编队。飞行中飞机的排列方式。",
+      "context": "Once, they took off and were flying in formation when the control tower summoned them down.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "It was raining in Pianosa too by the time they returned to the squadron, and they had the rest of that day to stare woodenly at the bomb line on the map under the awning of the intelligence tent and ruminate hypnotically on the fact that there was no escape.",
+      "location": "第1段"
+    },
+    {
+      "word": "ribbon",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "The evidence was there vividly in the narrow red ribbon tacked across the mainland: the ground forces in Italy were pinned down forty-two insurmountable miles south of the target and could not possibly capture the city in time.",
+      "location": "第1段"
+    },
+    {
+      "word": "medal",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A metal disc given as an award.",
+      "chinese": "勋章、奖章。作为奖赏颁发的金属圆牌。",
+      "context": "Headquarters was also pleased and decided to award a medal to the officer who captured the city.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "It was raining in Pianosa too by the time they returned to the squadron, and they had the rest of that day to stare woodenly at the bomb line on the map under the awning of the intelligence tent and ruminate hypnotically on the fact that there was no escape.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "It was Sergeant Knight and the cruel series of postponements, for just as they were climbing up into their planes that first morning, along came a jeep with the news that it was raining in Bologna and that the mission would be delayed.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "...ng the start of the grim procession back into the parachute tent that degenerated into a frantic stampede finally before all...",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...nd signaling the start of the grim procession back into the parachute tent that degenerated into a frantic stampede finally before all...",
+      "location": "第1段"
+    },
+    {
+      "word": "air force",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Wintergreen would spread the unfavorable report along through Twenty-seventh Air Force Headquarters.",
+      "location": "第1段"
+    },
+    {
+      "word": "sick call",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "” “Hungry Joe’s afraid he’ll have to replace somebody who goes on sick call, even though there is no sick call.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess hall",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "In fact, he’s pretty sore at everybody for getting diarrhea last weekend and giving his mess hall a bad name.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "It was raining in Pianosa too by the time they returned to the squadron, and they had the rest of that day to stare woodenly at the bomb line on the map under the awning of the intelligence tent and ruminate hypnotically on the fact that there was no escape.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "It was raining in Pianosa too by the time they returned to the squadron, and they had the rest of that day to stare woodenly at the bomb line on the map under the awning of the intelligence tent and ruminate hypnotically on the fact that there was no escape.",
+      "location": "第1段"
+    },
+    {
+      "word": "insurmountable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "The evidence was there vividly in the narrow red ribbon tacked across the mainland: the ground forces in Italy were pinned down forty-two insurmountable miles south of the target and could not possibly capture the city in time.",
+      "location": "第1段"
+    },
+    {
+      "word": "inexplicable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "If there was no rain at all, there were freakish, inexplicable phenomena like the epidemic of diarrhea or the bomb line that moved.",
+      "location": "第1段"
+    },
+    {
+      "word": "remained",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "It would take a full twenty-four hours to harden; but the sky remained cloudless.",
+      "location": "第1段"
+    },
+    {
+      "word": "resentments",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "The resentments incubating in each man hatched into hatred.",
+      "location": "第1段"
+    },
+    {
+      "word": "incubating",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "The resentments incubating in each man hatched into hatred.",
+      "location": "第1段"
+    },
+    {
+      "word": "infantrymen",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "First they hated the infantrymen on the mainland because they had failed to capture Bologna.",
+      "location": "第1段"
+    },
+    {
+      "word": "relentlessly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "For hours they stared relentlessly at the scarlet ribbon on the map and hated it because it would not move up high enough to encompass the city.",
+      "location": "第1段"
+    },
+    {
+      "word": "reversion",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "“It’s a complete reversion to primitive superstition.",
+      "location": "第1段"
+    },
+    {
+      "word": "unshaven",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "In a little while he dressed and emerged from his tent, squinting, cross and unshaven.",
+      "location": "第1段"
+    },
+    {
+      "word": "removing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Inside the intelligence tent, Corporal Kolodny was already removing the maps of Bologna from the navigation kits.",
+      "location": "第1段"
+    },
+    {
+      "word": "overjoyed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Colonel Cathcart was overjoyed, for he was relieved of the embarrassing commitment to bomb Bologna without blemish to the reputation for valor he had earned by volunteering his men to do it.",
+      "location": "第1段"
+    },
+    {
+      "word": "relieved",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” Colonel Cathcart was overjoyed, for he was relieved of the embarrassing commitment to bomb Bologna without blemish to the reputation for valor he had earned by volunteering his men to do it.",
+      "location": "第1段"
+    },
+    {
+      "word": "reputation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "” Colonel Cathcart was overjoyed, for he was relieved of the embarrassing commitment to bomb Bologna without blemish to the reputation for valor he had earned by volunteering his men to do it.",
+      "location": "第1段"
+    },
+    {
+      "word": "initiative",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective indicating a tendency or quality.",
+      "chinese": "表示某种倾向或品质的形容词。",
+      "context": "There was no officer who had captured the city, so they gave the medal to General Peckem instead, because General Peckem was the only officer with sufficient initiative to ask for it.",
+      "location": "第1段"
+    },
+    {
+      "word": "received",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "As soon as General Peckem had received his medal, he began asking for increased responsibility.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Nately，理想主义的年轻军官；Doc Daneeka，被体制困住的军医",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

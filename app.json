@@ -1,0 +1,18 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/reader/reader",
+    "pages/vocabulary/vocabulary",
+    "pages/background/background"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#4361ee",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "Catch-22 阅读助手",
+    "backgroundColor": "#f8f9fa",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

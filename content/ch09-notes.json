@@ -1,0 +1,386 @@
+{
+  "chapterId": 9,
+  "chapterTitle": "11. Captain Black",
+  "vocabulary": [
+    {
+      "word": "ingenuous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Innocent and unsuspecting; naive.",
+      "chinese": "天真的、单纯的。缺乏世故或不谙世事。",
+      "context": "Luciana fled mirthfully along the sidewalk in her high white wedgies, pulling Yossarian along in tow with the same lusty and ingenuous zeal she had displayed in the dance hall the night before and at every moment since.",
+      "location": "第1段"
+    },
+    {
+      "word": "strident",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Loud and harsh; grating.",
+      "chinese": "刺耳的、尖锐的。声音大且令人不适的。",
+      "context": "There were so many strident faceless people in uniform in the dining room with him.",
+      "location": "第1段"
+    },
+    {
+      "word": "corpulent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having a large bulky body; fat.",
+      "chinese": "肥胖的、粗壮的。体形庞大肥硕的。",
+      "context": "Aarfy was tapping the bowl of his pipe against his palm leisurely as he paced back and forth in corpulent self-approval, obviously delighted by the stir he was causing.",
+      "location": "第1段"
+    },
+    {
+      "word": "zeal",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Great energy or enthusiasm in pursuit of a cause.",
+      "chinese": "热情、热忱。追求事业时的巨大精力和热情。",
+      "context": "Luciana fled mirthfully along the sidewalk in her high white wedgies, pulling Yossarian along in tow with the same lusty and ingenuous zeal she had displayed in the dance hall the night before and at every moment since.",
+      "location": "第1段"
+    },
+    {
+      "word": "wistful",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having or showing a feeling of vague or regretful longing.",
+      "chinese": "惆怅的、渴望的。带着朦胧而遗憾的向往。",
+      "context": "They were all gone, and he walked right out and moved in wistful dejection through the dark, emptying streets.",
+      "location": "第1段"
+    },
+    {
+      "word": "sordid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "When he went to bed alone, he dodged flak over Bologna again in a dream, with Aarfy hanging over his shoulder abominably in the plane with a bloated sordid leer.",
+      "location": "第1段"
+    },
+    {
+      "word": "ubiquitous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "...she had spent in the hospital, drugged or in pain, with the ubiquitous, ineradicable odors of ether, fecal matter and disinfectant...",
+      "location": "第1段"
+    },
+    {
+      "word": "prurient",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having an excessive interest in sexual matters.",
+      "chinese": "好色的、淫猥的。对性事过分感兴趣的。",
+      "context": "...to the officers’ apartment, in love with Luciana, with the prurient intoxicated girl in the unbuttoned satin blouse, and with t...",
+      "location": "第1段"
+    },
+    {
+      "word": "depot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...ng night for almost a mile until they reached a chaotic bus depot honking with horns, blazing with red and yellow lights and...",
+      "location": "第1段"
+    },
+    {
+      "word": "raid",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A surprise attack by a small armed force.",
+      "chinese": "突袭、空袭。小规模武装力量的突然攻击。",
+      "context": "She had been wounded in an air raid.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "When he went to bed alone, he dodged flak over Bologna again in a dream, with Aarfy hanging over his shoulder abominably in the plane with a bloated sordid leer.",
+      "location": "第1段"
+    },
+    {
+      "word": "range",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Yossarian staggered backward out of range in a daze, clutching his stinging cheek with bewilderment.",
+      "location": "第1段"
+    },
+    {
+      "word": "supply",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Back at his own apartment, he threw his things together as fast as he could, left for Nately what money he had, and ran back to Pianosa on a supply plane to apologize to Hungry Joe for shutting him out of the bedroom.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“No, now I must go home to my mamma, because my mamma does not like me to dance with soldiers or let them take me to dinner, and she will be very angry with me if I do not come home now.",
+      "location": "第1段"
+    },
+    {
+      "word": "uninhibited",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...ew herself about to the synthetic jitterbug music with more uninhibited pleasure than he had ever observed until he felt his legs f...",
+      "location": "第1段"
+    },
+    {
+      "word": "unexpected",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Just as he reached them, Luciana gave him a forceful, unexpected shove that carried them both well beyond the table, so that they were still alone.",
+      "location": "第1段"
+    },
+    {
+      "word": "overflowing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "The food was elegant and expensive, and the aisles were overflowing with great streams of flushed and merry proprietors, all stout and balding.",
+      "location": "第1段"
+    },
+    {
+      "word": "interior",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "The bustling interior radiated with enormous, engulfing waves of fun and warmth.",
+      "location": "第1段"
+    },
+    {
+      "word": "regarded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "She drew a deep, smiling, contented breath and regarded him amorously with a melting gaze.",
+      "location": "第1段"
+    },
+    {
+      "word": "repentant",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "” “Okay, Yossarian,” she answered with a soft repentant laugh.",
+      "location": "第1段"
+    },
+    {
+      "word": "indulgence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "“Now I will let you sleep with me,” she explained cautiously in a manner of apprehensive indulgence.",
+      "location": "第1段"
+    },
+    {
+      "word": "mistrustfully",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” The girl shook her head, eyeing him mistrustfully and keeping her knees pressed together.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappointment",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The feeling of sadness when expectations are not met.",
+      "chinese": "失望、沮丧。",
+      "context": "” Yossarian exclaimed with angry disappointment.",
+      "location": "第1段"
+    },
+    {
+      "word": "unshaven",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "...ellow lights and echoing with the snarling vituperations of unshaven bus drivers pouring loathsome, hair-raising curses out at e...",
+      "location": "第1段"
+    },
+    {
+      "word": "unconcerned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...ut at each other, at their passengers and at the strolling, unconcerned knots of pedestrians clogging their paths, who ignored them...",
+      "location": "第1段"
+    },
+    {
+      "word": "infatuated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "She seemed infatuated with Aarfy, but he prayed intensely for her luscious aunt as he ran, or for a luscious girl friend, sister, cousin, or mother who was just as libidinous and depraved.",
+      "location": "第1段"
+    },
+    {
+      "word": "intensely",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "She seemed infatuated with Aarfy, but he prayed intensely for her luscious aunt as he ran, or for a luscious girl friend, sister, cousin, or mother who was just as libidinous and depraved.",
+      "location": "第1段"
+    },
+    {
+      "word": "intoxicated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...fficers’ apartment, in love with Luciana, with the prurient intoxicated girl in the unbuttoned satin blouse, and with the beautiful...",
+      "location": "第1段"
+    },
+    {
+      "word": "unbuttoned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...ove with Luciana, with the prurient intoxicated girl in the unbuttoned satin blouse, and with the beautiful rich countess and her...",
+      "location": "第1段"
+    },
+    {
+      "word": "recoiled",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "They doted kittenishly on Nately and deferred passively to Aarfy, but they thought Yossarian was crazy and recoiled from him with distasteful contempt each time he made an indecent proposal or tried to fondle them when they passed on the stairs.",
+      "location": "第1段"
+    },
+    {
+      "word": "distasteful",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning full of.",
+      "chinese": "充满…的形容词。",
+      "context": "They doted kittenishly on Nately and deferred passively to Aarfy, but they thought Yossarian was crazy and recoiled from him with distasteful contempt each time he made an indecent proposal or tried to fondle them when they passed on the stairs.",
+      "location": "第1段"
+    },
+    {
+      "word": "indecent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "They doted kittenishly on Nately and deferred passively to Aarfy, but they thought Yossarian was crazy and recoiled from him with distasteful contempt each time he made an indecent proposal or tried to fondle them when they passed on the stairs.",
+      "location": "第1段"
+    },
+    {
+      "word": "underclothing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...y knew it, too. He could picture, as he walked, the kind of underclothing they wore against their svelte feminine parts, filmy, smoot...",
+      "location": "第1段"
+    },
+    {
+      "word": "presence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "But Aarfy was already back in the apartment when Yossarian arrived, and Yossarian gaped at him with that same sense of persecuted astonishment he had suffered that same morning over Bologna at his malign and cabalistic and irremovable presence in the nose of the plane.",
+      "location": "第1段"
+    },
+    {
+      "word": "intolerable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "” Hungry Joe flew into the air with a screech of intolerable pain.",
+      "location": "第1段"
+    },
+    {
+      "word": "insulation",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "” Aarfy asked with genuine puzzlement, tucking his face away protectively inside the cushioning insulation of his oval shoulders.",
+      "location": "第1段"
+    },
+    {
+      "word": "discomfort",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "“Aw, come on, Joe,” he pleaded with a smile of mild discomfort.",
+      "location": "第1段"
+    },
+    {
+      "word": "disposition",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "It was Michaela, the skinny maid with the merry disposition and homely sallow face, and she was waking him up because he had a visitor waiting just outside the door.",
+      "location": "第1段"
+    },
+    {
+      "word": "remained",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "And she was alone in the room with him after Michaela had departed, lovely, hale and statuesque, steaming and rippling with an irrepressible affectionate vitality even as she remained in one place and frowned at him irately.",
+      "location": "第1段"
+    },
+    {
+      "word": "disdain",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "” She spat out at him viciously, her nostrils flaring in a look of savage disdain.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Snowden，飞行途中阵亡的机组成员；Orr，Yossarian的室友，看似愚笨实则精明；Nately，理想主义的年轻军官；Aarfy，Yossarian的领航员，冷漠无情",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

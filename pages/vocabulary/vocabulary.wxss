@@ -1,0 +1,263 @@
+/* pages/vocabulary/vocabulary.wxss */
+.vocab-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.vocab-header {
+  height: 100rpx;
+  background: #4361ee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30rpx;
+}
+
+.header-left, .header-right {
+  width: 100rpx;
+}
+
+.back-icon {
+  font-size: 64rpx;
+  color: #fff;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.header-title {
+  flex: 1;
+  text-align: center;
+  font-size: 28rpx;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+/* Content Scroll */
+.content-scroll {
+  flex: 1;
+  height: calc(100vh - 100rpx - 140rpx);
+}
+
+.vocab-content {
+  padding: 40rpx 32rpx;
+}
+
+/* Word Title Section */
+.word-title-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16rpx;
+}
+
+.word-name {
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #212529;
+  flex: 1;
+  margin-right: 24rpx;
+  line-height: 1.2;
+}
+
+.word-level {
+  font-size: 22rpx;
+  padding: 10rpx 22rpx;
+  border-radius: 28rpx;
+  color: #fff;
+  font-weight: 600;
+  flex-shrink: 0;
+  margin-top: 8rpx;
+}
+
+.word-phonetic {
+  font-size: 30rpx;
+  color: #868e96;
+  margin-bottom: 40rpx;
+  display: block;
+}
+
+/* Definition Block */
+.definition-block {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.04);
+}
+
+.block-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.block-icon {
+  font-size: 32rpx;
+  margin-right: 12rpx;
+}
+
+.block-title {
+  font-size: 26rpx;
+  color: #4361ee;
+  font-weight: 600;
+}
+
+.definition-text {
+  font-size: 30rpx;
+  color: #495057;
+  line-height: 1.8;
+  display: block;
+}
+
+.definition-text.chinese {
+  color: #212529;
+  font-size: 32rpx;
+  line-height: 1.9;
+}
+
+/* Context Box */
+.context-box {
+  background: #f8f9fa;
+  border-radius: 16rpx;
+  padding: 28rpx;
+  border-left: 6rpx solid #4361ee;
+}
+
+.context-text {
+  font-size: 30rpx;
+  color: #495057;
+  line-height: 1.8;
+  font-style: italic;
+  display: block;
+}
+
+/* Location Info */
+.location-info {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 0;
+  border-top: 1rpx solid #e9ecef;
+  margin-top: 10rpx;
+}
+
+.location-label {
+  font-size: 24rpx;
+  color: #adb5bd;
+  margin-right: 16rpx;
+}
+
+.location-text {
+  font-size: 26rpx;
+  color: #868e96;
+}
+
+/* Navigation Bar */
+.nav-bar {
+  height: 140rpx;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40rpx;
+  border-top: 1rpx solid #e9ecef;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 30rpx;
+  border-radius: 16rpx;
+  background: #4361ee;
+}
+
+.nav-btn.disabled {
+  background: #e9ecef;
+}
+
+.nav-btn.disabled .nav-icon,
+.nav-btn.disabled .nav-text {
+  color: #adb5bd;
+}
+
+.nav-icon {
+  font-size: 36rpx;
+  color: #fff;
+  font-weight: bold;
+}
+
+.nav-text {
+  font-size: 26rpx;
+  color: #fff;
+  font-weight: 500;
+}
+
+.nav-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-count {
+  font-size: 28rpx;
+  color: #868e96;
+  font-weight: 600;
+}
+
+/* ── 已掌握区域 ────────────────────────────────────── */
+.mastered-section {
+  margin-top: 40rpx;
+  text-align: center;
+}
+
+.mastered-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12rpx;
+  padding: 24rpx 60rpx;
+  border-radius: 60rpx;
+  background: #f1f3f5;
+  border: 2rpx solid #e9ecef;
+  margin-bottom: 16rpx;
+}
+
+.mastered-btn.active {
+  background: rgba(5, 150, 105, 0.08);
+  border-color: #059669;
+}
+
+.mastered-btn-icon {
+  font-size: 32rpx;
+  color: #868e96;
+}
+
+.mastered-btn.active .mastered-btn-icon {
+  color: #059669;
+}
+
+.mastered-btn-text {
+  font-size: 30rpx;
+  color: #868e96;
+  font-weight: 600;
+}
+
+.mastered-btn.active .mastered-btn-text {
+  color: #059669;
+}
+
+.mastered-hint {
+  font-size: 24rpx;
+  color: #adb5bd;
+  display: block;
+}
+
+.mastered-hint.active {
+  color: #059669;
+}
+

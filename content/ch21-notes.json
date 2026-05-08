@@ -1,0 +1,386 @@
+{
+  "chapterId": 21,
+  "chapterTitle": "21. General Dreedle",
+  "vocabulary": [
+    {
+      "word": "aesthetic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Concerned with beauty or the appreciation of beauty.",
+      "chinese": "美学的、审美的。与美或美的欣赏有关的。",
+      "context": "General Peckem thought of himself as aesthetic and intellectual.",
+      "location": "第1段"
+    },
+    {
+      "word": "stolid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having or expressing little or no sensibility; unemotional.",
+      "chinese": "冷漠的、无动于衷的。很少表露情感的。",
+      "context": "Colonel Scheisskopf, squinting, moved very close to the map, and for the first time since he entered the room a light of comprehension shed a dim glow over his stolid face.",
+      "location": "第1段"
+    },
+    {
+      "word": "pungent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having a sharply strong smell or taste.",
+      "chinese": "辛辣的、刺激的。气味或味道浓烈刺鼻。",
+      "context": "A virgin audience like Colonel Scheisskopf was grist for General Peckem’s mill, a stimulating opportunity to throw open his whole dazzling erudite treasure house of puns, wisecracks, slanders, homilies, anecdotes, proverbs, epigrams, apophthegms, bon mots and other pungent sayings.",
+      "location": "第1段"
+    },
+    {
+      "word": "turgid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Swollen and distended; pompous in style.",
+      "chinese": "浮夸的、肿胀的。言辞夸张做作的。",
+      "context": "And the prose in the memoranda of other officers was always turgid, stilted, or ambiguous.",
+      "location": "第1段"
+    },
+    {
+      "word": "fastidious",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Very attentive to and concerned about accuracy and detail.",
+      "chinese": "挑剔的、一丝不苟的。对细节极为注重的。",
+      "context": "General Peckem laid great, fastidious stress on small matters of taste and style.",
+      "location": "第1段"
+    },
+    {
+      "word": "magnanimous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Very generous or forgiving.",
+      "chinese": "宽宏大量的、慷慨的。",
+      "context": "And it was indeed an objective Peckem who gazed at Colonel Scheisskopf encouragingly and resumed his indoctrination with an attitude of magnanimous forgiveness.",
+      "location": "第1段"
+    },
+    {
+      "word": "eloquent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "He had proved himself brilliantly under pressure, and he concluded the briefing with an inspiring peroration that every instinct told him was a masterful exhibition of eloquent tact and subtlety.",
+      "location": "第1段"
+    },
+    {
+      "word": "erudite",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "A virgin audience like Colonel Scheisskopf was grist for General Peckem’s mill, a stimulating opportunity to throw open his whole dazzling erudite treasure house of puns, wisecracks, slanders, homilies, anecdotes, proverbs, epigrams, apophthegms, bon mots and other pungent sayings.",
+      "location": "第1段"
+    },
+    {
+      "word": "dispassionate",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "” Colonel Cathcart braced himself with the knowledge that he was one of General Peckem’s favorites and took charge of the meeting, snapping his words out crisply to the attentive audience of subordinate officers with the bluff and dispassionate toughness he had picked up from General Dreedle.",
+      "location": "第1段"
+    },
+    {
+      "word": "pass",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“Just pass the work I assign you along to somebody else and trust to luck.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "“I like to fly into Bologna straight and level with my head in the bombsight and listen to all that flak pumping away all around me.",
+      "location": "第1段"
+    },
+    {
+      "word": "supply",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...red out, thanks to the incompetent leadership with which we supply our troops, and I have a crying need for a tough, experienc...",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "They were indeed sending everyone overseas, even Lieutenant Scheisskopf, who had resisted the move with all the vigor and wisdom at his command and who reported for duty at General Peckem’s office in a mood of grave discontent.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "General Dreedle commands four bomb groups that we simply must capture in order to continue our offensive.",
+      "location": "第1段"
+    },
+    {
+      "word": "parade",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“Why won’t we have a parade this Sunday when we don’t have a parade every Sunday?",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "I have it from Wintergreen—Wintergreen’s an ex-sergeant now, by the way—that the mission is entirely unnecessary.",
+      "location": "第1段"
+    },
+    {
+      "word": "briefing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A meeting for giving information or instructions.",
+      "chinese": "简报、任务布置。提供信息或指示的会议。",
+      "context": "We may even get there in time for the briefing.",
+      "location": "第1段"
+    },
+    {
+      "word": "milk run",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A routine and uneventful military mission.",
+      "chinese": "轻松任务、例行飞行。安全无事的军事任务。",
+      "context": "“You know, Colonel Cathcart and I have to go to a lot of trouble to get you a milk run like this.",
+      "location": "第1段"
+    },
+    {
+      "word": "air force",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Air Force.",
+      "location": "第1段"
+    },
+    {
+      "word": " orderly room",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "There was word from General Peckem’s headquarters, though, and Yossarian was drawn to the crowd of officers and enlisted men in shorts and bathing trunks buzzing in grumpy confusion around the bulletin board just outside the orderly room.",
+      "location": "第1段"
+    },
+    {
+      "word": "dispatch",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Peckem There was no word about Orr the next day, and Sergeant Whitcomb, with commendable dispatch and considerable hope, dropped a reminder in his tickler file to send a form letter over Colonel Cathcart’s signature to Orr’s next of kin when nine more days had elapsed.",
+      "location": "第1段"
+    },
+    {
+      "word": "reminder",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "Peckem There was no word about Orr the next day, and Sergeant Whitcomb, with commendable dispatch and considerable hope, dropped a reminder in his tickler file to send a form letter over Colonel Cathcart’s signature to Orr’s next of kin when nine more days had elapsed.",
+      "location": "第1段"
+    },
+    {
+      "word": "outside",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "There was word from General Peckem’s headquarters, though, and Yossarian was drawn to the crowd of officers and enlisted men in shorts and bathing trunks buzzing in grumpy confusion around the bulletin board just outside the orderly room.",
+      "location": "第1段"
+    },
+    {
+      "word": "resisted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "They were indeed sending everyone overseas, even Lieutenant Scheisskopf, who had resisted the move with all the vigor and wisdom at his command and who reported for duty at General Peckem’s office in a mood of grave discontent.",
+      "location": "第1段"
+    },
+    {
+      "word": "reported",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "They were indeed sending everyone overseas, even Lieutenant Scheisskopf, who had resisted the move with all the vigor and wisdom at his command and who reported for duty at General Peckem’s office in a mood of grave discontent.",
+      "location": "第1段"
+    },
+    {
+      "word": "discontent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or reverse form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "They were indeed sending everyone overseas, even Lieutenant Scheisskopf, who had resisted the move with all the vigor and wisdom at his command and who reported for duty at General Peckem’s office in a mood of grave discontent.",
+      "location": "第1段"
+    },
+    {
+      "word": "substantial",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "...typewriters, desks, filing cabinets, automobiles and other substantial equipment and supplies that would contribute to the prestig...",
+      "location": "第1段"
+    },
+    {
+      "word": "prestige",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "...tantial equipment and supplies that would contribute to the prestige of his position and increase his striking power in the war...",
+      "location": "第1段"
+    },
+    {
+      "word": "increase",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...s that would contribute to the prestige of his position and increase his striking power in the war he had declared against Gener...",
+      "location": "第1段"
+    },
+    {
+      "word": "intriguing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "With almost no intriguing at all, General Peckem had executed a maneuver that would eventually double his strength.",
+      "location": "第1段"
+    },
+    {
+      "word": "remarked",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Peckem was, as he always remarked when he was about to criticize the work of some close associate publicly, a realist.",
+      "location": "第1段"
+    },
+    {
+      "word": "realist",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Peckem was, as he always remarked when he was about to criticize the work of some close associate publicly, a realist.",
+      "location": "第1段"
+    },
+    {
+      "word": "relaxed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "His manner was always casual and relaxed, and his uniforms were custom-made.",
+      "location": "第1段"
+    },
+    {
+      "word": "uniforms",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "His manner was always casual and relaxed, and his uniforms were custom-made.",
+      "location": "第1段"
+    },
+    {
+      "word": "overhanging",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "He had silver-gray hair, slightly myopic eyes and thin, overhanging, sensual lips.",
+      "location": "第1段"
+    },
+    {
+      "word": "inevitably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "The errors of others were inevitably deplorable.",
+      "location": "第1段"
+    },
+    {
+      "word": "regulations",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Regulations were stringent, and his data never was obtained from a reliable source, but always were obtained.",
+      "location": "第1段"
+    },
+    {
+      "word": "reliable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "Regulations were stringent, and his data never was obtained from a reliable source, but always were obtained.",
+      "location": "第1段"
+    },
+    {
+      "word": "incumbent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Things were often incumbent upon him, and he frequently acted with greatest reluctance.",
+      "location": "第1段"
+    },
+    {
+      "word": "reluctance",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Things were often incumbent upon him, and he frequently acted with greatest reluctance.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；Orr，Yossarian的室友，看似愚笨实则精明；Hungry Joe，被噩梦缠身的飞行员；Major Major，荒诞命运的中队长",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

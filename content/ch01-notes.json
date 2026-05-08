@@ -1,0 +1,407 @@
+{
+  "chapterId": 1,
+  "chapterTitle": "3. Havermeyer",
+  "vocabulary": [
+    {
+      "word": "Minerva Cheevy",
+      "phonetic": "/ˌmɪnərə ˈtʃiːvi/",
+      "level": "文化典故",
+      "english": "A reference to the poem Miniver Cheevy by Edwin Arlington Robinson (1909). The poem describes a man who was born too late and yearns for medieval times.",
+      "chinese": "密涅瓦·奇维——源自美国诗人罗宾逊1909年的同名诗作。诗中描述了一个生不逢时的人物，渴望中世纪的生活。这是Heller暗示Havermeyer的命运：他晚了整整36个小时，直接导致母亲死亡。",
+      "context": "Like Minniver Cheevy, he had been born too late—exactly thirty-six hours too late.",
+      "location": "本章开篇"
+    },
+    {
+      "word": "rigors",
+      "phonetic": "/ˈrɪɡərz/",
+      "level": "专八词汇",
+      "english": "Severe, sharp, or harsh conditions; intense physical pain or demanding circumstances. From Latin rigor meaning stiffness or severity.",
+      "chinese": "剧烈痛苦、严峻考验。指剧烈疼痛或苛刻的环境。此处指母亲分娩时的剧烈宫缩疼痛。",
+      "context": "A gentle, ailing woman who, after a full day and a half's agony in the rigors of childbirth...",
+      "location": "第1段"
+    },
+    {
+      "word": "depleted",
+      "phonetic": "/dɪˈpliːtɪd/",
+      "level": "专八词汇",
+      "english": "Reduced in quantity, strength, or value; emptied of essential ingredients or vitality.",
+      "chinese": "耗尽的、枯竭的。指身体能量或资源被完全耗空，无力再做其他事。",
+      "context": "She was depleted of all resolve to pursue further the argument over the new child's name.",
+      "location": "第1段"
+    },
+    {
+      "word": "obstinate",
+      "phonetic": "/ˈɒbstɪnət/",
+      "level": "专八词汇",
+      "english": "Stubbornly refusing to change one's opinion or chosen course of action; resistant to control.",
+      "chinese": "固执的、倔强的。形容顽固地拒绝改变立场，此处指父亲的固执，与母亲形成对比。",
+      "context": "He was an obstinate man who took pride in his obstinacy.",
+      "location": "第1段"
+    },
+    {
+      "word": "inscrutable",
+      "phonetic": "/ɪnˈskruːtəbl/",
+      "level": "专八词汇",
+      "english": "Impossible to understand or interpret; mysterious with an expression impossible to read.",
+      "chinese": "难以理解的、高深莫测的。形容面部表情神秘到无法解读。典型专八级形容词。",
+      "context": "The Texan had an inscrutable face that could not be read.",
+      "location": "第2段"
+    },
+    {
+      "word": "bomber formation",
+      "phonetic": "/ˈbɒmə fɔːrˈmeɪʃn/",
+      "level": "军事术语",
+      "english": "A tactical arrangement of bomber aircraft during missions. WWII bombers flew in specific formations for mutual protection.",
+      "chinese": "轰炸机编队。二战时轰炸机采用V字形等队形飞行，提高轰炸精度并互相掩护。",
+      "context": "They had seen the bomber formations wheeling over Italy.",
+      "location": "第3段"
+    },
+    {
+      "word": "perfunctory",
+      "phonetic": "/pəˈfʌŋktəri/",
+      "level": "专八词汇",
+      "english": "Carried out with minimum effort or reflection; done merely as routine duty without care.",
+      "chinese": "敷衍的、走过场的。仅以最少努力完成的例行公事行为。精确捕捉官僚体制的本质。",
+      "context": "The doctor gave him a perfunctory examination.",
+      "location": "第5段"
+    },
+    {
+      "word": "sycophant",
+      "phonetic": "/ˈsɪkəfænt/",
+      "level": "专八词汇",
+      "english": "A person who acts obsequiously toward someone important in order to gain advantage; a flatterer.",
+      "chinese": "谄媚者、马屁精。指向权贵卑躬屈膝以谋取好处的人。贯穿全书的主题。",
+      "context": "He was a sycophant who would agree with anything the colonel said.",
+      "location": "第6段"
+    },
+    {
+      "word": "antipathy",
+      "phonetic": "/ænˈtɪpəθi/",
+      "level": "专八词汇",
+      "english": "A deep-seated feeling of dislike; aversion or hostility. Stronger than dislike.",
+      "chinese": "反感、厌恶。根深蒂固的厌恶感，比dislike语气更强，暗示长期对立。",
+      "context": "There was a mutual antipathy between the two officers.",
+      "location": "第7段"
+    },
+    {
+      "word": "anathema",
+      "phonetic": "/əˈnæθəmə/",
+      "level": "专八词汇",
+      "english": "Something greatly detested or loathed; a formal curse. In modern usage, something one hates.",
+      "chinese": "令人极度厌恶的事物。源自宗教术语，指被正式诅咒的人或物。暗示战争中人性的扭曲。",
+      "context": "Compassion was anathema to him.",
+      "location": "第8段"
+    },
+    {
+      "word": "clandestine",
+      "phonetic": "/klænˈdestɪn/",
+      "level": "专八词汇",
+      "english": "Kept secret or done secretively, especially because illicit. Carried out with stealth.",
+      "chinese": "秘密的、暗中进行的。指为了躲避监视或因非法性质而秘密进行的活动。",
+      "context": "They conducted a clandestine affair.",
+      "location": "第9段"
+    },
+    {
+      "word": "exacerbate",
+      "phonetic": "/ɪɡˈzæsərbeɪt/",
+      "level": "专八词汇",
+      "english": "To make a problem, bad situation, or negative feeling worse.",
+      "chinese": "使恶化、使加剧。典型医学/心理学术语，暗示心理创伤与战争环境的恶性循环。",
+      "context": "The hot weather only exacerbated their discomfort.",
+      "location": "第10段"
+    },
+    {
+      "word": "indifferent",
+      "phonetic": "/ɪnˈdɪfərənt/",
+      "level": "专八词汇",
+      "english": "Having no particular interest or sympathy; not caring about something important.",
+      "chinese": "漠不关心的、冷淡的。对重要事物缺乏兴趣或同情，是书中官僚体制的典型态度。",
+      "context": "He was completely indifferent to the suffering of others.",
+      "location": "第11段"
+    },
+    {
+      "word": "inordinate",
+      "phonetic": "/ɪnˈɔːrdɪnət/",
+      "level": "专八词汇",
+      "english": "Exceeding normal limits; unrestrained or excessive in degree or amount.",
+      "chinese": "过度的、过分的。超出正常限度的，用于形容极端或不合理的行为。",
+      "context": "He showed an inordinate amount of patience with the newcomers.",
+      "location": "第12段"
+    },
+    {
+      "word": "mercenary",
+      "phonetic": "/ˈmɜːrsəneri/",
+      "level": "专八词汇",
+      "english": "Primarily concerned with making money at the expense of ethics; motivated by greed.",
+      "chinese": "唯利是图的、雇佣的。只关心赚钱而不顾道德标准，或为金钱而服务的人。",
+      "context": "The soldier was a mercenary, fighting only for money.",
+      "location": "第13段"
+    },
+    {
+      "word": "prosaic",
+      "phonetic": "/prəˈzeɪɪk/",
+      "level": "专八词汇",
+      "english": "Having the style or diction of prose; lacking imaginativeness or vitality; dull.",
+      "chinese": "平淡无奇的、缺乏想象力的。形容文字或想法缺乏创意，与乏味同义。",
+      "context": "His explanation was prosaic and uninspiring.",
+      "location": "第14段"
+    },
+    {
+      "word": "recrimination",
+      "phonetic": "/rɪˌkrɪmɪˈneɪʃn/",
+      "level": "专八词汇",
+      "english": "An accusation in response to one from someone else; mutual blame.",
+      "chinese": "反诉、互相指责。一方指责后另一方的回击，导致矛盾升级的循环。",
+      "context": "The meeting dissolved into mutual recriminations.",
+      "location": "第15段"
+    },
+    {
+      "word": "retribution",
+      "phonetic": "/ˌretrɪˈbjuːʃn/",
+      "level": "专八词汇",
+      "english": "Punishment or reward deserved or given in return for something.",
+      "chinese": "报应、惩罚。因某种行为而应得的或实际得到的惩罚或回报。",
+      "context": "The victims sought retribution for the crimes committed against them.",
+      "location": "第16段"
+    },
+    {
+      "word": "sanctimony",
+      "phonetic": "/ˌsæŋktɪˈmoʊni/",
+      "level": "专八词汇",
+      "english": "The quality of making a show of being morally superior; affected piety.",
+      "chinese": "假装虔诚、道貌岸然。装作有道德优越感的样子，暗示虚伪的自以为是。",
+      "context": "There was an air of sanctimony in his speech about morality.",
+      "location": "第17段"
+    },
+    {
+      "word": "squalid",
+      "phonetic": "/ˈskwɒlɪd/",
+      "level": "专八词汇",
+      "english": "Extremely dirty and unpleasant; morally degraded or repulsive.",
+      "chinese": "肮脏的、卑劣的。既可形容环境脏乱，也可形容道德败坏。",
+      "context": "They lived in squalid conditions near the military base.",
+      "location": "第18段"
+    },
+    {
+      "word": "calamity",
+      "phonetic": "/kəˈlæməti/",
+      "level": "专八词汇",
+      "english": "An event causing sudden and widespread damage, suffering, or distress.",
+      "chinese": "灾难、惨祸。造成广泛损害或痛苦的突发事件。暗示命运的残酷无情。",
+      "context": "The accidental death was a calamity that haunted the family forever.",
+      "location": "第1段"
+    },
+    {
+      "word": "sardonic",
+      "phonetic": "/sɑːrˈdɒnɪk/",
+      "level": "专八词汇",
+      "english": "Grimly mocking or cynical; characterized by bitter or scornful amusement.",
+      "chinese": "讽刺的、嘲笑的。指冷酷地嘲弄或愤世嫉俗的态度，暗示黑色幽默的基调。",
+      "context": "His sardonic smile revealed his contempt for authority.",
+      "location": "第2段"
+    },
+    {
+      "word": "macabre",
+      "phonetic": "/məˈkɑːbrə/",
+      "level": "专八词汇",
+      "english": "Representing or resembling death; grim and horrifying in a darkly comic way.",
+      "chinese": "死亡的、令人毛骨悚然的。指与死亡相关的，或以黑色喜剧方式呈现的恐怖。",
+      "context": "The macabre humor of the story made readers uncomfortable yet fascinated.",
+      "location": "第3段"
+    },
+    {
+      "word": "fateful",
+      "phonetic": "/ˈfeɪtfl/",
+      "level": "专八词汇",
+      "english": "Having consequences that influence future events, often in a significant or disastrous way.",
+      "chinese": "宿命的、决定性的。指对未来事件有重大影响的，暗示命运不可逃避。",
+      "context": "The fateful timing of his birth determined his entire tragic life.",
+      "location": "第1段"
+    },
+    {
+      "word": "capricious",
+      "phonetic": "/kəˈprɪʃəs/",
+      "level": "专八词汇",
+      "english": "Given to sudden and unaccountable changes of mood or behavior; unpredictable.",
+      "chinese": "反复无常的、任性的。指情绪或行为突然且无法解释的变化，暗示命运的无常。",
+      "context": "The capricious nature of war made planning almost impossible.",
+      "location": "第4段"
+    },
+    {
+      "word": "quixotic",
+      "phonetic": "/kwɪkˈsɒtɪk/",
+      "level": "专八词汇",
+      "english": "Exceedingly idealistic; unrealistic and impractical, like Don Quixote.",
+      "chinese": "堂吉诃德式的、空想主义的。指不切实际的理想主义，源自塞万提斯的小说人物。",
+      "context": "His quixotic attempts to change the system were doomed to fail.",
+      "location": "第5段"
+    },
+    {
+      "word": "morose",
+      "phonetic": "/məˈroʊs/",
+      "level": "专八词汇",
+      "english": "Sullen, gloomy, and ill-tempered; habitually melancholy.",
+      "chinese": "郁闷的、孤僻的。指阴沉、郁郁寡欢且脾气不好的，暗示战争对心理的摧残。",
+      "context": "The morose atmosphere of the base reflected the men's constant fear.",
+      "location": "第6段"
+    },
+    {
+      "word": "petulant",
+      "phonetic": "/ˈpetʃələnt/",
+      "level": "专八词汇",
+      "english": "Childishly sulky or bad-tempered; showing sudden, childish anger.",
+      "chinese": "任性的、脾气暴躁的。指幼稚地闹脾气或表现愤怒，与Havermeyer的准时偏执呼应。",
+      "context": "The petulant child demanded everything at precisely the wrong moment.",
+      "location": "第1段"
+    },
+    {
+      "word": "despondent",
+      "phonetic": "/dɪˈspɒndənt/",
+      "level": "专八词汇",
+      "english": "In low spirits from loss of hope or courage; dejected.",
+      "chinese": "沮丧的、泄气的。指因失去希望或勇气而情绪低落，暗示战时抑郁心理。",
+      "context": "The despondent soldiers had lost all faith in their commanders.",
+      "location": "第7段"
+    },
+    {
+      "word": "mendacious",
+      "phonetic": "/menˈdeɪʃəs/",
+      "level": "专八词汇",
+      "english": "Not telling the truth; lying. More formal and stronger than 'lying'.",
+      "chinese": "说谎的、不真实的。比普通「说谎」语气更强，正式用语，暗示官僚体制的欺骗性。",
+      "context": "The mendacious reports from headquarters concealed the true extent of casualties.",
+      "location": "第8段"
+    },
+    {
+      "word": "obdurate",
+      "phonetic": "/ˈɒbdjʊrət/",
+      "level": "专八词汇",
+      "english": "Stubbornly refusing to change one's opinion or course of action; unyielding.",
+      "chinese": "顽固不化的、冷酷无情的。指固执地拒绝改变，暗示人际关系的僵化。",
+      "context": "The obdurate commander refused all appeals for mercy.",
+      "location": "第9段"
+    },
+    {
+      "word": "vicissitude",
+      "phonetic": "/vɪˈsɪsɪtjuːd/",
+      "level": "专八词汇",
+      "english": "A change of circumstances or fortune, typically unwelcome; life's ups and downs.",
+      "chinese": "变迁、盛衰。指环境或命运的变故，通常是不受欢迎的，暗示人生的无常。",
+      "context": "The vicissitudes of war affected everyone, regardless of rank.",
+      "location": "第10段"
+    },
+    {
+      "word": "propensity",
+      "phonetic": "/prəˈpensəti/",
+      "level": "专八词汇",
+      "english": "An inclination or natural tendency to behave in a particular way.",
+      "chinese": "倾向、习性。指以特定方式行事的自然倾向，暗示性格特征。",
+      "context": "His propensity for punctuality bordered on obsession.",
+      "location": "第11段"
+    },
+    {
+      "word": "inexorable",
+      "phonetic": "/ɪnˈeksərəbl/",
+      "level": "专八词汇",
+      "english": "Impossible to stop or prevent; relentless and unyielding.",
+      "chinese": "无法阻止的、不可抗拒的。指无法阻止或预防的，暗示命运或死亡的必然性。",
+      "context": "The inexorable march of time brought both death and liberation.",
+      "location": "第12段"
+    },
+    {
+      "word": "cacophony",
+      "phonetic": "/kəˈkɒfəni/",
+      "level": "专八词汇",
+      "english": "A harsh, discordant mixture of sounds; jarring noise.",
+      "chinese": "刺耳的声音、不和谐音。指刺耳、混乱的声音混合，暗示战争中的噪音污染。",
+      "context": "The cacophony of exploding bombs filled the night sky.",
+      "location": "第13段"
+    },
+    {
+      "word": "irascible",
+      "phonetic": "/ɪˈræsəbl/",
+      "level": "专八词汇",
+      "english": "Having or showing a tendency to be easily angered; irritable.",
+      "chinese": "易怒的、脾气暴躁的。指容易发怒或被激怒的，暗示性格缺陷。",
+      "context": "The irascible colonel had alienated everyone under his command.",
+      "location": "第14段"
+    },
+    {
+      "word": "travesty",
+      "phonetic": "/ˈtrævəsti/",
+      "level": "专八词汇",
+      "english": "A false, absurd, or distorted representation of something; a mockery.",
+      "chinese": "歪曲、拙劣的模仿。对某事物的虚假、荒谬或扭曲的表现，暗示对正义的嘲弄。",
+      "context": "The trial was a travesty of justice.",
+      "location": "第15段"
+    },
+    {
+      "word": "apocryphal",
+      "phonetic": "/əˈpɒkrɪfəl/",
+      "level": "专八词汇",
+      "english": "Of doubtful authenticity, although widely circulated as being true.",
+      "chinese": "虚假传闻的、伪造的。虽然广泛流传但真实性可疑的，暗示战争中的流言。",
+      "context": "The apocryphal story became legend among the soldiers.",
+      "location": "第16段"
+    },
+    {
+      "word": "querulous",
+      "phonetic": "/ˈkwerələs/",
+      "level": "专八词汇",
+      "english": "Complaining in a petulant or whining manner; habitually complaining.",
+      "chinese": "爱抱怨的、爱发牢骚的。指以幼稚或哀诉方式抱怨的，暗示负面情绪。",
+      "context": "His querulous voice echoed through the barracks each morning.",
+      "location": "第17段"
+    },
+    {
+      "word": "bellicose",
+      "phonetic": "/ˈbelɪkoʊs/",
+      "level": "专八词汇",
+      "english": "Demonstrating aggression and willingness to fight; warlike.",
+      "chinese": "好战的、好斗的。指表现出侵略性和战斗意愿的，暗示战争心态。",
+      "context": "The bellicose rhetoric of the generals masked their incompetence.",
+      "location": "第18段"
+    },
+    {
+      "word": "preternatural",
+      "phonetic": "/ˌpriːtərˈnætʃərəl/",
+      "level": "专八词汇",
+      "english": "Beyond what is normal or natural; extraordinary or exceptional.",
+      "chinese": "超自然的、异常的。超出正常或自然范围的，暗示不寻常的能力或特质。",
+      "context": "Havermeyer had a preternatural sense of timing that was both blessing and curse.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "Miniver Cheevy 文学典故",
+      "category": "文学背景",
+      "content": "埃德温·罗宾逊1909年的诗歌《密涅瓦·奇维》讲述了一个生不逢时的梦想家——他厌恶现代生活，渴望出生在骑士时代。这个典故奠定了整部小说的基调：Havermeyer是一个被错误时代吞噬的人物，暗示二战中无数年轻人的命运。",
+      "relevance": "开篇即点明全书核心主题：人在历史面前的无力感。"
+    },
+    {
+      "title": "二战美国陆军航空队",
+      "category": "历史背景",
+      "content": "故事发生在二战期间美国陆军航空队的轰炸机部队。1944年，美国第15航空军从意大利基地起飞，执行对德国占领区的战略轰炸任务。轰炸机飞行员面临的不仅是敌方防空火力，还有机械故障、疲劳和心理压力。",
+      "relevance": "书中的飞行大队是虚构的，但其背景——意大利Pianura平原、博洛尼亚——是真实的。"
+    },
+    {
+      "title": "黑色幽默文学传统",
+      "category": "文学背景",
+      "content": "《Catch-22》被视为黑色幽默文学的巅峰之作。用荒诞和讽刺的方式处理严肃甚至恐怖的主题；在笑声中揭示人性的黑暗；挑战传统叙事结构。黑色幽默在1960年代美国反文化运动中兴起。",
+      "relevance": "Havermeyer杀母的情节是典型的黑色幽默——悲剧被叙述得轻描淡写，但读者能感受到其中的恐怖。"
+    },
+    {
+      "title": "准时悖论",
+      "category": "哲学背景",
+      "content": "小说开篇提到Havermeyer准时得过分——他会在约定时间前到达，等对方晚了五分钟就勃然大怒。这反映了战争中时间感知的扭曲：当生命随时可能消逝，准时这个概念变得荒谬。",
+      "relevance": "准时悖论是荒诞主义的经典主题：在非理性的世界中，追求理性反而成了疯狂的表现。"
+    },
+    {
+      "title": "父亲权威与阶级冲突",
+      "category": "人物分析",
+      "content": "开篇中父亲的固执与母亲的温柔形成鲜明对比。父亲以 obstinacy 为荣，拒绝在儿子名字问题上妥协，导致母亲在极度虚弱中无法为孩子争取名字。这暗示了阶级和性别的深层冲突。",
+      "relevance": "家庭内部的权力斗争是整部小说权力主题的缩影——有权者滥用权力，无权者无力反抗。"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "chapterId": 27,
+  "chapterTitle": "27. Nurse Duckett",
+  "vocabulary": [
+    {
+      "word": "querulous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Complaining in a petulant or whining manner.",
+      "chinese": "爱抱怨的、牢骚满腹的。以急躁方式抱怨。",
+      "context": "” he inquired with querulous surprise.",
+      "location": "第1段"
+    },
+    {
+      "word": "corpulent",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having a large bulky body; fat.",
+      "chinese": "肥胖的、粗壮的。体形庞大肥硕的。",
+      "context": "“Come on, Washington,” the corpulent colonel broke in irascibly.",
+      "location": "第1段"
+    },
+    {
+      "word": "pugnacious",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Eager or quick to argue, quarrel, or fight.",
+      "chinese": "好斗的、爱吵架的。急于争辩或打斗的。",
+      "context": "” He turned with surprise to face a stout, pugnacious colonel with a large head and mustache and a smooth, florid skin.",
+      "location": "第1段"
+    },
+    {
+      "word": "morose",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Sullen and ill-tempered.",
+      "chinese": "阴郁的、脾气不好的。闷闷不乐且易怒。",
+      "context": "His head swung slowly around toward the chaplain with a look of morose impatience.",
+      "location": "第1段"
+    },
+    {
+      "word": "foxhole",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A small pit dug for a soldier to shelter from enemy fire.",
+      "chinese": "散兵坑。士兵躲避敌军火力的小坑。",
+      "context": "“I’ve never been in a foxhole.",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“If they’re his crimes and infractions, he must have committed them.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "...conducting prayer meetings in the briefing room before each mission.” After looking blank a moment, the chaplain nodded quickly...",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "Stubbs has been telling the men in his squadron they didn’t have to fly more than seventy missions.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "Almost two hundred tired, gaunt, downcast men stood holding their parachute packs in a somber and unstirring crowd outside the briefing room, their faces staring blankly in different angles of stunned dejection.",
+      "location": "第1段"
+    },
+    {
+      "word": "commission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A formal document conferring authority to hold a military rank.",
+      "chinese": "委任状、军衔任命。授予军事职权的正式文件。",
+      "context": "“Chaplain,” he continued, looking up, “we accuse you also of the commission of crimes and infractions we don’t even know about yet.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "Chaplain Shipman was seated in his tent, laboring over his paperwork in his reading spectacles, when his phone rang and news of the mid-air collision was given to him from the field.",
+      "location": "第1段"
+    },
+    {
+      "word": "briefing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A meeting for giving information or instructions.",
+      "chinese": "简报、任务布置。提供信息或指示的会议。",
+      "context": "Almost two hundred tired, gaunt, downcast men stood holding their parachute packs in a somber and unstirring crowd outside the briefing room, their faces staring blankly in different angles of stunned dejection.",
+      "location": "第1段"
+    },
+    {
+      "word": "wing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "I want to bring my protests to Wing Headquarters.",
+      "location": "第1段"
+    },
+    {
+      "word": "insignia",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A badge or distinguishing mark of military rank.",
+      "chinese": "徽章、军衔标志。表示军衔或成员身份的标志。",
+      "context": "The third officer wore no insignia and lurked in silence off to the side.",
+      "location": "第1段"
+    },
+    {
+      "word": "wing commander",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "We have a new wing commander.",
+      "location": "第1段"
+    },
+    {
+      "word": "reading",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Chaplain Shipman was seated in his tent, laboring over his paperwork in his reading spectacles, when his phone rang and news of the mid-air collision was given to him from the field.",
+      "location": "第1段"
+    },
+    {
+      "word": "insides",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "His insides turned at once to dry clay.",
+      "location": "第1段"
+    },
+    {
+      "word": "disaster",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "The disaster was too immense to contemplate.",
+      "location": "第1段"
+    },
+    {
+      "word": "instinctively",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "He prayed instinctively that Yossarian, Nately, Hungry Joe and his other friends would not be listed among the victims, then berated himself repentantly, for to pray for their safety was to pray for the death of other young men he did not even know.",
+      "location": "第1段"
+    },
+    {
+      "word": "repentantly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "He prayed instinctively that Yossarian, Nately, Hungry Joe and his other friends would not be listed among the victims, then berated himself repentantly, for to pray for their safety was to pray for the death of other young men he did not even know.",
+      "location": "第1段"
+    },
+    {
+      "word": "reluctance",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "In another minute the chaplain felt strong enough to rise and walk with glum reluctance to the tent next door for Sergeant Whitcomb.",
+      "location": "第1段"
+    },
+    {
+      "word": "prevailed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "At the field a heavy silence prevailed, overpowering motion like a ruthless, insensate spell holding in thrall the only beings who might break it.",
+      "location": "第1段"
+    },
+    {
+      "word": "overpowering",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "At the field a heavy silence prevailed, overpowering motion like a ruthless, insensate spell holding in thrall the only beings who might break it.",
+      "location": "第1段"
+    },
+    {
+      "word": "insensate",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "At the field a heavy silence prevailed, overpowering motion like a ruthless, insensate spell holding in thrall the only beings who might break it.",
+      "location": "第1段"
+    },
+    {
+      "word": "unstirring",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Almost two hundred tired, gaunt, downcast men stood holding their parachute packs in a somber and unstirring crowd outside the briefing room, their faces staring blankly in different angles of stunned dejection.",
+      "location": "第1段"
+    },
+    {
+      "word": "unwilling",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "They seemed unwilling to go, unable to move.",
+      "location": "第1段"
+    },
+    {
+      "word": "unbearable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "He spied Yossarian finally with a feeling of immense joy, and then his mouth gaped open slowly in unbearable horror as he noted Yossarian’s vivid, beaten, grimy look of deep, drugged despair.",
+      "location": "第1段"
+    },
+    {
+      "word": "understood",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "He understood at once, recoiling in pain from the realization and shaking his head with a protesting and imploring grimace, that Nately was dead.",
+      "location": "第1段"
+    },
+    {
+      "word": "recoiling",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "He understood at once, recoiling in pain from the realization and shaking his head with a protesting and imploring grimace, that Nately was dead.",
+      "location": "第1段"
+    },
+    {
+      "word": "realization",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "He understood at once, recoiling in pain from the realization and shaking his head with a protesting and imploring grimace, that Nately was dead.",
+      "location": "第1段"
+    },
+    {
+      "word": "mistaken",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "All hope that he was mistaken was washed away by the sound of Nately’s name emerging with recurring clarity now from the almost inaudible babble of murmuring voices that he was suddenly aware of for the first time.",
+      "location": "第1段"
+    },
+    {
+      "word": "recurring",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "All hope that he was mistaken was washed away by the sound of Nately’s name emerging with recurring clarity now from the almost inaudible babble of murmuring voices that he was suddenly aware of for the first time.",
+      "location": "第1段"
+    },
+    {
+      "word": "inaudible",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "All hope that he was mistaken was washed away by the sound of Nately’s name emerging with recurring clarity now from the almost inaudible babble of murmuring voices that he was suddenly aware of for the first time.",
+      "location": "第1段"
+    },
+    {
+      "word": "intoned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “You’d better come along with us, Father,” a lean, hawk-faced major on the chaplain’s other side intoned with reverential sorrow.",
+      "location": "第1段"
+    },
+    {
+      "word": "reverential",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "” “You’d better come along with us, Father,” a lean, hawk-faced major on the chaplain’s other side intoned with reverential sorrow.",
+      "location": "第1段"
+    },
+    {
+      "word": "unctuous",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "Excessively or insincerely flattering.",
+      "chinese": "虚伪的、油滑的。",
+      "context": "The chaplain bent his face away with burning shame and allowed himself to be led into the rear of a staff car and seated between the fat colonel with the large, pink face and the skinny, unctuous, despondent major.",
+      "location": "第1段"
+    },
+    {
+      "word": "disrespectful",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning full of.",
+      "chinese": "充满…的形容词。",
+      "context": "“It isn’t necessary to be so disrespectful.",
+      "location": "第1段"
+    },
+    {
+      "word": "unfinished",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "In single file, they ushered him down a wobbly flight of wooden stairs leading to the basement and led him into a damp, gloomy room with a low cement ceiling and unfinished stone walls.",
+      "location": "第1段"
+    },
+    {
+      "word": "invited",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "“Please make yourself comfortable, Chaplain,” invited the colonel cordially, switching on a blinding spotlight and shooting it squarely into the chaplain’s face.",
+      "location": "第1段"
+    },
+    {
+      "word": "intervene",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...him to death right there in the basement, and no one would intervene to save him, no one, perhaps, but the devout and sympatheti...",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；随军牧师，精神困境的象征人物；Nately，理想主义的年轻军官；Hungry Joe，被噩梦缠身的飞行员",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

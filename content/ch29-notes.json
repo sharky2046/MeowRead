@@ -1,0 +1,386 @@
+{
+  "chapterId": 29,
+  "chapterTitle": "29. Peckem",
+  "vocabulary": [
+    {
+      "word": "stolid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Having or expressing little or no sensibility; unemotional.",
+      "chinese": "冷漠的、无动于衷的。很少表露情感的。",
+      "context": "” Havermeyer’s stolid, dull face furrowed with consternation.",
+      "location": "第1段"
+    },
+    {
+      "word": "propriety",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "An advanced vocabulary word at GRE/TEM-8 level.",
+      "chinese": "GRE/专八级别的高级词汇。",
+      "context": "She wiped her cheeks with a tiny, polite smile and gave the handkerchief back, murmuring “Grazie, grazie” with meek, maidenly propriety, and then, without any warning whatsoever of a change in mood, clawed suddenly at his eyes with both hands.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "Captain Piltchard and Captain Wren left his name off the flight schedule for the next mission and reported the matter to Group Headquarters.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "When they were over level land, they strapped a parachute on Nately’s whore and shoved her out the escape hatch.",
+      "location": "第1段"
+    },
+    {
+      "word": "guard",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who keeps watch or protects a place.",
+      "chinese": "哨兵、警卫。看守或保护某处的人。",
+      "context": "Her great strength caught him off guard, and he lost his footing.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "” “But I was only trying to do my duty.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "It belonged to a pilot in Dunbar’s squadron.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "He kept a leery eye out for Nately’s whore as he approached his tent.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "Scarcely breathing, Yossarian scrutinized every figure warily as he and Hungry Joe walked back through the squadron toward their tents.",
+      "location": "第1段"
+    },
+    {
+      "word": "court-martial",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military court for trying members of the armed forces.",
+      "chinese": "军事法庭。审判武装部队成员的军事法院。",
+      "context": "” “Do you think they’ll court-martial you for desertion in the face of the enemy?",
+      "location": "第1段"
+    },
+    {
+      "word": "reported",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Captain Piltchard and Captain Wren left his name off the flight schedule for the next mission and reported the matter to Group Headquarters.",
+      "location": "第1段"
+    },
+    {
+      "word": "reminder",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "” Colonel Korn was pleased with the simile and filed a mental reminder to repeat it the next time he found himself in General Peckem’s presence.",
+      "location": "第1段"
+    },
+    {
+      "word": "presence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "” Colonel Korn was pleased with the simile and filed a mental reminder to repeat it the next time he found himself in General Peckem’s presence.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappeared",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He seems to have disappeared.",
+      "location": "第1段"
+    },
+    {
+      "word": "overpower",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting a person or thing that performs an action.",
+      "chinese": "表示执行某行为的人或物的名词。",
+      "context": "She was nearly as tall as Yossarian, and for a few fantastic, terror-filled moments he was certain she would overpower him in her crazed determination, crush him to the ground and rip him apart mercilessly limb from limb for some heinous crime he had never committed.",
+      "location": "第1段"
+    },
+    {
+      "word": "disgusted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "She spat in his face again, and he pushed her away hard in disgusted anger and frustration.",
+      "location": "第1段"
+    },
+    {
+      "word": "instant",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "She hurled herself down toward the potato peeler the instant he released her.",
+      "location": "第1段"
+    },
+    {
+      "word": "released",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "She hurled herself down toward the potato peeler the instant he released her.",
+      "location": "第1段"
+    },
+    {
+      "word": "reasoning",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "“Now, please let me explain something to you,” he cajoled in a mature, reasoning, earnest voice.",
+      "location": "第1段"
+    },
+    {
+      "word": "retching",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "went the air out of him, and he sank down on his side with a shrill and ululating cry, doubled up over his knees in chaotic agony and retching for breath.",
+      "location": "第1段"
+    },
+    {
+      "word": "incredulous",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective describing a quality or characteristic.",
+      "chinese": "描述某种品质或特征的形容词。",
+      "context": "A moan of incredulous dismay wafted from his lips as, still clutching his throbbing, tender, burning bowels in both hands, he dropped his full weight down against her shins and knocked her legs out from under her.",
+      "location": "第1段"
+    },
+    {
+      "word": "submission",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "...d body until he covered her completely and pressed her into submission, his fingers pursuing her thrashing arm persistently until...",
+      "location": "第1段"
+    },
+    {
+      "word": "unyielding",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "He was conscious of the voluptuous flesh of her firm, young-woman’s body straining and beating against him like a humid, fluid, delectable, unyielding tide, her belly and warm, live, plastic breasts thrusting upward against him vigorously in sweet and menacing temptation.",
+      "location": "第1段"
+    },
+    {
+      "word": "realized",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...enacing temptation. Her breath was scalding. All at once he realized—though the writhing turbulence beneath him had not diminish...",
+      "location": "第1段"
+    },
+    {
+      "word": "recognized",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...inished one whit—that she was no longer grappling with him, recognized with a quiver that she was not fighting him but heaving her...",
+      "location": "第1段"
+    },
+    {
+      "word": "remorselessly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...was not fighting him but heaving her pelvis up against him remorselessly in the primal, powerful, rhapsodic instinctual rhythm of er...",
+      "location": "第1段"
+    },
+    {
+      "word": "instinctual",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...gainst him remorselessly in the primal, powerful, rhapsodic instinctual rhythm of erotic ardor and abandonment. He gasped in deligh...",
+      "location": "第1段"
+    },
+    {
+      "word": "distorted",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Her face—as beautiful as a blooming flower to him now—was distorted with a new kind of torture, the tissues serenely swollen, her half-closed eyes misty and unseeing with the stultifying languor of desire.",
+      "location": "第1段"
+    },
+    {
+      "word": "unseeing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Her face—as beautiful as a blooming flower to him now—was distorted with a new kind of torture, the tissues serenely swollen, her half-closed eyes misty and unseeing with the stultifying languor of desire.",
+      "location": "第1段"
+    },
+    {
+      "word": "incoherent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...soft and hard, mumbling deep sounds to him adoringly in an incoherent oblivion of rapture, one caressing hand on his back slippin...",
+      "location": "第1段"
+    },
+    {
+      "word": "subteruge",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "He was shocked and astounded by her depraved subteruge as he tore the knife from her grasp and hurled it away.",
+      "location": "第1段"
+    },
+    {
+      "word": "disillusion",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "His face was agog with befuddlement and disillusion.",
+      "location": "第1段"
+    },
+    {
+      "word": "unpredictably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "She spared him from doing either by bursting unpredictably into tears.",
+      "location": "第1段"
+    },
+    {
+      "word": "mistaking",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "This time there was no mistaking her anguish.",
+      "location": "第1段"
+    },
+    {
+      "word": "inarticulately",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "...to remain and console and help her. “Please,” he urged her inarticulately with his arm about her shoulders, recollecting with pained...",
+      "location": "第1段"
+    },
+    {
+      "word": "recollecting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "...urged her inarticulately with his arm about her shoulders, recollecting with pained sadness how inarticulate and enfeebled he had f...",
+      "location": "第1段"
+    },
+    {
+      "word": "inarticulate",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "...m about her shoulders, recollecting with pained sadness how inarticulate and enfeebled he had felt in the plane coming back from Avi...",
+      "location": "第1段"
+    },
+    {
+      "word": "repeated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "” “Please,” he repeated to her sympathetically.",
+      "location": "第1段"
+    },
+    {
+      "word": "incomprehensible",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "He lost patience entirely with the whole grotesque and incomprehensible melee.",
+      "location": "第1段"
+    },
+    {
+      "word": "overhead",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "He heard sobbing directly overhead.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Colonel Cathcart，不断抬高任务数的中队长；Snowden，飞行途中阵亡的机组成员；Orr，Yossarian的室友，看似愚笨实则精明；Nately，理想主义的年轻军官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

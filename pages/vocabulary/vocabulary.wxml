@@ -1,0 +1,90 @@
+<view class="vocab-page">
+  <!-- Header -->
+  <view class="vocab-header">
+    <view class="header-left" bindtap="navigateBack">
+      <text class="back-icon">‹</text>
+    </view>
+    <view class="header-title">
+      <text>{{chapterTitle}}</text>
+    </view>
+    <view class="header-right"></view>
+  </view>
+
+  <!-- Content -->
+  <scroll-view class="content-scroll" scroll-y wx:if="{{word}}">
+    <view class="vocab-content">
+      <!-- Word Title -->
+      <view class="word-title-section">
+        <text class="word-name">{{word.word}}</text>
+        <text class="word-level" style="background:{{word.level === '专八/GRE词汇' ? '#4361ee' : word.level === '军事术语' ? '#7c3aed' : word.level === '进阶词汇' ? '#059669' : '#0891b2'}}">
+          {{word.level === '专八/GRE词汇' ? '专八/GRE词汇' : word.level === '军事术语' ? '🎖️ 军事术语' : word.level === '进阶词汇' ? '📖 进阶词汇' : '🏛️ 文化典故'}}
+        </text>
+      </view>
+
+      <text class="word-phonetic">{{word.phonetic}}</text>
+
+      <!-- English Definition -->
+      <view class="definition-block">
+        <view class="block-header">
+          <text class="block-icon">🇬🇧</text>
+          <text class="block-title">英文释义</text>
+        </view>
+        <text class="definition-text">{{word.english}}</text>
+      </view>
+
+      <!-- Chinese Definition -->
+      <view class="definition-block">
+        <view class="block-header">
+          <text class="block-icon">🇨🇳</text>
+          <text class="block-title">中文详解</text>
+        </view>
+        <text class="definition-text chinese">{{word.chinese}}</text>
+      </view>
+
+      <!-- Context Quote -->
+      <view class="definition-block">
+        <view class="block-header">
+          <text class="block-icon">📖</text>
+          <text class="block-title">原文语境</text>
+        </view>
+        <view class="context-box">
+          <text class="context-text">{{word.context}}</text>
+        </view>
+      </view>
+
+      <!-- Location -->
+      <view class="location-info">
+        <text class="location-label">位置</text>
+        <text class="location-text">{{word.location}}</text>
+      </view>
+
+      <!-- 已掌握按钮 -->
+      <view class="mastered-section">
+        <view
+          class="mastered-btn {{mastered ? 'active' : ''}}"
+          bindtap="toggleMastered"
+        >
+          <text class="mastered-btn-icon">{{mastered ? '✓' : '○'}}</text>
+          <text class="mastered-btn-text">{{mastered ? '已掌握' : '标记为已掌握'}}</text>
+        </view>
+        <text class="mastered-hint" wx:if="{{!mastered}}">点击标记后，该词将从"陌生"列表移除</text>
+        <text class="mastered-hint active" wx:if="{{mastered}}">点击可取消掌握状态</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- Navigation Bar -->
+  <view class="nav-bar" wx:if="{{word}}">
+    <view class="nav-btn {{hasPrev ? '' : 'disabled'}}" bindtap="prevWord">
+      <text class="nav-icon">‹</text>
+      <text class="nav-text">上一个</text>
+    </view>
+    <view class="nav-indicator">
+      <text class="nav-count">{{index + 1}}</text>
+    </view>
+    <view class="nav-btn {{hasNext ? '' : 'disabled'}}" bindtap="nextWord">
+      <text class="nav-text">下一个</text>
+      <text class="nav-icon">›</text>
+    </view>
+  </view>
+</view>

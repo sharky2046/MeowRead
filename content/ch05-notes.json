@@ -1,0 +1,386 @@
+{
+  "chapterId": 5,
+  "chapterTitle": "7. McWatt",
+  "vocabulary": [
+    {
+      "word": "torpid",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Sluggish or apathetic; dormant.",
+      "chinese": "迟钝的、无活力的。缺乏活力或行动力的状态。",
+      "context": "...him and was appointed squadron commander, and he rose with torpid enthusiasm and stationed himself behind the front counter i...",
+      "location": "第1段"
+    },
+    {
+      "word": "superfluous",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Unnecessary, especially through being more than enough.",
+      "chinese": "多余的、过剩的。超出需要的不必要之物。",
+      "context": "” “And a very good idea it was, too,” retorted Colonel Korn, “since it eliminated that superfluous major that’s been giving you such an awful black eye as an administrator.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "Milo carefully said nothing when Major --- de Coverley stepped into the mess hall with his fierce and austere dignity the day he returned and found his way blocked by a wall of officers waiting in line to sign loyalty oaths.",
+      "location": "第1段"
+    },
+    {
+      "word": "airfield",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An area set aside for the takeoff and landing of aircraft.",
+      "chinese": "机场。供飞机起降的场地。",
+      "context": "...cle officer, to be allowed to ride from the squadron to the airfield in one of the trucks. Every time they turned around there w...",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A device used to slow the descent of a person through the air.",
+      "chinese": "降落伞。用于减缓人员从空中下降速度的装置。",
+      "context": "...ty oath to receive their flak suits and parachutes from the parachute tent, a third loyalty oath for Lieutenant Balkington, the m...",
+      "location": "第1段"
+    },
+    {
+      "word": "PX",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "They signed a loyalty oath to get their pay from the finance officer, to obtain their PX supplies, to have their hair cut by the Italian barbers.",
+      "location": "第1段"
+    },
+    {
+      "word": "commendation",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An award or formal praise for bravery or service.",
+      "chinese": "表彰、嘉奖。对英勇行为或服务的正式赞扬。",
+      "context": "To prove to newcomers that he really had been a man of consequence once, he still had the letter of commendation he had received from Colonel Cathcart.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "...t on something. All the enlisted men and officers on combat duty had to sign a loyalty oath to get their map cases from the...",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "” To Captain Piltchard and Captain Wren, the Glorious Loyalty Oath Crusade was a glorious pain in the ass, since it complicated their task of organizing the crews for each combat mission.",
+      "location": "第1段"
+    },
+    {
+      "word": "flak",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Anti-aircraft fire; strong criticism.",
+      "chinese": "高射炮火；强烈批评。",
+      "context": "” Captain Black followed the last of them outside to observe with relish the effect of the knowledge upon all of the other officers and enlisted men who were assembling with their helmets, parachutes and flak suits around the four trucks idling in the center of the squadron area.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Military information, especially about an enemy.",
+      "chinese": "情报。尤指关于敌方的军事情报。",
+      "context": "Captain Black Corporal Kolodny learned about it first in a phone call from Group and was so shaken by the news that he crossed the intelligence tent on tiptoe to Captain Black, who was resting drowsily with his bladed shins up on the desk, and relayed the information to him in a shocked whisper.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "Captain Black Corporal Kolodny learned about it first in a phone call from Group and was so shaken by the news that he crossed the intelligence tent on tiptoe to Captain Black, who was resting drowsily with his bladed shins up on the desk, and relayed the information to him in a shocked whisper.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "...since the day Major Major outsmarted him and was appointed squadron commander, and he rose with torpid enthusiasm and stationed...",
+      "location": "第1段"
+    },
+    {
+      "word": "Catch-22",
+      "phonetic": "",
+      "level": "文化典故",
+      "english": "A paradoxical situation from which one cannot escape due to contradictory rules.",
+      "chinese": "第22条军规。一种因矛盾规则而无法摆脱的悖论困境。",
+      "context": "It’s just like Catch-22.",
+      "location": "第1段"
+    },
+    {
+      "word": "parachute tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...ty oath to receive their flak suits and parachutes from the parachute tent, a third loyalty oath for Lieutenant Balkington, the motor...",
+      "location": "第1段"
+    },
+    {
+      "word": "mess hall",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Milo carefully said nothing when Major --- de Coverley stepped into the mess hall with his fierce and austere dignity the day he returned and found his way blocked by a wall of officers waiting in line to sign loyalty oaths.",
+      "location": "第1段"
+    },
+    {
+      "word": "combat mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "” To Captain Piltchard and Captain Wren, the Glorious Loyalty Oath Crusade was a glorious pain in the ass, since it complicated their task of organizing the crews for each combat mission.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligence tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Captain Black Corporal Kolodny learned about it first in a phone call from Group and was so shaken by the news that he crossed the intelligence tent on tiptoe to Captain Black, who was resting drowsily with his bladed shins up on the desk, and relayed the information to him in a shocked whisper.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron commander",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "...since the day Major Major outsmarted him and was appointed squadron commander, and he rose with torpid enthusiasm and stationed himself b...",
+      "location": "第1段"
+    },
+    {
+      "word": "oath crusade",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "” Almost overnight the Glorious Loyalty Oath Crusade was in full flower, and Captain Black was enraptured to discover himself spearheading it.",
+      "location": "第1段"
+    },
+    {
+      "word": "loyalty oath",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "From now on I’m going to make every son of a bitch who comes to my intelligence tent sign a loyalty oath.",
+      "location": "第1段"
+    },
+    {
+      "word": "resting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Captain Black Corporal Kolodny learned about it first in a phone call from Group and was so shaken by the news that he crossed the intelligence tent on tiptoe to Captain Black, who was resting drowsily with his bladed shins up on the desk, and relayed the information to him in a shocked whisper.",
+      "location": "第1段"
+    },
+    {
+      "word": "relayed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Captain Black Corporal Kolodny learned about it first in a phone call from Group and was so shaken by the news that he crossed the intelligence tent on tiptoe to Captain Black, who was resting drowsily with his bladed shins up on the desk, and relayed the information to him in a shocked whisper.",
+      "location": "第1段"
+    },
+    {
+      "word": "information",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action, process, or state.",
+      "chinese": "表示行为、过程或状态的名词。",
+      "context": "Captain Black Corporal Kolodny learned about it first in a phone call from Group and was so shaken by the news that he crossed the intelligence tent on tiptoe to Captain Black, who was resting drowsily with his bladed shins up on the desk, and relayed the information to him in a shocked whisper.",
+      "location": "第1段"
+    },
+    {
+      "word": "repeating",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "“That’s right, you bastards, Bologna,” he kept repeating to all the bombardiers who inquired incredulously if they were really going to Bologna.",
+      "location": "第1段"
+    },
+    {
+      "word": "inquired",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "“That’s right, you bastards, Bologna,” he kept repeating to all the bombardiers who inquired incredulously if they were really going to Bologna.",
+      "location": "第1段"
+    },
+    {
+      "word": "incredulously",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "“That’s right, you bastards, Bologna,” he kept repeating to all the bombardiers who inquired incredulously if they were really going to Bologna.",
+      "location": "第1段"
+    },
+    {
+      "word": "disconsolate",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "Very unhappy and impossible to comfort.",
+      "chinese": "郁郁不乐的、无法安慰的。",
+      "context": "He was a tall, narrow, disconsolate man who moved with a crabby listlessness.",
+      "location": "第1段"
+    },
+    {
+      "word": "reddish-gold",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "He shaved his pinched, pale face every third or fourth day, and most of the time he appeared to be growing a reddish-gold mustache over his skinny upper lip.",
+      "location": "第1段"
+    },
+    {
+      "word": "disappointed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He was not disappointed in the scene outside.",
+      "location": "第1段"
+    },
+    {
+      "word": "rewarding",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Bologna turned out to be the most rewarding event in Captain Black’s life since the day Major Duluth was killed over Perugia and he was almost selected to replace him.",
+      "location": "第1段"
+    },
+    {
+      "word": "replace",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Bologna turned out to be the most rewarding event in Captain Black’s life since the day Major Duluth was killed over Perugia and he was almost selected to replace him.",
+      "location": "第1段"
+    },
+    {
+      "word": "understood",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "Although he had never really contemplated the possibility before, Captain Black understood at once that he was the logical man to succeed Major Duluth as squadron commander.",
+      "location": "第1段"
+    },
+    {
+      "word": "intelligent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "To begin with, he was the squadron intelligence officer, which meant he was more intelligent than everyone else in the squadron.",
+      "location": "第1段"
+    },
+    {
+      "word": "inevitable",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adjective meaning capable of being.",
+      "chinese": "表示能够…的形容词。",
+      "context": "The more Captain Black thought about it, the more inevitable it seemed.",
+      "location": "第1段"
+    },
+    {
+      "word": "resentment",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A noun denoting an action or result.",
+      "chinese": "表示行为或结果的名词。",
+      "context": "His great dismay at the announcement of Major Major’s appointment as squadron commander was tinged with an embittered resentment he made no effort to conceal.",
+      "location": "第1段"
+    },
+    {
+      "word": "resemblance",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "...hen they speculated on the political value of Major Major’s resemblance to Henry Fonda, Captain Black asserted that Major Major rea...",
+      "location": "第1段"
+    },
+    {
+      "word": "remarked",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "...rted that Major Major really was Henry Fonda; and when they remarked that Major Major was somewhat odd, Captain Black announced...",
+      "location": "第1段"
+    },
+    {
+      "word": "rebelliously",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "In a way that shows resistance to authority.",
+      "chinese": "叛逆地、反抗地。",
+      "context": "“They’re taking over everything,” he declared rebelliously.",
+      "location": "第1段"
+    },
+    {
+      "word": "overnight",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "” Almost overnight the Glorious Loyalty Oath Crusade was in full flower, and Captain Black was enraptured to discover himself spearheading it.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Doc Daneeka，被体制困住的军医；Major Major，荒诞命运的中队长；Captain Black，心怀嫉妒的情报官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

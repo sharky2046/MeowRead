@@ -1,0 +1,118 @@
+/* pages/index/index.wxss */
+.container {
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding-bottom: 40rpx;
+}
+
+.header {
+  display: flex;
+  padding: 80rpx 40rpx 50rpx;
+  gap: 30rpx;
+}
+
+.book-cover {
+  width: 180rpx;
+  height: 260rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+  box-shadow: 0 15rpx 40rpx rgba(0,0,0,0.2);
+}
+
+.cover-image {
+  width: 100%;
+  height: 100%;
+}
+
+.book-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info-title {
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #1a1a2e;
+  margin-bottom: 12rpx;
+  letter-spacing: 1rpx;
+}
+
+.info-subtitle {
+  font-size: 28rpx;
+  color: #555;
+  margin-bottom: 15rpx;
+}
+
+.info-desc {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.section-title {
+  padding: 30rpx 40rpx 25rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #1a1a2e;
+  border-bottom: 1rpx solid #e0e0e0;
+}
+
+.chapter-list {
+  padding: 0 30rpx;
+}
+
+.chapter-item {
+  display: flex;
+  align-items: center;
+  padding: 32rpx 24rpx;
+  background: #fff;
+  border-radius: 16rpx;
+  margin-top: 20rpx;
+  transition: all 0.25s ease;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.06);
+}
+
+.chapter-item:active {
+  background: #f0f0f0;
+  transform: scale(0.98);
+}
+
+.chapter-num {
+  width: 88rpx;
+  height: 88rpx;
+  background: linear-gradient(135deg, #fff 0%, #f0f0f0 100%);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24rpx;
+  font-weight: bold;
+  color: #4361ee;
+  margin-right: 28rpx;
+  flex-shrink: 0;
+}
+
+.chapter-content {
+  flex: 1;
+}
+
+.chapter-title {
+  display: block;
+  font-size: 30rpx;
+  color: #1a1a2e;
+  margin-bottom: 10rpx;
+  font-weight: 500;
+}
+
+.chapter-meta {
+  font-size: 22rpx;
+  color: #999;
+}
+
+.chapter-arrow {
+  font-size: 44rpx;
+  color: #ccc;
+  margin-left: 20rpx;
+  font-weight: 300;
+}

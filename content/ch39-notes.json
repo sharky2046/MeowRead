@@ -1,0 +1,386 @@
+{
+  "chapterId": 39,
+  "chapterTitle": "39. The Eternal City",
+  "vocabulary": [
+    {
+      "word": "fervor",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Intense and passionate feeling.",
+      "chinese": "热情、热烈。强烈而激昂的感情。",
+      "context": "Like all the other officers at Group Headquarters except Major Danby, Colonel Cathcart was infused with the democratic spirit: he believed that all men were created equal, and he therefore spurned all men outside Group Headquarters with equal fervor.",
+      "location": "第1段"
+    },
+    {
+      "word": "guile",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Sly or cunning intelligence.",
+      "chinese": "狡诈、诡计。狡猾聪明的手段。",
+      "context": "He saw a simple, sincere face that was incapable of subtlety or guile, an honest, frank face with disunited large eyes, rusty hair, black eyebrows and an unfortunate reddish-brown mustache.",
+      "location": "第1段"
+    },
+    {
+      "word": "placate",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Make less angry or hostile.",
+      "chinese": "安抚、平息怒气。使不那么愤怒或敌对。",
+      "context": "“He’s not looking for you,” Yossarian said, trying to placate him.",
+      "location": "第1段"
+    },
+    {
+      "word": "gullible",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Easily persuaded to believe something; credulous.",
+      "chinese": "易受骗的、轻信的。容易被说服相信某事。",
+      "context": "To Milo, who had been gullible enough to volunteer for it, the position of mess officer was a sacred trust.",
+      "location": "第1段"
+    },
+    {
+      "word": "log",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A regular record of a flight progress.",
+      "chinese": "飞行日志。记录飞行进度的正式文件。",
+      "context": "Actually, Captain Flume slept like a log most nights and merely dreamed he was awake.",
+      "location": "第1段"
+    },
+    {
+      "word": "navigator",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who directs the route of an aircraft.",
+      "chinese": "领航员。指挥飞机航线的人。",
+      "context": "” “No, that he’s a navigator.",
+      "location": "第1段"
+    },
+    {
+      "word": "briefing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A meeting for giving information or instructions.",
+      "chinese": "简报、任务布置。提供信息或指示的会议。",
+      "context": "As he told them frequently in the briefing room, he believed they were at least ten missions better than any other outfit and felt that any who did not share this confidence he had placed in them could get the hell out.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "Hungry Joe had finished flying his first twenty-five missions during the week of the Salerno beachhead, when Yossarian was laid up in the hospital with a burst of clap he had caught on a low-level mission over a Wac in bushes on a supply flight to Marrakech.",
+      "location": "第1段"
+    },
+    {
+      "word": "wing",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Instead of being liked, he was dead, a bleeding cinder on the barbarous pile whom nobody had heard in those last precious moments while the plane with one wing plummeted.",
+      "location": "第1段"
+    },
+    {
+      "word": "ditch",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Make a forced landing on water; also a trench.",
+      "chinese": "水上迫降；壕沟。",
+      "context": "...t slammed to a screeching stop inches short of the railroad ditch separating the nose of his jeep from the lopsided basketbal...",
+      "location": "第1段"
+    },
+    {
+      "word": "supply",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Hungry Joe had finished flying his first twenty-five missions during the week of the Salerno beachhead, when Yossarian was laid up in the hospital with a burst of clap he had caught on a low-level mission over a Wac in bushes on a supply flight to Marrakech.",
+      "location": "第1段"
+    },
+    {
+      "word": "pilot",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A person who operates the flying controls of an aircraft.",
+      "chinese": "飞行员。操作飞机飞行控制的人员。",
+      "context": "At night he had eerie, ear-splitting nightmares that kept everyone in the squadron awake but Huple, the fifteen-year-old pilot who had lied about his age to get into the Army and lived with his pet cat in the same tent with Hungry Joe.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "He was a hero now, the biggest hero the Air Force had, Yossarian felt, for he had flown more combat tours of duty than any other hero the Air Force had.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "McWatt was deeply impressed with Milo, who, to the amusement of Corporal Snark, his mess sergeant, was already buying eggs for seven cents apiece and selling them for five cents.",
+      "location": "第1段"
+    },
+    {
+      "word": "tent",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A portable shelter made of fabric, used by soldiers.",
+      "chinese": "帐篷。用织物制成的便携式遮蔽物。",
+      "context": "At night he had eerie, ear-splitting nightmares that kept everyone in the squadron awake but Huple, the fifteen-year-old pilot who had lied about his age to get into the Army and lived with his pet cat in the same tent with Hungry Joe.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "At night he had eerie, ear-splitting nightmares that kept everyone in the squadron awake but Huple, the fifteen-year-old pilot who had lied about his age to get into the Army and lived with his pet cat in the same tent with Hungry Joe.",
+      "location": "第1段"
+    },
+    {
+      "word": "Catch-22",
+      "phonetic": "",
+      "level": "文化典故",
+      "english": "A paradoxical situation from which one cannot escape due to contradictory rules.",
+      "chinese": "第22条军规。一种因矛盾规则而无法摆脱的悖论困境。",
+      "context": "” “Catch-22.",
+      "location": "第1段"
+    },
+    {
+      "word": " orderly room",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "While he waited, he spent each day shuffling rhythmically around the entrance of the operations tent, making boisterous wisecracks to everybody who came by and jocosely calling Sergeant Towser a lousy son of a bitch every time Sergeant Towser popped out of the orderly room.",
+      "location": "第1段"
+    },
+    {
+      "word": "C.I.D. man",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Milo trusted Yossarian with every secret but the location of the holes in the hills in which he began burying his money once he returned from Smyrna with his planeload of figs and learned from Yossarian that a C.I.D. man had come to the hospital.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron commander",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Also outside the pale was Major Major, the squadron commander, who had found that out the same time he found out that he was squadron commander from Colonel Cathcart, who came blasting into the squadron in his hopped-up jeep the day after Major Duluth was killed over Perugia.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess hall",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "Aarfy comes here to get prunes because he says he never gets enough prunes in the mess hall.",
+      "location": "第1段"
+    },
+    {
+      "word": "air force",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "He was a hero now, the biggest hero the Air Force had, Yossarian felt, for he had flown more combat tours of duty than any other hero the Air Force had.",
+      "location": "第1段"
+    },
+    {
+      "word": "resentfully",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "” Doc Daneeka snarled resentfully.",
+      "location": "第1段"
+    },
+    {
+      "word": "unshielded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The steady ticking of a watch in a quiet room crashed like torture against his unshielded brain.",
+      "location": "第1段"
+    },
+    {
+      "word": "subcutaneously",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Hungry Joe was a jumpy, emaciated wretch with a fleshless face of dingy skin and bone and twitching veins squirming subcutaneously in the blackened hollows behind his eyes like severed sections of snake.",
+      "location": "第1段"
+    },
+    {
+      "word": "incessantly",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "Hungry Joe ate voraciously, gnawed incessantly at the tips of his fingers, stammered, choked, itched, sweated, salivated, and sprang from spot to spot fanatically with an intricate black camera with which he was always trying to take pictures of naked girls.",
+      "location": "第1段"
+    },
+    {
+      "word": "intricate",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Hungry Joe ate voraciously, gnawed incessantly at the tips of his fingers, stammered, choked, itched, sweated, salivated, and sprang from spot to spot fanatically with an intricate black camera with which he was always trying to take pictures of naked girls.",
+      "location": "第1段"
+    },
+    {
+      "word": "response",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "His response to them as sexual beings was one of frenzied worship and idolatry.",
+      "location": "第1段"
+    },
+    {
+      "word": "instruments",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "They were lovely, satisfying, maddening manifestations of the miraculous, instruments of pleasure too powerful to be measured, too keen to be endured, and too exquisite to be intended for employment by base, unworthy man.",
+      "location": "第1段"
+    },
+    {
+      "word": "unworthy",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "They were lovely, satisfying, maddening manifestations of the miraculous, instruments of pleasure too powerful to be measured, too keen to be endured, and too exquisite to be intended for employment by base, unworthy man.",
+      "location": "第1段"
+    },
+    {
+      "word": "interpret",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "He could interpret their naked presence in his hands only as a cosmic oversight destined to be rectified speedily, and he was driven always to make what carnal use of them he could in the fleeting moment or two he felt he had before Someone caught wise and whisked them away.",
+      "location": "第1段"
+    },
+    {
+      "word": "presence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating something before or prior.",
+      "chinese": "表示在之前或预先的词。",
+      "context": "He could interpret their naked presence in his hands only as a cosmic oversight destined to be rectified speedily, and he was driven always to make what carnal use of them he could in the fleeting moment or two he felt he had before Someone caught wise and whisked them away.",
+      "location": "第1段"
+    },
+    {
+      "word": "oversight",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An advanced English word found in the original text.",
+      "chinese": "原文中的进阶英语词汇。",
+      "context": "He could interpret their naked presence in his hands only as a cosmic oversight destined to be rectified speedily, and he was driven always to make what carnal use of them he could in the fleeting moment or two he felt he had before Someone caught wise and whisked them away.",
+      "location": "第1段"
+    },
+    {
+      "word": "rectified",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He could interpret their naked presence in his hands only as a cosmic oversight destined to be rectified speedily, and he was driven always to make what carnal use of them he could in the fleeting moment or two he felt he had before Someone caught wise and whisked them away.",
+      "location": "第1段"
+    },
+    {
+      "word": "invariably",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "An adverb modifying an action or state described in context.",
+      "chinese": "修饰文中所述行为或状态的副词。",
+      "context": "In fact, he was finding it almost impossible to do either, so scrambled were his powers of performance by the compulsive need for haste that invariably possessed him.",
+      "location": "第1段"
+    },
+    {
+      "word": "required",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The next day Colonel Cathcart was there, brimming with tough pride in his new outfit and celebrating his assumption of command by raising the number of missions required from twenty-five to thirty.",
+      "location": "第1段"
+    },
+    {
+      "word": "unpacked",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Hungry Joe unpacked his bags and rewrote the happy letters home.",
+      "location": "第1段"
+    },
+    {
+      "word": "rewrote",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "Hungry Joe unpacked his bags and rewrote the happy letters home.",
+      "location": "第1段"
+    },
+    {
+      "word": "rescued",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He began hating Sergeant Towser, focusing all blame upon him venomously, even though he knew Sergeant Towser had nothing to do with the arrival of Colonel Cathcart or the delay in the processing of shipping orders that might have rescued him seven days earlier and five times since.",
+      "location": "第1段"
+    },
+    {
+      "word": "inebriated",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He broke out the bottles of bourbon he had managed to buy on his four-day weekly circuits with the courier plane and laughed, sang, shuffled and shouted in a festival of inebriated ecstasy until he could no longer keep awake and receded peacefully into slumber.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；Milo Minderbinder，精于投机倒把的食堂军官；Colonel Cathcart，不断抬高任务数的中队长；Orr，Yossarian的室友，看似愚笨实则精明；Nately，理想主义的年轻军官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

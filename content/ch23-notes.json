@@ -1,0 +1,386 @@
+{
+  "chapterId": 23,
+  "chapterTitle": "23. Nately's Old Man",
+  "vocabulary": [
+    {
+      "word": "pedantic",
+      "phonetic": "",
+      "level": "专八/GRE词汇",
+      "english": "Excessively concerned with minor details or rules.",
+      "chinese": "学究气的、迂腐的。过分关注细枝末节的。",
+      "context": "...for his pathos, a cystologist for his cysts, and a bald and pedantic cetologist from the zoology department at Harvard who had b...",
+      "location": "第1段"
+    },
+    {
+      "word": "mess",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A room or building where members of the armed forces eat.",
+      "chinese": "食堂、餐室。军队成员用餐的地方。",
+      "context": "The day before Yossarian met the chaplain, a stove exploded in the mess hall and set fire to one side of the kitchen.",
+      "location": "第1段"
+    },
+    {
+      "word": "insignia",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A badge or distinguishing mark of military rank.",
+      "chinese": "徽章、军衔标志。表示军衔或成员身份的标志。",
+      "context": "He had placed himself a bit to one side, and the captain’s bars on the tab of his shirt collar were all the insignia Yossarian could see.",
+      "location": "第1段"
+    },
+    {
+      "word": "bars",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "He had placed himself a bit to one side, and the captain’s bars on the tab of his shirt collar were all the insignia Yossarian could see.",
+      "location": "第1段"
+    },
+    {
+      "word": "airfield",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An area set aside for the takeoff and landing of aircraft.",
+      "chinese": "机场。供飞机起降的场地。",
+      "context": "In about fifteen minutes the crash trucks from the airfield arrived to fight the fire.",
+      "location": "第1段"
+    },
+    {
+      "word": "duty",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A moral or legal obligation; a responsibility.",
+      "chinese": "职责、义务。道德或法律上的责任。",
+      "context": "In less than ten days, the Texan drove everybody in the ward back to duty—everybody but the C.",
+      "location": "第1段"
+    },
+    {
+      "word": "mission",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An important assignment carried out for military purposes.",
+      "chinese": "任务。为军事目的执行的重要任务。",
+      "context": "To everyone he knew he wrote that he was going on a very dangerous mission.",
+      "location": "第1段"
+    },
+    {
+      "word": "artillery",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "Large-caliber guns used in warfare on land.",
+      "chinese": "炮兵、大炮。陆战中使用的大口径火炮。",
+      "context": "Across the aisle from Yossarian was Dunbar, and next to Dunbar was the artillery captain with whom Yossarian had stopped playing chess.",
+      "location": "第1段"
+    },
+    {
+      "word": "censor",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An official who examines material to suppress unacceptable parts.",
+      "chinese": "审查官。检查并删减不当内容的官员。",
+      "context": "For a little while in the morning he had to censor letters, but he was free after that to spend the rest of each day lying around idly with a clear conscience.",
+      "location": "第1段"
+    },
+    {
+      "word": "squadron",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "An operational unit in an air force consisting of several aircraft.",
+      "chinese": "中队。空军中由数架飞机组成的作战单位。",
+      "context": "” “Of the 256th Squadron?",
+      "location": "第1段"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "“I’ve got a slight pain in my liver and I haven’t been the most regular of fellows, I guess, but all in all I must admit that I feel pretty good.",
+      "location": "第1段"
+    },
+    {
+      "word": "Catch-22",
+      "phonetic": "",
+      "level": "文化典故",
+      "english": "A paradoxical situation from which one cannot escape due to contradictory rules.",
+      "chinese": "第22条军规。一种因矛盾规则而无法摆脱的悖论困境。",
+      "context": "Catch-22 required that each censored letter bear the censoring officer’s name.",
+      "location": "第1段"
+    },
+    {
+      "word": "mess hall",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "The day before Yossarian met the chaplain, a stove exploded in the mess hall and set fire to one side of the kitchen.",
+      "location": "第1段"
+    },
+    {
+      "word": "C.I.D. man",
+      "phonetic": "",
+      "level": "军事术语",
+      "english": "A military term commonly used in WWII aviation and army context.",
+      "chinese": "二战航空和陆军语境中常见的军事术语。",
+      "context": "” Censoring the envelopes had serious repercussions, produced a ripple of anxiety on some ethereal military echelon that floated a C.I.D. man back into the ward posing as a patient.",
+      "location": "第1段"
+    },
+    {
+      "word": "inefficient",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Each morning they came around, three brisk and serious men with efficient mouths and inefficient eyes, accompanied by brisk and serious Nurse Duckett, one of the ward nurses who didn’t like Yossarian.",
+      "location": "第1段"
+    },
+    {
+      "word": "disturbed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Apart from the doctors and the nurses, no one ever disturbed him.",
+      "location": "第1段"
+    },
+    {
+      "word": "instant",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "I’ll write you the instant I get back.",
+      "location": "第1段"
+    },
+    {
+      "word": "residence",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "All the officer patients in the ward were forced to censor letters written by all the enlisted-men patients, who were kept in residence in wards of their own.",
+      "location": "第1段"
+    },
+    {
+      "word": "invented",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "To break the monotony he invented games.",
+      "location": "第1段"
+    },
+    {
+      "word": "reached",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "He reached a much higher plane of creativity the following day when he blacked out everything in the letters but a, an and the.",
+      "location": "第1段"
+    },
+    {
+      "word": "intralinear",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "That erected more dynamic intralinear tensions, he felt, and in just about every case left a message far more universal.",
+      "location": "第1段"
+    },
+    {
+      "word": "universal",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "That erected more dynamic intralinear tensions, he felt, and in just about every case left a message far more universal.",
+      "location": "第1段"
+    },
+    {
+      "word": "untouched",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Soon he was proscribing parts of salutations and signatures and leaving the text untouched.",
+      "location": "第1段"
+    },
+    {
+      "word": "required",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "Catch-22 required that each censored letter bear the censoring officer’s name.",
+      "location": "第1段"
+    },
+    {
+      "word": "repercussions",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A word indicating repetition or return.",
+      "chinese": "表示重复或返回的词。",
+      "context": "” Censoring the envelopes had serious repercussions, produced a ripple of anxiety on some ethereal military echelon that floated a C.",
+      "location": "第1段"
+    },
+    {
+      "word": "inquiring",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "man because he kept inquiring about an officer named Irving or Washington and because after his first day there he wouldn’t censor letters.",
+      "location": "第1段"
+    },
+    {
+      "word": "indecent",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Then there was the educated Texan from Texas who looked like someone in Technicolor and felt, patriotically, that people of means—decent folk—should be given more votes than drifters, whores, criminals, degenerates, atheists and indecent folk—people without means.",
+      "location": "第1段"
+    },
+    {
+      "word": "unspringing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Yossarian was unspringing rhythms in the letters the day they brought the Texan in.",
+      "location": "第1段"
+    },
+    {
+      "word": "untroubled",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "It was another quiet, hot, untroubled day.",
+      "location": "第1段"
+    },
+    {
+      "word": "pressed",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "The heat pressed heavily on the roof, stifling sound.",
+      "location": "第1段"
+    },
+    {
+      "word": "insides",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "Sewn into the bandages over the insides of both elbows were zippered lips through which he was fed clear fluid from a clear jar.",
+      "location": "第1段"
+    },
+    {
+      "word": "distributing",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Early each morning and late each afternoon Nurse Cramer entered with a jar full of thermometers and worked her way up one side of the ward and down the other, distributing a thermometer to each patient.",
+      "location": "第1段"
+    },
+    {
+      "word": "inserting",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "She managed the soldier in white by inserting a thermometer into the hole over his mouth and leaving it balanced there on the lower rim.",
+      "location": "第1段"
+    },
+    {
+      "word": "returned",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "When she returned to the man in the first bed, she took his thermometer and recorded his temperature, and then moved on to the next bed and continued around the ward again.",
+      "location": "第1段"
+    },
+    {
+      "word": "recorded",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "When she returned to the man in the first bed, she took his thermometer and recorded his temperature, and then moved on to the next bed and continued around the ward again.",
+      "location": "第1段"
+    },
+    {
+      "word": "discovered",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A past participle indicating a completed action.",
+      "chinese": "过去分词，表示已完成的行为。",
+      "context": "One afternoon when she had completed her first circuit of the ward and came a second time to the soldier in white, she read his thermometer and discovered that he was dead.",
+      "location": "第1段"
+    },
+    {
+      "word": "uncertain",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative or opposite form of the root word.",
+      "chinese": "词根的否定或相反形式。",
+      "context": "The Texan looked up at him with an uncertain grin.",
+      "location": "第1段"
+    },
+    {
+      "word": "incident",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "” The warrant officer on Yossarian’s left was unimpressed by the entire incident of the soldier in white.",
+      "location": "第1段"
+    },
+    {
+      "word": "intense",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "The negative form of the root word.",
+      "chinese": "词根的否定形式。",
+      "context": "An intense heat flashed through the area.",
+      "location": "第1段"
+    },
+    {
+      "word": "returning",
+      "phonetic": "",
+      "level": "进阶词汇",
+      "english": "A present participle or verbal noun.",
+      "chinese": "现在分词或动名词。",
+      "context": "Suddenly there was the monotonous old drone of bombers returning from a mission, and the firemen had to roll up their hoses and speed back to the field in case one of the planes crashed and caught fire.",
+      "location": "第1段"
+    }
+  ],
+  "background": [
+    {
+      "title": "本章关键人物",
+      "category": "人物导览",
+      "content": "主角Yossarian，试图逃避战斗任务的轰炸机投弹手；随军牧师，精神困境的象征人物；Nately，理想主义的年轻军官；Captain Black，心怀嫉妒的情报官",
+      "relevance": "理解人物关系有助于把握叙事脉络。"
+    },
+    {
+      "title": "叙事风格",
+      "category": "文学特色",
+      "content": "Heller的标志性风格：对话中的循环论证、反复出现的荒诞细节、时间线跳跃。注意区分表层的黑色幽默与深层的反战批判。",
+      "relevance": "理解叙事手法是读懂Catch-22的关键。"
+    },
+    {
+      "title": "原文语境要点",
+      "category": "阅读指引",
+      "content": "本章展现了典型的Catch-22式荒诞：逻辑自洽却结果荒谬的体制规则，个人在集体疯狂中的挣扎与妥协。",
+      "relevance": "把握叙事节奏，区分表面荒诞与深层批判。"
+    }
+  ]
+}

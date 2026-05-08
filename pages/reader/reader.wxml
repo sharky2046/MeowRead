@@ -1,0 +1,148 @@
+<view class="reader-page">
+  <!-- Tab Bar -->
+  <view class="tab-bar">
+    <view class="tab-item {{activeTab === 'vocabulary' ? 'active' : ''}}" bindtap="switchTab" data-tab="vocabulary">
+      <text class="tab-label">词汇详解</text>
+      <text class="tab-count" wx:if="{{allVocabulary.length > 0}}">{{allVocabulary.length}}</text>
+    </view>
+    <view class="tab-item {{activeTab === 'background' ? 'active' : ''}}" bindtap="switchTab" data-tab="background">
+      <text class="tab-label">历史背景</text>
+      <text class="tab-count" wx:if="{{background.length > 0}}">{{background.length}}</text>
+    </view>
+  </view>
+
+  <!-- 筛选栏（仅词汇 Tab 显示） -->
+  <view class="filter-bar" wx:if="{{activeTab === 'vocabulary'}}">
+    <view class="filter-item {{filterMode === 'all' ? 'active' : ''}}" bindtap="switchFilter" data-mode="all">
+      <text>全部</text>
+      <text class="filter-count">{{filterCounts.total}}</text>
+    </view>
+    <view class="filter-item {{filterMode === 'unmastered' ? 'active' : ''}}" bindtap="switchFilter" data-mode="unmastered">
+      <text>陌生</text>
+      <text class="filter-count">{{filterCounts.unmastered}}</text>
+    </view>
+    <view class="filter-item {{filterMode === 'mastered' ? 'active' : ''}}" bindtap="switchFilter" data-mode="mastered">
+      <text>已掌握</text>
+      <text class="filter-count mastered">{{filterCounts.mastered}}</text>
+    </view>
+  </view>
+
+  <!-- Content Area -->
+  <scroll-view class="content-scroll" scroll-y>
+    <!-- Vocabulary Tab -->
+    <view class="tab-content" wx:if="{{activeTab === 'vocabulary'}}">
+
+      <!-- List View (Compact) -->
+      <view class="vocab-list" wx:if="{{viewMode === 'list'}}">
+        <block wx:for="{{displayVocabulary}}" wx:for-index="dispIdx" wx:key="word">
+          <view
+            class="vocab-item-compact {{masteredSet[item.__realIdx__] ? 'mastered' : ''}}"
+            bindtap="goToVocabulary"
+            bindlongpress="toggleMastered"
+            data-index="{{dispIdx}}"
+          >
+            <view class="vocab-item-header">
+              <text class="vocab-word">{{item.word}}</text>
+              <text class="vocab-phonetic">{{item.phonetic}}</text>
+              <text class="vocab-level" wx:if="{{item.level === '军事术语' || item.level === '文化典故' || item.level === '进阶词汇'}}" style="background:{{item.level === '军事术语' ? '#7c3aed' : item.level === '进阶词汇' ? '#059669' : '#0891b2'}}">
+                {{item.level === '军事术语' ? '🎖️ 军事' : item.level === '进阶词汇' ? '📖 进阶' : '🏛️ 文化'}}
+              </text>
+              <text class="mastered-icon" wx:if="{{masteredSet[item.__realIdx__]}}">✓</text>
+            </view>
+            <text class="vocab-chinese">{{item.chinese}}</text>
+          </view>
+        </block>
+      </view>
+
+      <!-- Detail View (Full Cards) -->
+      <view class="vocab-list" wx:if="{{viewMode === 'detail'}}">
+        <block wx:for="{{displayVocabulary}}" wx:for-index="dispIdx" wx:key="word">
+          <view
+            class="vocab-card {{masteredSet[item.__realIdx__] ? 'mastered' : ''}}"
+            bindtap="goToVocabulary"
+            bindlongpress="toggleMastered"
+            data-index="{{dispIdx}}"
+          >
+            <view class="card-header">
+              <text class="word-name">{{item.word}}</text>
+              <text class="word-level" wx:if="{{item.level === '军事术语' || item.level === '文化典故' || item.level === '进阶词汇'}}" style="background:{{item.level === '军事术语' ? '#7c3aed' : item.level === '进阶词汇' ? '#059669' : '#0891b2'}}">
+                {{item.level === '军事术语' ? '🎖️ 军事术语' : item.level === '进阶词汇' ? '📖 进阶词汇' : '🏛️ 文化典故'}}
+              </text>
+              <text class="mastered-icon" wx:if="{{masteredSet[item.__realIdx__]}}">✓ 已掌握</text>
+            </view>
+            <text class="word-phonetic">{{item.phonetic}}</text>
+
+            <view class="word-section">
+              <text class="section-title">英文释义</text>
+              <text class="section-content">{{item.english}}</text>
+            </view>
+
+            <view class="word-section">
+              <text class="section-title">中文详解</text>
+              <text class="section-content chinese">{{item.chinese}}</text>
+            </view>
+
+            <view class="word-section">
+              <text class="section-title">原文语境</text>
+              <text class="section-content context">{{item.context}}</text>
+            </view>
+
+            <view class="card-footer">
+              <text class="location">{{item.location}}</text>
+              <text class="mastered-hint" wx:if="{{!masteredSet[item.__realIdx__]}}">长按标记已掌握</text>
+              <text class="view-more">查看详情 ›</text>
+            </view>
+          </view>
+        </block>
+      </view>
+
+      <!-- Empty States -->
+      <view class="empty-state" wx:if="{{displayVocabulary.length === 0 && activeTab === 'vocabulary'}}">
+        <text wx:if="{{filterMode === 'all'}}">本章词汇正在制作中</text>
+        <text wx:if="{{filterMode === 'unmastered'}}">🎉 本章已全部掌握！</text>
+        <text wx:if="{{filterMode === 'mastered'}}">还没有标记已掌握的词</text>
+      </view>
+    </view>
+
+    <!-- Background Tab -->
+    <view class="tab-content" wx:if="{{activeTab === 'background'}}">
+      <view class="bg-list">
+        <block wx:for="{{background}}" wx:key="title">
+          <view class="bg-card" bindtap="goToBackground" data-index="{{index}}">
+            <view class="bg-category">{{item.category}}</view>
+            <text class="bg-title">{{item.title}}</text>
+
+            <view class="word-section">
+              <text class="section-title">背景内容</text>
+              <text class="section-content">{{item.content}}</text>
+            </view>
+
+            <view class="word-section">
+              <text class="section-title">与本章的关系</text>
+              <text class="section-content chinese">{{item.relevance}}</text>
+            </view>
+
+            <view class="card-footer">
+              <text></text>
+              <text class="view-more">查看详情 ›</text>
+            </view>
+          </view>
+        </block>
+      </view>
+
+      <view class="empty-state" wx:if="{{background.length === 0}}">
+        <text>本章背景正在制作中</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- Bottom Toggle (for vocabulary view mode) -->
+  <view class="bottom-toggle" wx:if="{{activeTab === 'vocabulary'}}">
+    <view class="toggle-btn {{viewMode === 'list' ? 'active' : ''}}" bindtap="setViewMode" data-mode="list">
+      <text>📋 列表</text>
+    </view>
+    <view class="toggle-btn {{viewMode === 'detail' ? 'active' : ''}}" bindtap="setViewMode" data-mode="detail">
+      <text>📄 详情</text>
+    </view>
+  </view>
+</view>
